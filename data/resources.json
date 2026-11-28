@@ -26143,15 +26143,15 @@
     },
     "5f24c022945179a82dfddcf2dcd5c7929ae27fc8783872ff96b1e210b8ffb860": {
       "version": 6,
-      "checkedAt": "2026-10-29T19:06:44.209Z",
+      "checkedAt": "2026-11-28T21:12:10.708Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "unconfirmed",
       "source": {
-        "url": "https://github.blog/changelog/?label=copilot#changelog-item-meta-99838",
+        "url": "https://github.com/features/copilot/whats-new",
         "status": "unconfirmed",
-        "reason": "Multiple changed date headings; linked observed archive item without inferring a feature",
-        "checkedAt": "2026-10-29T19:06:44.461Z",
+        "reason": "Date/filter headings only; no identifiable product feature",
+        "checkedAt": "2026-11-25T22:40:10.247Z",
         "contentHash": "85c37f0e42cc4a08bda13437b7420d73ea44f72a0f327010bcd02da3dcd233a8"
       },
       "documents": [],
@@ -26163,7 +26163,7 @@
     },
     "3431dc7309f76c1f529dc96b337c7dc05574d2ff3035354596556f5f71f8bf62": {
       "version": 6,
-      "checkedAt": "2026-10-29T19:06:44.582Z",
+      "checkedAt": "2026-11-28T21:12:11.311Z",
       "inputUrl": "https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available",
       "inputTitle": "Repository plugin defaults and enterprise plugin controls generally available",
       "status": "verified",
@@ -26171,7 +26171,7 @@
         "url": "https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available/",
         "status": "verified",
         "reason": "Fetched original article",
-        "checkedAt": "2026-10-29T19:06:45.276Z",
+        "checkedAt": "2026-11-28T21:12:12.244Z",
         "contentHash": "e4bed56b70dd8d26107eba462812197c1724265fc027b2e0230c48bbce52f283"
       },
       "documents": [
@@ -26179,8 +26179,8 @@
           "url": "https://docs.github.com/ja/copilot/concepts/customizations/plugins",
           "title": "GitHub Copilot 用のプラグイン",
           "language": "ja",
-          "checkedAt": "2026-10-29T19:06:46.172Z",
-          "contentHash": "d14540e785daa48578840caabecad2b0283473a2bcf27ff8be4a8c416374e6f7",
+          "checkedAt": "2026-11-28T21:12:13.083Z",
+          "contentHash": "cc0719d5c550cebb9c8a2d8516d31623b43d743f1fc77878267821ba68956cc2",
           "discoveryUrl": "https://github.blog/changelog/2026-10-28-repository-plugin-defaults-and-enterprise-plugin-controls-generally-available/",
           "basis": "Explicit link in original article/feature section",
           "localization": "japanese_body_verified",
