@@ -1,13 +1,191 @@
 {
   "date": "2026-11-30",
-  "generatedAt": "2026-11-30T02:48:13.929Z",
+  "generatedAt": "2026-11-30T17:12:01.386Z",
   "latestRun": {
-    "generatedAt": "2026-11-30T02:48:13.929Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-11-30T17:12:01.386Z",
+    "newEventsCount": 3,
+    "newEventIds": [
+      "vscode-docs-agents-nav:2045595d5223fee6c319ccdc8dd08798a762048aff1ab9975afcc1530dbdabf2",
+      "vscode-docs-agents-automations:a902d479bd99ae18d78fd103f0c4c18f45633edf59f67c5b71e8d68f01e9c7cf",
+      "vscode-docs-agents-window:72d2b0ceacf3f1cf82a37e9900bc1911a2258cc66c53cdb066d41cd6d6040744"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
-  "events": [],
+  "events": [
+    {
+      "eventId": "vscode-docs-agents-window:72d2b0ceacf3f1cf82a37e9900bc1911a2258cc66c53cdb066d41cd6d6040744",
+      "sourceId": "vscode-docs-agents-window",
+      "sourceName": "VS Code Docs / Agents window",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-11-30T17:11:59.334Z",
+      "publishedAt": "2026-11-30T17:11:59.321Z",
+      "title": "VS Code Docs / Agents window changed",
+      "url": "https://code.visualstudio.com/docs/agents/run/agents-window",
+      "summary": "Detected 63 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 63,
+        "headings": [
+          "Work with pull requests",
+          "Start a session from a pull request",
+          "Finish a pull request with agent merge",
+          "Remove a pull request from a session",
+          "Other ways to start a session",
+          "Start a quick chat",
+          "Run in another environment",
+          "Work with multiple chats in a session",
+          "Compare model results",
+          "Continue, automate, and configure"
+        ],
+        "additions": [
+          "Dev Container sessions work directly in the container workspace and don't support New Worktree. See Work with agents in Dev Containers.",
+          "To schedule a one-time request for a later time instead of sending it immediately, see Send a request later",
+          "Send Later in the Agents window is experimental and might change or be removed.",
+          ".",
+          "To add another task, select New Session, choose its project, and submit a prompt. You don't need to wait for the other sessions to finish. Switch between them in the sessions list to check progress, answer questions, or give feedback. Sessions can run in parallel without being displayed side by side. To keep several conversations visible together or move a chat to another display, arrange sessions in a grid or open chats in separate windows.",
+          "H2: Work with pull requests",
+          "Create pull requests directly from finished sessions, start sessions from existing pull requests, or monitor blockers with agent merge.",
+          "H3: Start a session from a pull request",
+          "For a local GitHub-backed workspace, start from an existing pull request to ask questions or continue its changes. The session includes the pull request details, changes, and comments, and uses an isolated worktree that tracks its branch.",
+          "Group the sessions list by workspace.",
+          "Hover over the workspace, expand the + (New Session) action, and select New Session from Pull Request.",
+          "Select a pull request. The session opens with its title and shows its changes in Changes.",
+          "Ask questions or request revisions. Review, validate, and commit any new changes, then select Sync Changes in the title bar to update the existing pull request branch.",
+          "Pull requests from forks aren't supported and don't appear in the picker.",
+          "H3: Finish a pull request with agent merge",
+          "Agent merge monitors a session's pull request and asks the agent to address blockers. It can address reviews, fix failed required checks, resolve conflicts or update a branch, and optionally merge the result. It requires",
+          "chat.agentMerge.enabled",
+          "and a supported session.",
+          "Agent merge is unavailable while",
+          "chat.artifactIntegrations.enabled",
+          "is enabled (on by default in Insiders), regardless of",
+          ". Saved choices are preserved if you switch back.",
+          "Merge Pull Request: choose Off to leave merging to you, Only if Agent merge Made No Changes to merge only while agent merge has not changed the branch, or On to merge after the selected work and required checks and approvals.",
+          "To review the changes from the most recent agent merge repair cycle, open the Changes view and select Agent merge from the changeset dropdown. This changeset compares the latest completed agent merge repair turn with the preceding completed user turn. It remains empty after your latest message until agent merge completes another repair turn."
+        ]
+      },
+      "headings": [
+        "Use the Agents window",
+        "Open the Agents window",
+        "Agents window interface overview",
+        "Understand the active session",
+        "Start an agent session",
+        "Choose where an agent makes changes",
+        "Save and resume drafts",
+        "Work with multiple sessions",
+        "Review and finish an agent session",
+        "Inspect workspace files and changes",
+        "Validate changes",
+        "Commit changes"
+      ],
+      "score": 12
+    },
+    {
+      "eventId": "vscode-docs-agents-automations:a902d479bd99ae18d78fd103f0c4c18f45633edf59f67c5b71e8d68f01e9c7cf",
+      "sourceId": "vscode-docs-agents-automations",
+      "sourceName": "VS Code Docs / Agent automations",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-11-30T17:11:59.233Z",
+      "publishedAt": "2026-11-30T17:11:59.232Z",
+      "title": "VS Code Docs / Agent automations changed",
+      "url": "https://code.visualstudio.com/docs/agents/run/automations",
+      "summary": "Detected 26 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 26,
+        "headings": [
+          "Send a request later",
+          "Change or cancel a scheduled request",
+          "Ask the agent to schedule a follow-up"
+        ],
+        "additions": [
+          "H2: Send a request later",
+          "Use Send Later in the Agents window to start a new task or send a follow-up to an existing conversation at a future time. For tasks that repeat, create an automation instead.",
+          "Enable",
+          "sessions.sendLater.enabled",
+          "Open in VS Code",
+          "Open in VS Code Insiders",
+          ", which is off by default, and keep",
+          "chat.automations.enabled",
+          "enabled. Send Later currently only works on the local machine and not for remote agent sessions.",
+          "Compose a request in New Session or an existing conversation. For a new session, choose its workspace, agent, model, and other session options.",
+          "Open the Send dropdown and select Send Later.",
+          "Choose a preset, such as In 5 Minutes or Tomorrow Morning (9 AM the next day). Each preset shows its exact local send time.",
+          "For a custom time, select Choose Date and Time, choose a future date and time, and select Schedule. The time dropdown uses 15-minute steps. Select Exact Time to choose a precise minute. Review the date, time, and time zone before scheduling.",
+          "A scheduled new-session request appears under Drafts. Use Preview to check its prompt, time, workspace, and model. A scheduled follow-up appears inside its original conversation, including a nested chat, rather than as a new sidebar draft.",
+          "At the scheduled time, a follow-up uses that conversation's current configuration. If the conversation is busy, the request joins its queue without interrupting or steering the active turn.",
+          "Keep your computer awake and the Agent Host running for on-time delivery. Scheduling doesn't wake a sleeping computer or start a stopped host. Pending requests survive window reloads, and a missed send catches up once when the host becomes available.",
+          "H3: Change or cancel a scheduled request",
+          "To update or manage a scheduled request, right-click a scheduled chat request and select an action.",
+          "Recovery doesn't overwrite other unsent input. If cancellation reports an uncertain outcome, check Automations before sending the request again.",
+          "Turning off",
+          "doesn't cancel accepted schedules. Manage those requests in Automations.",
+          "To view the list of scheduled requests, select the Scheduled Only filter option in the sessions list.",
+          "H3: Ask the agent to schedule a follow-up",
+          "You can ask the agent to schedule a text-only request in the same conversation:"
+        ]
+      },
+      "headings": [
+        "Create and manage agent automations",
+        "Prerequisites",
+        "Choose where an automation runs",
+        "Create an automation",
+        "Create an automation from chat",
+        "Start from a template",
+        "Run and review an automation",
+        "Set a recurring schedule",
+        "Set an end date",
+        "Use a cron schedule",
+        "Run on repository events",
+        "Share an automation"
+      ],
+      "score": 5
+    },
+    {
+      "eventId": "vscode-docs-agents-nav:2045595d5223fee6c319ccdc8dd08798a762048aff1ab9975afcc1530dbdabf2",
+      "sourceId": "vscode-docs-agents-nav",
+      "sourceName": "VS Code Docs / Agents (new pages)",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-11-30T17:11:58.194Z",
+      "publishedAt": "2026-11-30T17:11:58.193Z",
+      "title": "VS Code Docs / Agents (new pages) changed",
+      "url": "https://code.visualstudio.com/docs/agents/overview",
+      "summary": "Detected 18 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 18,
+        "headings": [],
+        "additions": [
+          "Prompt Examples",
+          "Debug a Runtime Failure",
+          "Review a Pull Request",
+          "Context Engineering Workflow",
+          "Configure the Agents Window",
+          "Review and Undo Changes",
+          "Work with Agents in Dev Containers",
+          "Session History",
+          "Choose an Agent Harness",
+          "Migration: Move from Local to Copilot",
+          "Agent Harnesses",
+          "Agent Host Architecture",
+          "Agent Skills Reference",
+          "Custom Agent File Reference",
+          "Legacy Local Hooks Reference",
+          "Get Back on Track",
+          "OpenTelemetry Monitoring",
+          "Review a Pull Request with AI"
+        ]
+      },
+      "headings": [],
+      "score": 2
+    }
+  ],
   "errors": []
 }

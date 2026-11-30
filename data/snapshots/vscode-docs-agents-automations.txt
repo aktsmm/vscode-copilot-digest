@@ -287,6 +287,68 @@ Turning off
  Open in VS Code Insiders
  
  hides cloud automation controls in VS Code, but it doesn't stop schedules or event triggers that are already active on GitHub. Disable or delete those cloud automations before turning off the settings.
+H2: Send a request later
+Use Send Later in the Agents window to start a new task or send a follow-up to an existing conversation at a future time. For tasks that repeat, create an automation instead.
+Enable 
+ 
+ 
+ sessions.sendLater.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ , which is off by default, and keep 
+ 
+ 
+ chat.automations.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ enabled. Send Later currently only works on the local machine and not for remote agent sessions.
+Compose a request in New Session or an existing conversation. For a new session, choose its workspace, agent, model, and other session options.
+Compose a request in New Session or an existing conversation. For a new session, choose its workspace, agent, model, and other session options.
+Open the Send dropdown and select Send Later.
+Open the Send dropdown and select Send Later.
+Choose a preset, such as In 5 Minutes or Tomorrow Morning (9 AM the next day). Each preset shows its exact local send time.
+For a custom time, select Choose Date and Time, choose a future date and time, and select Schedule. The time dropdown uses 15-minute steps. Select Exact Time to choose a precise minute. Review the date, time, and time zone before scheduling.
+Choose a preset, such as In 5 Minutes or Tomorrow Morning (9 AM the next day). Each preset shows its exact local send time.
+For a custom time, select Choose Date and Time, choose a future date and time, and select Schedule. The time dropdown uses 15-minute steps. Select Exact Time to choose a precise minute. Review the date, time, and time zone before scheduling.
+A scheduled new-session request appears under Drafts. Use Preview to check its prompt, time, workspace, and model. A scheduled follow-up appears inside its original conversation, including a nested chat, rather than as a new sidebar draft.
+At the scheduled time, a follow-up uses that conversation's current configuration. If the conversation is busy, the request joins its queue without interrupting or steering the active turn.
+Keep your computer awake and the Agent Host running for on-time delivery. Scheduling doesn't wake a sleeping computer or start a stopped host. Pending requests survive window reloads, and a missed send catches up once when the host becomes available.
+H3: Change or cancel a scheduled request
+To update or manage a scheduled request, right-click a scheduled chat request and select an action.
+Recovery doesn't overwrite other unsent input. If cancellation reports an uncertain outcome, check Automations before sending the request again.
+Turning off 
+ 
+ 
+ sessions.sendLater.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ doesn't cancel accepted schedules. Manage those requests in Automations.
+To view the list of scheduled requests, select the Scheduled Only filter option in the sessions list.
+H3: Ask the agent to schedule a follow-up
+You can ask the agent to schedule a text-only request in the same conversation:
+An explicit one-time request doesn't require a separate Create it message. Review the scheduling tool approval if prompted. Scheduling doesn't approve future tool actions.
+The request targets the exact calling conversation unless you explicitly ask for a new session. You can also ask the agent to reschedule, cancel, or send a pending request now. Use the chat UI for requests with attachments.
 H2: Cloud automation security and usage
 Cloud automations perform unattended work with the tools you allow. Grant only the tools the task needs, use narrowly scoped prompts and event filters, and review a manual run before enabling recurring work. Don't assume that local approval or sandbox settings apply to GitHub's execution environment.
 An Only me automation is private, but its run sessions and logs can be visible to people with repository access. Don't put secrets in prompts. Use the repository's supported secret configuration and review GitHub automation security and safety.

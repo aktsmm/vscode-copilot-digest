@@ -17,12 +17,12 @@ sessions.keepAwakeWhileWorking
  Open in VS Code
  Open in VS Code Insiders
  
- can prevent idle sleep while an Agent Host chat is working. Configure it on the host machine, not the client. See the AI settings reference for its modes and platform limitations.
+ can prevent idle sleep while an Agent Host chat is working (the Agent Host is the dedicated process that runs agent harnesses and manages sessions). Configure it on the host machine, not the client. See the AI settings reference for its modes and platform limitations.
 Keep the host machine awake, online, and its Agent Host or owning application running. Connecting doesn't transfer the session or copy the project to the client machine.
 Make a host available for remote access, then connect to an existing session or start a new remote session. To edit and debug the remote project alongside chat, see Use remote sessions in the Chat view.
 H2: Choose how to connect
 Choose the workflow that matches what you want to do:
-Opening a remote project in the editor is a separate workflow, described under Use remote sessions in the Chat view.
+Opening a remote project in the editor is a separate workflow, described under Use remote sessions in the Chat view. To sync or search past session transcripts across devices instead of connecting to a live host, see Save, sync, and query session history.
 H2: Make a host available for remote access
 Enable remote access to start or continue agent sessions from another device while the project, tools, and execution stay on the host machine. Remote clients can access its Agent Host-backed sessions, such as a Copilot session. Local harness sessions 
  

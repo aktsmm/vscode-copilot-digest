@@ -30776,6 +30776,106 @@
         "Original article explicit links",
         "Feature-matched official documentation indexes"
       ]
+    },
+    "377e09be32ba05b89117da995d4b6741141dfe37ed3ebb5822f6bb72b3a22844": {
+      "version": 6,
+      "checkedAt": "2026-11-30T17:12:02.093Z",
+      "inputUrl": "https://code.visualstudio.com/docs/agents/run/agents-window",
+      "inputTitle": "VS Code Docs / Agents window changed",
+      "status": "verified",
+      "source": {
+        "url": "https://code.visualstudio.com/docs/agents/run/agents-window#_work-with-pull-requests",
+        "status": "verified",
+        "reason": "Observed changed heading(s): Work with pull requests; Start a session from a pull request; Finish a pull request with agent merge; Remove a pull request from a session; Other ways to start a session; Start a quick chat; Run in another environment; Work with multiple chats in a session; Compare model results; Continue, automate, and configure",
+        "checkedAt": "2026-11-30T17:12:03.452Z",
+        "contentHash": "dc6d92c13d2e529dee7f2bac2c9fc3cdaf26a4656f7823962431865274c0b908"
+      },
+      "documents": [
+        {
+          "url": "https://code.visualstudio.com/docs/agents/run/sessions/manage-sessions#_continue-between-the-chat-view-and-agents-window",
+          "title": "Manage agent sessions in VS Code",
+          "language": "en",
+          "checkedAt": "2026-11-25T15:50:28.264Z",
+          "contentHash": "216caee65e8fc3a3cc44ead93093f6d07e8898e47a0a3247c8cd5deb558eddaf",
+          "discoveryUrl": "https://code.visualstudio.com/docs/agents/run/agents-window#_work-with-pull-requests",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "not_applicable",
+          "fragmentVerification": "verified",
+          "kind": "documentation",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        },
+        {
+          "url": "https://code.visualstudio.com/docs/agents/run/agents-window-configuration",
+          "title": "Configure the Agents window",
+          "language": "en",
+          "checkedAt": "2026-11-30T17:12:05.538Z",
+          "contentHash": "1c7c83b8b4dbeba346dd7d97c4702232973217706ac205ae9fe8c5e8e8d5c9d5",
+          "discoveryUrl": "https://code.visualstudio.com/docs/agents/run/agents-window#_work-with-pull-requests",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "not_applicable",
+          "fragmentVerification": "none",
+          "kind": "documentation",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        },
+        {
+          "url": "https://code.visualstudio.com/docs/agents/run/approvals#_autopilot-mode",
+          "title": "Manage approvals and permissions",
+          "language": "en",
+          "checkedAt": "2026-11-27T22:14:22.679Z",
+          "contentHash": "9bf84a76021903f87ef6ed72e6c2f7e35f8b406f74e2ff1207293cda24a988e5",
+          "discoveryUrl": "https://code.visualstudio.com/docs/agents/run/agents-window#_work-with-pull-requests",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "not_applicable",
+          "fragmentVerification": "verified",
+          "kind": "documentation",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        }
+      ],
+      "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "68f1b41c03edb7fa96f0089514544c1cf9bb6b0af073be10f90b86c429324467": {
+      "version": 6,
+      "checkedAt": "2026-11-30T17:12:05.607Z",
+      "inputUrl": "https://code.visualstudio.com/docs/agents/run/automations",
+      "inputTitle": "VS Code Docs / Agent automations changed",
+      "status": "unconfirmed",
+      "source": {
+        "url": "https://code.visualstudio.com/docs/agents/run/automations#_send-a-request-later",
+        "status": "verified",
+        "reason": "Observed changed heading(s): Send a request later; Change or cancel a scheduled request; Ask the agent to schedule a follow-up",
+        "checkedAt": "2026-11-30T17:12:05.709Z",
+        "contentHash": "84fbf4ec7202206b11d7dec3e345889a081ab68675d23a88c37d38d067f4851a"
+      },
+      "documents": [],
+      "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "c79d1c2f67b3c7025c95a9a23185ded7f0fe35c5a84c35aa8b47fac4c4df1b01": {
+      "version": 6,
+      "checkedAt": "2026-11-30T17:12:05.786Z",
+      "inputUrl": "https://code.visualstudio.com/docs/agents/overview",
+      "inputTitle": "VS Code Docs / Agents (new pages) changed",
+      "status": "unconfirmed",
+      "source": {
+        "url": "https://code.visualstudio.com/docs/agents/overview",
+        "status": "unconfirmed",
+        "reason": "Historical changed feature not identifiable in current page",
+        "checkedAt": "2026-11-30T17:12:07.150Z",
+        "contentHash": "69dcf098468feb901e383ea6763bc61e14f535a01929455c0b9140e979b5b88d"
+      },
+      "documents": [],
+      "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
     }
   }
 }
