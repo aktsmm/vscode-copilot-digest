@@ -62,6 +62,23 @@ jobs:
         with:
           path: site
 
+      # Pages sometimes answers 'Deployment failed, try again later' for a good artifact; one retry clears it.
       - name: Deploy to GitHub Pages
-        id: deployment
+        id: first_deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
+
+      - name: Wait before the deploy retry
+        if: steps.first_deployment.outcome == 'failure'
+        run: sleep 60
+
+      - name: Retry GitHub Pages deploy
+        id: retry_deployment
+        if: steps.first_deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: Report deployed URL
+        id: deployment
+        env:
+          PAGE_URL: ${{ steps.first_deployment.outputs.page_url || steps.retry_deployment.outputs.page_url }}
+        run: echo "page_url=$PAGE_URL" >> "$GITHUB_OUTPUT"
