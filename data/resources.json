@@ -30876,6 +30876,114 @@
         "Original article explicit links",
         "Feature-matched official documentation indexes"
       ]
+    },
+    "74ce782d87bf04cb95d4ab206cd81d9526baeb86f297d7bf30e7d93215dca868": {
+      "version": 6,
+      "checkedAt": "2026-12-01T04:03:56.891Z",
+      "inputUrl": "https://github.com/features/copilot/whats-new",
+      "inputTitle": "GitHub Copilot What's New changed",
+      "status": "unconfirmed",
+      "source": {
+        "url": "https://github.blog/changelog/?label=copilot#changelog-item-meta-100558",
+        "status": "unconfirmed",
+        "reason": "Multiple changed date headings; linked observed archive item without inferring a feature",
+        "checkedAt": "2026-12-01T04:03:57.537Z",
+        "contentHash": "85c37f0e42cc4a08bda13437b7420d73ea44f72a0f327010bcd02da3dcd233a8"
+      },
+      "documents": [],
+      "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "6c712b565c682a4706b3e340019ba573dafcc76ef42670cff86df797f0b7d7ae": {
+      "version": 6,
+      "checkedAt": "2026-12-01T04:03:57.616Z",
+      "inputUrl": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "inputTitle": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "status": "verified",
+      "source": {
+        "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+        "status": "verified",
+        "reason": "Fetched original article",
+        "checkedAt": "2026-12-01T04:03:57.674Z",
+        "contentHash": "d41c53a3321654ab9bda77f4adb86378a9ddc9bcb7494ce3528b9f36b9057d03"
+      },
+      "documents": [
+        {
+          "url": "https://docs.github.com/ja/copilot/reference/ai-models/supported-models",
+          "title": "GitHub Copilotでサポートされている AI モデル",
+          "language": "ja",
+          "checkedAt": "2026-11-25T22:40:10.068Z",
+          "contentHash": "106604c07da11db9b08734c9425c0565f3fb59829ab6c94c696507711899d2dc",
+          "discoveryUrl": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "japanese_body_verified",
+          "fragmentVerification": "none",
+          "kind": "documentation",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        }
+      ],
+      "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "f2290788ceb1fd28fbfc4ddc392371dccf392671cffcf8ff361295fe05c475ce": {
+      "version": 6,
+      "checkedAt": "2026-12-01T04:03:57.709Z",
+      "inputUrl": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "inputTitle": "Automation and more in GitHub Copilot for JetBrains",
+      "status": "unconfirmed",
+      "source": {
+        "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+        "status": "verified",
+        "reason": "Fetched original article",
+        "checkedAt": "2026-12-01T04:03:57.836Z",
+        "contentHash": "09cf140bd69973eb922acea05b179e99e5e358ae3606885cd5dc514992d2a157"
+      },
+      "documents": [],
+      "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "1dbaaf67b0e3cfcfe0e02734a0e7199458f0784a0b4e3a1be1139eb4a69c04d5": {
+      "version": 6,
+      "checkedAt": "2026-12-01T04:03:57.854Z",
+      "inputUrl": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "inputTitle": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "status": "verified",
+      "source": {
+        "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "status": "verified",
+        "reason": "Fetched original article",
+        "checkedAt": "2026-12-01T04:03:58.028Z",
+        "contentHash": "a9f1a17dcbeebb118e65153d8f7575a473897a6da063e3168407f27f8da3f6a0"
+      },
+      "documents": [
+        {
+          "url": "https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/code-review#estimated-consumption",
+          "title": "GitHub Copilot コード レビュー",
+          "language": "ja",
+          "checkedAt": "2026-12-01T04:03:58.933Z",
+          "contentHash": "7a36a592a0d5a40038e89a9f6e9589ac736190eb39beb7b7b4d87be3adcfd560",
+          "discoveryUrl": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "japanese_body_verified",
+          "fragmentVerification": "verified",
+          "kind": "documentation",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        }
+      ],
+      "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
     }
   }
 }
