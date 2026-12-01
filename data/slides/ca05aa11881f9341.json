@@ -1,0 +1,97 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ca05aa11881f9341",
+  "title": {
+    "ja": "Claude Opus 4.8 (fast) を Copilot 全体で廃止",
+    "subtitleJa": "11月30日に廃止され、モデルピッカーから消えた。最新の Claude Opus へ移行する",
+    "original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026"
+  },
+  "date": "2026-11-30",
+  "topic": "GitHub Copilot",
+  "status": "retirement",
+  "statusEvidence": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences",
+  "audience": {
+    "who": "Claude Opus 4.8 (fast) をワークフローや連携で指定している開発者と、組織のCopilot管理者",
+    "change": "Anthropicがモデル提供を終了したため、Copilot全体で廃止されモデルピッカーに表示されない",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "モデル指定を、サポートされているモデル（最新の Claude Opus）へ切り替える",
+    "deadline": "2026-11-30"
+  },
+  "timeline": [
+    {
+      "when": "2026-11-30",
+      "label": "Claude Opus 4.8 (fast) を廃止"
+    }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "対象と後継",
+      "priority": "core",
+      "items": [
+        "対象は Copilot Chat、インライン編集、ask／agent モード、コード補完を含む全体験",
+        "推奨される代替は最新の Claude Opus モデル",
+        "Anthropic がモデルへのアクセスを終了したことによる措置"
+      ]
+    },
+    {
+      "id": "admin-action",
+      "heading": "管理者の対応",
+      "priority": "core",
+      "items": [
+        "Business／Enterprise では既定のモデル有効化により、代替モデルが自動で有効になる",
+        "管理者が全体の既定をオフにした場合や明示的に無効化した場合は自動有効化されない",
+        "既定をオフにしている場合は、Copilot設定のモデルポリシーで代替モデルを有効にする"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "廃止されたモデルを削除する操作は不要"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "どの Copilot 機能が影響を受けますか？",
+      "a": "Copilot Chat、インライン編集、ask／agent モード、コード補完を含む、すべての GitHub Copilot 体験で廃止されています。"
+    },
+    {
+      "q": "なぜ廃止されたのですか？",
+      "a": "Anthropic がこのモデルへのアクセスを終了する決定をしたことを受けた措置です。"
+    },
+    {
+      "q": "代わりに何を使えばよいですか？",
+      "a": "推奨される代替は最新の Claude Opus モデルです。ワークフローや連携のモデル指定を、サポートされているモデルへ更新してください。"
+    },
+    {
+      "q": "代替モデルは自動で使えるようになりますか？",
+      "a": "既定のモデル有効化のもと、Business と Enterprise では自動で有効になります。管理者が全体の既定をオフにしたか明示的に無効化した場合は対象外で、モデルポリシーから有効にします。"
+    },
+    {
+      "q": "廃止されたモデルを削除する作業は必要ですか？",
+      "a": "不要です。廃止されたモデルを取り除く操作は必要ありません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026 - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+    },
+    "documents": [
+      {
+        "title": "GitHub Copilotでサポートされている AI モデル - GitHubドキュメント",
+        "url": "https://docs.github.com/ja/copilot/reference/ai-models/supported-models"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+    "https://docs.github.com/ja/copilot/reference/ai-models/supported-models"
+  ]
+}
