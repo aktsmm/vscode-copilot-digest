@@ -4609,5 +4609,38 @@
       "AI Credits従量課金が無効、課金ロック、課金対象顧客なしの場合は自動でMemberになる",
       "ライセンスを持たないメンバー向けの別設定は変更なし"
     ]
+  },
+  "ca05aa11881f9341": {
+    "title": "Claude Opus 4.8 (fast)がCopilotで廃止に",
+    "summary": "Anthropicがモデルの提供を終了したことを受け、2026年11月30日付でClaude Opus 4.8 (fast)がCopilot Chat、インライン編集、askとagentモード、コード補完を含む全体験で廃止されました。モデルピッカーにも表示されません。",
+    "why": "このモデルを使うワークフローや連携は、対応モデルへ切り替える必要があります。",
+    "points": [
+      "推奨代替は最新のClaude Opusモデル",
+      "EnterpriseとBusinessは既定設定なら代替モデルが自動で有効化",
+      "グローバル既定を無効にしている場合はCopilot設定のモデルポリシーで有効化",
+      "廃止済みモデルの削除作業は不要"
+    ]
+  },
+  "99f1203c621dbf07": {
+    "title": "JetBrains版Copilotに自動化(プレビュー)など追加",
+    "summary": "GitHub Copilot for JetBrainsで、定期実行できる自動タスクがプレビューとして使えるようになりました。Microsoft FoundryとAzure OpenAIのモデル設定、IntelliJ IDEAでのCopilotアプリのセッション継続、設定ページの整理も含まれます。",
+    "why": "JetBrains IDEの利用者はプラグインを更新し、2025.2を使っている場合は2025.3以降へ上げる必要があります。",
+    "points": [
+      "Automation(Preview)で自動タスクを定期実行",
+      "Foundry/Azure OpenAIモデルと思考effortをagentで選択可能",
+      "JetBrains MCPサーバー統合は2026.1以降で一般提供",
+      "JetBrains IDE 2025.2のサポートは終了"
+    ]
+  },
+  "38e7f0747aa5534c": {
+    "title": "Copilot code reviewが複数レビュアー構成のLite/Balanced/Maxに刷新",
+    "summary": "Copilot code reviewは、独立した複数のレビュアーを異なるモデルで走らせ、投票またはエージェントによる集約で1つのレビューにまとめる方式へ変わりました。Lite、Balanced、Maxの3段階で、重大なバグの検出率を高めつつノイズを抑えます。",
+    "why": "反復中はLite、マージ前の重要なPRにはMaxと、変更の重要度に応じてティアを選べます。",
+    "points": [
+      "Liteは4台のレビュアーを投票で統合、Balancedは3台をエージェント集約",
+      "Maxは8台のレビュアー構成で、中央値約12分、90パーセンタイルで約20分",
+      "LiteとBalancedは通常約4分で完了",
+      "Maxは1レビューあたり約2件の指摘で、Lite/Balancedは約1.1〜1.2件"
+    ]
   }
 }
