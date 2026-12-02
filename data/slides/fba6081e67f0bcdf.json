@@ -1,0 +1,77 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "fba6081e67f0bcdf",
+  "title": {
+    "ja": "VS Code 1.149: チャット応答の経過時間とトークン数をリアルタイム表示（試験的）",
+    "subtitleJa": "応答中の進行表示に作業時間と出力トークン数が出る。表示位置は設定で変更できる",
+    "original": "Real-time chat response statistics (Experimental)"
+  },
+  "date": "2026-12-02",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code のチャットで、長時間かかるエージェント タスクを実行する開発者",
+    "change": "応答の進行表示に、作業時間と出力トークン数が表示される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "表示を変えたい場合は chat.responseStats と chat.responseStatsTokens を設定する"
+  },
+  "panels": [
+    {
+      "id": "what-shows",
+      "heading": "表示される内容",
+      "priority": "core",
+      "items": [
+        "応答の実行中、下部の進行表示に作業時間と出力トークン数が進行メッセージの後に出る（例: 47s · 879 tokens）",
+        "作業時間には、ユーザーの確認待ちの時間は含まれない"
+      ]
+    },
+    {
+      "id": "settings",
+      "heading": "設定",
+      "priority": "core",
+      "items": [
+        "chat.responseStats: progressWithMessage（既定）/ progress / title / off で表示位置を選ぶ",
+        "chat.responseStatsTokens: speed（Stable の既定）は直近のモデル呼び出しの tk/s、count（Insiders の既定）は応答のここまでの出力トークン数"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "機能は Experimental（試験的）",
+        "speed（例: 62 tk/s）は、エージェントがモデル呼び出しの時間を報告する場合だけ表示される"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "chat.responseStats", "type": "feature", "oneLine": "統計の表示位置を切り替える設定。" },
+    { "term": "chat.responseStatsTokens", "type": "feature", "oneLine": "出力速度かトークン数かを切り替える設定。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.149 のリリース ノート: Real-time chat response statistics (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_149#_real-time-chat-response-statistics-experimental"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_149"
+  ],
+  "qa": [
+    {
+      "q": "何が表示されるようになりますか。",
+      "a": "応答の実行中、応答下部の進行表示の進行メッセージの後に、作業時間と出力トークン数が表示されます（例: 47s · 879 tokens）。作業時間にはユーザーの確認待ちの時間は含まれません。"
+    },
+    {
+      "q": "表示位置や内容は変えられますか。",
+      "a": "chat.responseStats で、進行メッセージの後（progressWithMessage、既定）、進行メッセージの代わり（progress）、チャット タイトルの横（title）、非表示（off）を選べます。"
+    },
+    {
+      "q": "tokens と tk/s のどちらが出ますか。",
+      "a": "chat.responseStatsTokens で決まります。speed は直近のモデル呼び出しの出力速度（Stable の既定）、count は応答のここまでの出力トークン数（Insiders の既定）です。speed はエージェントがモデル呼び出しの時間を報告する場合だけ表示されます。"
+    }
+  ]
+}
