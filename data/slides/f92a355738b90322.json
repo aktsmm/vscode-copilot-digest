@@ -1,0 +1,76 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "f92a355738b90322",
+  "title": {
+    "ja": "VS Code 1.150 Insiders: Worktree Cleanup の改善と workspace.isAgentManaged の確定",
+    "subtitleJa": "Worktree Cleanup にマシン別の絞り込みと更新操作を追加。拡張機能は agent 管理のワークスペースを検出可能に",
+    "original": "Visual Studio Code 1.150 (Insiders)"
+  },
+  "date": "2026-12-02",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code Insiders で worktree を管理する人と、agent 管理のワークスペースを検出したい拡張機能の開発者",
+    "change": "Worktree Cleanup でマシン別の絞り込みと一覧の更新ができ、workspace.isAgentManaged が確定した",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "Insiders ビルドの変更。必要に応じて Insiders で試す"
+  },
+  "panels": [
+    {
+      "id": "worktree-cleanup",
+      "heading": "Worktree の整理",
+      "priority": "core",
+      "items": [
+        "worktree をマシン別に絞り込める（リモート マシンでの絞り込みの要望に対応）",
+        "Refresh Worktrees で、完了済みのクリーンアップ項目を一覧から消せる",
+        "バックグラウンドでのスケジュールの仕組みと、全体の削除の進捗が表示される"
+      ]
+    },
+    {
+      "id": "extension-api",
+      "heading": "拡張機能向け",
+      "priority": "core",
+      "items": [
+        "workspace.isAgentManaged が確定（finalize）された",
+        "拡張機能は、agent が管理するワークスペースで動作しているかを検出できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "対象は 1.150 の Insiders ビルドで、リリース ノートは機能の追加に合わせて更新される"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Insiders", "type": "product", "oneLine": "新機能をいち早く試せる VS Code のビルド。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150 (Insiders)",
+      "url": "https://code.visualstudio.com/updates/v1_150"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150"
+  ],
+  "qa": [
+    {
+      "q": "この変更はどのビルドで使えますか？",
+      "a": "このリリース ノートは 1.150 の Insiders ビルドを対象としており、新機能が追加されるたびに更新されます。"
+    },
+    {
+      "q": "Worktree Cleanup で何が変わりますか？",
+      "a": "マシン別の絞り込み、Refresh Worktrees による完了済み項目の消去、バックグラウンドのスケジュールと全体の削除進捗の説明が加わります。"
+    },
+    {
+      "q": "拡張機能は何ができるようになりますか？",
+      "a": "workspace.isAgentManaged が確定し、拡張機能が agent 管理のワークスペースで動作しているかを検出できます。"
+    }
+  ]
+}
