@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "fdd50ca4a450e8ee",
+  "title": {
+    "ja": "GitHub 可用性レポート 2026年10月：8 件のインシデントと Azure 移行の進捗",
+    "subtitleJa": "10 月は 8 件で性能低下。Azure Central US への移行は 151 サービス中 140 に到達",
+    "original": "GitHub availability report: October 2026"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "GitHub Actions、Copilot、API、Git 操作を業務で使う開発者と管理者",
+    "change": "10 月に 8 件のインシデントが発生。原因と再発防止策が公表され、Azure 移行も進んだ",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "影響があった機能と再発防止策を把握し、障害時は status ページで状況を確認する"
+  },
+  "panels": [
+    {
+      "id": "azure-progress",
+      "heading": "Azure 移行と容量",
+      "priority": "core",
+      "items": [
+        "11 月 9 日時点で、151 の本番サービスのうち 140、MySQL プライマリ 50 のうち 32 が Azure Central US で稼働",
+        "Central US の Kubernetes クラスター 9 つすべてで計算容量を拡張し、容量は 2 倍超に",
+        "East US 3 の構築は計画より約 1 週間遅れ。最初の検証済みトラフィック移行は 12 月第 1 週"
+      ]
+    },
+    {
+      "id": "incidents",
+      "heading": "主なインシデントと影響",
+      "priority": "core",
+      "items": [
+        "10/5 Actions: GitHub ホステッド ランナーのジョブが長く待機（セルフホスト ランナーは影響なし）",
+        "10/7 書き込み障害 2 回: push やサインイン、PR・Issue の更新でエラー。保存済みデータは失われず",
+        "10/28 Copilot: 複数の GPT 系モデルで約 10 件に 1 件が失敗。別のモデルを選べば回避できた",
+        "10/29 Azure ネットワーク障害は Central US の 3 つの可用性ゾーンすべてに影響"
+      ]
+    },
+    {
+      "id": "measures",
+      "heading": "再発防止策",
+      "priority": "detail",
+      "items": [
+        "Actions のエンドポイントを効率的な経路へ移し、データベース読み取りのピークを 85% 削減",
+        "リポジトリ トピック検索は 3 文字以上を必須にし、遅い・打ち切りクエリを約 98% 削減"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "GitHub Enterprise Importer", "type": "product", "oneLine": "10/6 の障害で、大きなクエリを共有データベースに送り負荷を高めた移行ツール。" },
+    { "term": "Auto model selection", "type": "feature", "oneLine": "10/28 の障害で、一部のリクエストを影響のないモデルへ振り分けてエラーを減らした機能。" }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub availability report: October 2026 - The GitHub Blog",
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-october-2026/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/news-insights/company-news/github-availability-report-october-2026/"
+  ],
+  "qa": [
+    {
+      "q": "10 月のインシデントは何件で、Copilot への影響は？",
+      "a": "記事によると 8 件です。Copilot は 10/28 に複数の GPT 系モデルで約 10 件に 1 件のリクエストが失敗しました。他のモデルは動作し、別のモデルを選べば回避できました。Auto model selection でもエラーが減りました。"
+    },
+    {
+      "q": "10/28 の Copilot 障害の原因は？",
+      "a": "上流のモデル プロバイダーへの認証に使う資格情報が無効になり、リクエストが拒否されたためです。新しい資格情報を作成して順次展開し、復旧しました。"
+    },
+    {
+      "q": "10/7 の書き込み障害でデータは失われた？",
+      "a": "いいえ。保存済みのデータは失われず、障害中に失敗した操作も復旧後の再試行で成功したと記事に書かれています。"
+    },
+    {
+      "q": "Actions のジョブが待機した 10/5 は全ランナーが対象？",
+      "a": "対象は GitHub ホステッド ランナーです。セルフホスト ランナーは影響を受けませんでした。"
+    },
+    {
+      "q": "Azure 移行は今どこまで進んでいる？",
+      "a": "11 月 9 日時点で 151 の本番サービスのうち 140、MySQL プライマリ 50 のうち 32 が Azure Central US で稼働しています。East US 3 の構築は約 1 週間遅れで、12 月第 1 週に最初の検証済みトラフィック移行を始める予定です。"
+    }
+  ]
+}
