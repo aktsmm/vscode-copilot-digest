@@ -3,7 +3,7 @@ Copy as Markdown
 View as Markdown
 Ask in VS Code
 Ask in VS Code Insiders
-The Agents window provides an agent-first interface in Visual Studio Code for delegating and coordinating tasks across projects. Run independent tasks in parallel, monitor their progress, and review results in one place. Use chat in the editor when you want to collaborate with an agent alongside the code you're editing or debugging.
+The Agents window provides an agent-first interface in Visual Studio Code for delegating tasks, switching between concurrent sessions, and tracking multi-day work within a single repository or across projects. Run independent tasks in parallel, monitor their progress, and review results in one place. Use chat in the editor when you want to collaborate with an agent alongside the code you're editing or debugging.
 This guide follows the workflow from choosing where an agent makes changes to monitoring, validating, and integrating its work. Start with one task, then add independent tasks as needed. If you're new to agent-assisted coding, first complete the agents quickstart.
 H2: Open the Agents window
 Select Open in Agents in the VS Code title bar, or run Chat: Open Agents window from the Command Palette (⇧⌘P (Windows, Linux Ctrl+Shift+P)). The window opens alongside your main editor window.
@@ -98,7 +98,7 @@ To schedule a one-time request for a later time instead of sending it immediatel
  Send Later in the Agents window is experimental and might change or be removed.
 .
 H2: Work with multiple sessions
-You can run multiple agent sessions in parallel, either in the same project or across different projects. Each session has its own conversation and task context, so you can delegate independent work and review one result while another session continues. For example, one session can implement a feature in one project while another investigates a bug in a different project.
+You can run multiple agent sessions in parallel, either in the same repository or across different projects. Each session keeps its own conversation and task context, so you can switch between active tasks, review one result while another session continues, and return to ongoing work across multiple days. For example, one session can implement a feature in a separate worktree while another investigates a bug or tracks a pull request review in the same repository.
 Use separate sessions for independent tasks you want to track and review separately. For related conversations you want to keep together, work with multiple chats in a session.
 To add another task, select New Session, choose its project, and submit a prompt. You don't need to wait for the other sessions to finish. Switch between them in the sessions list to check progress, answer questions, or give feedback. Sessions can run in parallel without being displayed side by side. To keep several conversations visible together or move a chat to another display, arrange sessions in a grid or open chats in separate windows.
 For parallel changes in the same repository, use separate worktrees to keep edits apart. Separate sessions or chats don't automatically isolate files: those using the same folder can edit the same files. Choose tasks that can proceed independently. If one depends on another's result, complete that prerequisite first. For a walkthrough, follow Delegate two tasks without mixing their changes.
@@ -106,7 +106,7 @@ Use the sessions list to check status and change statistics. Select a session to
 If it needs input, answer its question or review the approval request.
 While it works, check that its changes stay within the task's scope. Send corrections to that session, not another task's conversation.
 When it finishes, review and validate the result. A completed response isn't proof that the task is correct.
-Confirm the active session before sending feedback or running commands. For steering and stopping requests, see Use chat. To group, pin, or prioritize sessions that need attention, see Organize and triage sessions.
+Confirm the active session before sending feedback or running commands. For steering and stopping requests, see Use chat. For multi-day or high-volume work, use Inbox mode, pinning, and custom groups to keep ongoing sessions visible and triage what needs your attention next.
 H2: Review and finish an agent session
 When an agent finishes a task, use the Agents window to review its changes, request revisions, and validate the result. Once the work meets your requirements, commit the changes and integrate them into your project, either locally or through a pull request.
 Select the session you want to review to make its files, changes, and tools active.
