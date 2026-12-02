@@ -1,0 +1,89 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "1e171f9110990197",
+  "title": {
+    "ja": "GitHub のコマンド パレットを作り直し、一般提供（GA）に",
+    "subtitleJa": "5 年間の機能プレビューを経て全ユーザーに提供。キーボード操作とアクセシビリティを改善",
+    "original": "The GitHub command palette, rebuilt"
+  },
+  "date": "2026-12-01",
+  "topic": "GitHub Platform",
+  "status": "ga",
+  "statusEvidence": "it's now generally available. After five years in feature preview",
+  "audience": {
+    "who": "GitHub.com をキーボードで操作したい開発者、スクリーン リーダーを使う利用者",
+    "change": "作り直されたコマンド パレットが全ユーザーに提供され、どこからでも Ctrl+K / Command+K で開ける",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Ctrl+K（Mac は Command+K）で開く。ショートカットが競合する場合はカスタマイズする"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "GitHub.com のどこからでも Ctrl+K（Windows/Linux）または Command+K（Mac）で開く",
+        "リポジトリ、ユーザー、組織、issue、pull request、ファイル、プロジェクト、ディスカッション、チームを横断して移動・検索できる",
+        "コマンド モード（>）で、テーマの変更や issue・リポジトリの作成をキーボードのまま実行できる"
+      ]
+    },
+    {
+      "id": "features",
+      "heading": "できること",
+      "priority": "core",
+      "items": [
+        "結果の URL のコピーや、新しいタブで開くことができる",
+        "検索範囲をリポジトリ、オーナー、GitHub 全体に絞れる",
+        "パレットを開くキーボード ショートカットをカスタマイズできる"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "heading": "改善点",
+      "priority": "detail",
+      "items": [
+        "従来版でスクリーン リーダーやキーボードだけでは使いにくかった問題を解消"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "コマンド モード", "type": "feature", "oneLine": "> を入力して、テーマ変更や作成などの操作を実行するモード。" }
+  ],
+  "suggestions": [
+    "メニューを何度もクリックして移動していた操作を、パレットの検索に置き換える"
+  ],
+  "qa": [
+    {
+      "q": "どうやって開きますか？",
+      "a": "GitHub.com のどこからでも、Windows/Linux は Ctrl+K、Mac は Command+K で開けます。"
+    },
+    {
+      "q": "何を検索できますか？",
+      "a": "リポジトリ、ユーザー、組織、issue、pull request、ファイル、プロジェクト、ディスカッション、チームを検索・移動できます。範囲はリポジトリ、オーナー、GitHub 全体から選べます。"
+    },
+    {
+      "q": "コマンドも実行できますか？",
+      "a": "> を入力してコマンド モードに切り替えると、テーマの変更や issue・リポジトリの作成など、キーボードから操作できます。"
+    },
+    {
+      "q": "ショートカットは変えられますか？",
+      "a": "はい。パレットを開くキーボード ショートカットをカスタマイズできます。詳細は GitHub Docs のコマンド パレットのページにあります。"
+    },
+    {
+      "q": "以前のコマンド パレットとの違いは？",
+      "a": "ゼロから作り直され、5 年間の機能プレビューを経て全員に提供されます。スクリーン リーダーやキーボードのみでの使いにくさも解消されています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "The GitHub command palette, rebuilt - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/"
+  ]
+}
