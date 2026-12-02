@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "0697d29e8ca7408c",
+  "title": {
+    "ja": "Copilot for JetBrains に、自動化タスクとモデル設定の拡充",
+    "subtitleJa": "定期実行する自動化タスク（Preview）と Foundry・Azure OpenAI モデルを追加",
+    "original": "Automation and more in GitHub Copilot for JetBrains"
+  },
+  "date": "2026-11-30",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "JetBrains IDE で GitHub Copilot を使う開発者",
+    "change": "自動化タスクを定期実行でき、Copilot agent で Foundry・Azure OpenAI モデルを選べる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "プラグインを最新版に更新する。JetBrains IDE 2025.2 を使っている場合は 2025.3 以降へ"
+  },
+  "panels": [
+    {
+      "id": "whats-new",
+      "heading": "追加された機能",
+      "priority": "core",
+      "items": [
+        "自動化（Preview）：自動化タスクを作成し、定期的なスケジュールで実行できる",
+        "Copilot agent で Microsoft Foundry と Azure OpenAI のモデルを設定し、思考の強度（thinking effort）を選べる",
+        "カスタム エージェントは、優先モデルの一覧で最初に使えるモデルを自動で使う"
+      ]
+    },
+    {
+      "id": "continue-session",
+      "heading": "使える場所と引き継ぎ",
+      "priority": "core",
+      "items": [
+        "Copilot アプリのセッションを開くと、IntelliJ IDEA がそのセッションへ直接移動する",
+        "JetBrains 組み込みの MCP サーバー連携は、JetBrains IDE 2026.1 以降で GA"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "JetBrains IDE 2025.2 は非対応。2025.3 以降へのアップグレードが必要",
+        "Maven プロジェクトを開く・インポートすると、脆弱性チェックが依存関係の座標を GitHub Advisory Database に再び送る"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Copilot agent", "type": "feature", "oneLine": "JetBrains 向け Copilot で、モデルを選んで作業を進めるエージェント機能。" }
+  ],
+  "qa": [
+    {
+      "q": "自動化タスクは正式版ですか。",
+      "a": "いいえ。記事では「Automation (Preview)」とされており、Copilot for JetBrains で自動化タスクを作成し、定期的なスケジュールで実行できるようになりました。"
+    },
+    {
+      "q": "どのモデルが新しく設定できますか。",
+      "a": "Copilot agent で Microsoft Foundry と Azure OpenAI のモデルを設定でき、思考の強度（thinking effort）も選べます。カスタム エージェントは、優先モデルの一覧で最初に使えるモデルを自動で使います。"
+    },
+    {
+      "q": "JetBrains IDE 2025.2 はどうなりますか。",
+      "a": "GitHub Copilot は JetBrains IDE 2025.2 をサポートしなくなりました。Copilot の更新を受け続けるには 2025.3 以降へアップグレードしてください。"
+    },
+    {
+      "q": "JetBrains の MCP サーバー連携は使えますか。",
+      "a": "組み込みの JetBrains MCP サーバー連携は、JetBrains IDE 2026.1 以降で GA になりました。"
+    },
+    {
+      "q": "更新するにはどうしますか。",
+      "a": "GitHub Copilot プラグインを最新版にインストールまたは更新します。フィードバックは IDE 内のフィードバック機能や、GitHub Copilot for JetBrains IDEs の issues で送れます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Automation and more in GitHub Copilot for JetBrains - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+  ]
+}
