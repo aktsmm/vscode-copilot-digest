@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "471d51c016b4bafb",
+  "title": {
+    "ja": "GitHub.com の通知、購読の挙動を予測しやすく移行",
+    "subtitleJa": "12 月 1 日から 1 週間かけて移行。通常の操作では再購読されず、通知理由は優先順位で決まる",
+    "original": "More predictable notifications on GitHub.com"
+  },
+  "date": "2026-11-24",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "GitHub.com の通知をフィルターや自動化で扱っている開発者（GitHub Enterprise Server は対象外）",
+    "change": "コメントなどで再購読されなくなり、通知理由の表示とメール ヘッダーの内容が変わる",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "通知理由でフィルターや自動化をしている場合は、ルールを見直す",
+    "deadline": "2026-12-01"
+  },
+  "timeline": [
+    { "when": "2026-12-01", "label": "通知の移行を開始（1 週間かけて実施）" }
+  ],
+  "panels": [
+    {
+      "id": "subscription",
+      "heading": "購読の変更点",
+      "priority": "core",
+      "items": [
+        "手動で購読解除後、コメント・レビュー送信・状態変更・マージ キューの操作では再購読されない",
+        "メンション・アサイン・レビュー依頼は、引き続き再購読される",
+        "チーム メンションの削除やチーム脱退で通知が止まり、通知が減ることがある"
+      ]
+    },
+    {
+      "id": "reasons",
+      "heading": "通知理由の変更点",
+      "priority": "core",
+      "items": [
+        "受信トレイとメール フッターの理由は、直近の操作ではなく優先順位で決まる",
+        "順序: mention、team mention、assign、review requested、comment、manual、author、state change、subscribed",
+        "メール ヘッダーに、該当するすべての通知理由が入る"
+      ]
+    },
+    {
+      "id": "cautions",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Subscriptions ページには、手動で購読したスレッドだけが表示される",
+        "一括の購読解除などは通知の受信トレイで行う"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "team mention", "type": "term", "oneLine": "リポジトリのセキュリティ アドバイザリのコメントでチームがメンションされた場合も、この理由で表示される。" }
+  ],
+  "references": {
+    "source": {
+      "title": "More predictable notifications on GitHub.com - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com/"
+    }
+  },
+  "qa": [
+    {
+      "q": "対応は必要ですか。",
+      "a": "対応は必須ではありません。ただし通知理由に基づくフィルターや自動化を使っている場合、表示される理由が変わることがあるため、ルールの見直しが記載されています。"
+    },
+    {
+      "q": "いつ、誰に適用されますか。",
+      "a": "2026 年 12 月 1 日から 1 週間かけて GitHub.com で移行されます。移行中は、ユーザーによって通知の挙動が異なる場合があります。GitHub Enterprise Server は対象外です。"
+    },
+    {
+      "q": "購読解除したスレッドにコメントしたらどうなりますか。",
+      "a": "再購読されず、解除したままになります。メンション、アサイン、レビュー依頼は注意を求める操作のため、引き続き再購読されます。"
+    },
+    {
+      "q": "通知の設定やウォッチは変わりますか。",
+      "a": "通知設定、ウォッチ中のリポジトリ、カスタムのスレッド購読、配信済みの通知は変わりません。"
+    }
+  ],
+  "evidence": [
+    "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com/"
+  ]
+}
