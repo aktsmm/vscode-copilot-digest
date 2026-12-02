@@ -1,36 +1,109 @@
 {
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T11:56:01.161Z",
+  "generatedAt": "2026-12-02T16:53:56.670Z",
   "latestRun": {
-    "generatedAt": "2026-12-02T11:56:01.161Z",
-    "newEventsCount": 12,
+    "generatedAt": "2026-12-02T16:53:56.670Z",
+    "newEventsCount": 4,
     "newEventIds": [
-      "vscode-updates:1464202386b4c73016566c56dd558636354162ec6a8fa348ca1b704331f3314d",
-      "vscode-release-notes-1-109:a5e6d6743efb65e19023017f0b75f2e905cc035760b0d1a36fdc7b45ae5174be",
-      "vscode-docs-agents-window:b795e7eaddaf683e674cc6c52ae758c4972d4fa7d84b01314c9fbf039ebd69e4",
-      "vscode-docs-agents-remote-sessions:9373a63add179a577b7174d57c976e04dfc0bf0a6d00fc4b87d2f7ea0464ef20",
-      "vscode-release-notes-1-149:section:080c8878ecaad8f14e63a3a2319c179b77555ae78b576549b61da347ad569bea",
-      "vscode-release-notes-1-149:section:d3648bc9874343b1c9c14336fa74fc68b6f050c7ea4b09688f992e591f0bcf5e",
-      "vscode-release-notes-1-149:section:5249dd0f071c654fc816b4dc35c0c88119e1f3ddaa14a45703ad06df18cfa2c0",
-      "vscode-release-notes-1-149:section:01d524d18718ee6293a90aa60f9f6fddebe271b7dc54c91bad330d7ca5c3d77f",
-      "vscode-release-notes-1-149:section:657d492382ead9afae9096f3b948b79f012d204cc719adcadccf1e663da91fa4",
-      "vscode-release-notes-1-149:section:b18b75c0914abe00dbaf99a1ffeeb274b925f9fa365364f1017abfb1a4fa5ac2",
-      "vscode-release-notes-1-149:section:a46c694e205f0defa5f1e97cfd0ae05fd32b4be92d630dc679f5eeb19a22af92",
-      "vscode-release-notes-1-149:section:b7958cc0ca396eb003fb32e28813c1813ccef49f56e56499575bf4299979f8dc"
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "copilot-whats-new:6661ded9faf7b16e2f5ca62ee53ee854f9b7ce4a11be311d7d6942bff2d10fed"
     ],
     "errorCount": 0,
-    "skippedLowInformationEvents": [
-      {
-        "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_150",
-        "sourceId": "vscode-feed",
-        "title": "Visual Studio Code 1.150 (Insiders)",
-        "fallbackMarkers": [
-          "Visual Studio Code 関連の更新。日々の開発フローや agent 利用に効く変更点を確認しておきたい。"
-        ]
-      }
-    ]
+    "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:6661ded9faf7b16e2f5ca62ee53ee854f9b7ce4a11be311d7d6942bff2d10fed",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-02T16:53:53.828Z",
+      "publishedAt": "2026-12-02T16:53:53.824Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.2Retiredpull_request_target enforcement begins December 2Actions",
+          "Actions"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T16:53:50.980Z",
+      "publishedAt": "2026-12-02T16:31:54.000Z",
+      "title": "Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the…\nThe post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog.",
+      "categories": [
+        "Announcement",
+        "Account Management",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T16:53:50.980Z",
+      "publishedAt": "2026-12-02T16:07:21.000Z",
+      "title": "Usage reports now include a user ID column",
+      "url": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+      "summary": "Usage reports that include a username column now include a user_id column next to it. The column contains the ID of the account that generated the usage, including bot accounts, and it's empty for us…\nThe post Usage reports now include a user ID column appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Account Management",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T16:53:50.980Z",
+      "publishedAt": "2026-12-02T13:44:10.000Z",
+      "title": "pull_request_target enforcement begins December 2",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+      "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al…\nThe post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Actions"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
     {
       "eventId": "copilot-whats-new:7f8d0d224ec489da7e3e89a3e9a918ed3076f561cbe633c469272eb06afc71a5",
       "sourceId": "copilot-whats-new",
@@ -315,6 +388,23 @@
       "sectionHeading": "Chat",
       "sectionTitle": "Real-time chat response statistics (Experimental)",
       "score": 4
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_150",
+      "sourceId": "vscode-feed",
+      "sourceName": "vscode feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T11:56:01.161Z",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150 (Insiders)",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Follow us on LinkedIn, X, Bluesky, Instagram | Follow Insiders Changelog on X or Bluesky Welcome to the 1.150 Insiders release of Visual Studio Code.",
+      "categories": [
+        "copilot"
+      ],
+      "isFutureDated": false,
+      "score": 3,
+      "backfilled": true
     },
     {
       "eventId": "github-changelog:https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
@@ -778,23 +868,6 @@
         "Commit changes"
       ],
       "score": 2
-    },
-    {
-      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_150",
-      "sourceId": "vscode-feed",
-      "sourceName": "vscode feed",
-      "kind": "feed_entry",
-      "detectedAt": "2026-12-02T11:56:01.161Z",
-      "publishedAt": "2026-12-02T00:00:00.000Z",
-      "title": "Visual Studio Code 1.150 (Insiders)",
-      "url": "https://code.visualstudio.com/updates/v1_150",
-      "summary": "Follow us on LinkedIn, X, Bluesky, Instagram | Follow Insiders Changelog on X or Bluesky Welcome to the 1.150 Insiders release of Visual Studio Code.",
-      "categories": [
-        "copilot"
-      ],
-      "isFutureDated": false,
-      "score": 3,
-      "backfilled": true
     }
   ],
   "errors": []
