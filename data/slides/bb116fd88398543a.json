@@ -1,0 +1,82 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "bb116fd88398543a",
+  "title": {
+    "ja": "OSS の新プロジェクト Replica とアクセシビリティ フレームワーク",
+    "subtitleJa": "デザイン用ハーネス Replica と、ACCESSIBILITY.md を軸にした枠組みを公開",
+    "original": "The best things in open source are built together"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "OSS のメンテナー、デザイナー、アクセシビリティに取り組む開発者",
+    "change": "デザイン用の Replica と、4 段階の Open Source Accessibility Framework が OSS として公開された",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "自分のプロジェクトに合うなら、Replica や ACCESSIBILITY.md の導入を検討する"
+  },
+  "panels": [
+    {
+      "id": "replica",
+      "heading": "Replica（デザイン）",
+      "priority": "core",
+      "items": [
+        "デザイン システム内で AI で作ったプロトタイプを作り、GitHub Copilot と並べて改善できる",
+        "Replica Hub に公開して、チームでコメントを受けながら反復できる",
+        "各操作とコメントから良し悪しを学習し、使うほど改善する。OSS なので改変も可能"
+      ]
+    },
+    {
+      "id": "a11y-framework",
+      "heading": "アクセシビリティ フレームワーク",
+      "priority": "core",
+      "items": [
+        "外部のコントリビューターと共同で作られ、先月公開された",
+        "4 つのフェーズで、アクセシビリティの目標を公開で追跡できる進捗にする",
+        "ACCESSIBILITY.md はリポジトリ概要ページに表示される"
+      ]
+    },
+    {
+      "id": "accessibility-md",
+      "heading": "ACCESSIBILITY.md の内容",
+      "priority": "detail",
+      "items": [
+        "目標、コントリビューターへの期待、対応環境、既知の制限、障壁の報告方法を書く"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Replica", "type": "product", "oneLine": "GitHub のデザインチームが公開した、OSS のデザイン ハーネス。" },
+    { "term": "ACCESSIBILITY.md", "type": "feature", "oneLine": "プロジェクトのアクセシビリティ方針を 1 か所に示すファイル。" }
+  ],
+  "references": {
+    "source": {
+      "title": "The best things in open source are built together - The GitHub Blog",
+      "url": "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/open-source/maintainers/the-best-things-in-open-source-are-built-together/"
+  ],
+  "qa": [
+    {
+      "q": "Replica では何ができますか？",
+      "a": "デザイン システム内で AI で作ったプロトタイプを作り、GitHub Copilot と並べて改善できます。Replica Hub に公開してチームでコメントを受け、反復することもできます。"
+    },
+    {
+      "q": "Replica は改変して使えますか？",
+      "a": "はい。Replica は OSS なので、チームの製品やワークフローに合わせて自由に手を加えられると記事は述べています。"
+    },
+    {
+      "q": "ACCESSIBILITY.md には何を書きますか？",
+      "a": "アクセシビリティの目標、コントリビューターへの期待、対応環境、既知の制限、障壁の報告手順を書きます。リポジトリの概要ページに表示されます。"
+    },
+    {
+      "q": "Accessibility Framework はどんな仕組みですか？",
+      "a": "4 つのフェーズからなる説明責任のモデルで、プロジェクトとアクセシビリティの目標を、公開で追跡できる進捗に変えます。外部のコントリビューターと共同で作られ、先月公開されました。"
+    }
+  ]
+}
