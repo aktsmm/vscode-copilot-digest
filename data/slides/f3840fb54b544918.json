@@ -1,0 +1,95 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "f3840fb54b544918",
+  "title": {
+    "ja": "Agent Host Protocol: 端末をまたいで続くエージェント セッションの基盤",
+    "subtitleJa": "VS Code と GitHub の各画面が同じオープン プロトコルで、セッションを引き継げる",
+    "original": "Building the Agent Host Protocol for sessions that continue across devices"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot のエージェント セッションを複数の環境で使う開発者と、独自クライアントを作る開発者",
+    "change": "Copilot アプリ、クラウド サンドボックス、VS Code のセッションが共通のプロトコルで動く",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "独自アプリや社内ツールにエージェントを組み込むなら、公開されたプロトコルとサンプルを使う"
+  },
+  "panels": [
+    {
+      "id": "what-changed",
+      "heading": "仕組み",
+      "priority": "core",
+      "items": [
+        "AHP は VS Code で作られ、GitHub 全体で採用されたオープン標準",
+        "ローカルの Copilot アプリ、クラウド サンドボックス、VS Code のセッションが同じプロトコルを共有する",
+        "チャネル単位の構成で、サーバーは root・session・chat チャネルの実装が必須"
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Copilot アプリ: Experimental > Direct Connections を有効にし、Environments > Add Agent Host Protocol Host で接続",
+        "VS Code: Agents ウィンドウの Add Remote Agent Host で接続",
+        "ターミナルで code agent host を実行すると VS Code のエージェント ホストを単体で起動でき、code agent endpoints でエンドポイントを確認できる"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "ライブラリは Rust、TypeScript、Kotlin、Swift、.NET、Go で提供される",
+        "VS Code のホストは TypeScript、GitHub のホストは Rust の別実装"
+      ]
+    },
+    {
+      "id": "design",
+      "heading": "設計上の特徴",
+      "priority": "detail",
+      "items": [
+        "状態はサーバーが管理し、クライアントはアクションを送る。再接続時は未送信のアクションを再送できる",
+        "エージェントの動作は規定せず、エージェントとのやり取りに集中する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Agent Host Protocol (AHP)", "type": "term", "oneLine": "複数のクライアントが同じエージェントを扱うための、オープンなプロトコル。" },
+    { "term": "チャネル", "type": "term", "oneLine": "URI で識別される、AHP の最も大きな機能単位。" }
+  ],
+  "suggestions": [
+    "独自アプリへの組み込みは、公開されているサンプルから始める"
+  ],
+  "qa": [
+    {
+      "q": "AHP とは何ですか。",
+      "a": "VS Code で作られ GitHub 全体で採用されている、エージェント セッションのためのオープン標準です。エディター、アプリ、モバイル、クラウドなどのクライアントが同じエージェント、履歴、状態を見られるようにします。"
+    },
+    {
+      "q": "Copilot アプリから接続するにはどうしますか。",
+      "a": "Experimental > Direct Connections を有効にし、Environments > Add Agent Host Protocol Host を選びます。VS Code では Agents ウィンドウの Add Remote Agent Host を使います。"
+    },
+    {
+      "q": "自分のクライアントを作れますか。",
+      "a": "プロトコルはオープンで、Rust、TypeScript、Kotlin、Swift、.NET、Go のライブラリがあります。GitHub 上にサンプルも公開されています。"
+    },
+    {
+      "q": "VS Code のエージェント ホストを単体で動かせますか。",
+      "a": "ターミナルで code agent host を実行すると単体のホストを起動できます。エディター側のエンドポイントは code agent endpoints で確認できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Building the Agent Host Protocol for sessions that continue across devices - The GitHub Blog",
+      "url": "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/"
+  ]
+}
