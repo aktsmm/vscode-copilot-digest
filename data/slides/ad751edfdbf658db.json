@@ -1,0 +1,102 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ad751edfdbf658db",
+  "title": {
+    "ja": "VS Code 1.149: モデル ルーターをフォームで作成・管理できる構成エディター",
+    "subtitleJa": "YAML を書かずにルーターを作成でき、ルーティングの判断内容も確認できる",
+    "original": "Model router configuration editor (Experimental)"
+  },
+  "date": "2026-12-02",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "チャットで用途ごとにモデルを使い分けたい VS Code の Copilot ユーザー",
+    "change": "Model Routers タブのフォームでルーターを作成でき、選ばれたルートの理由を確認できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すなら chat.copilot.modelRouter.enabled を有効にして Model Routers タブから作成する"
+  },
+  "panels": [
+    {
+      "id": "where",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "実験的機能。設定 chat.copilot.modelRouter.enabled で有効にする",
+        "VS Code Insiders の Copilot harness セッション（デスクトップ）向けで、既定はオフ"
+      ]
+    },
+    {
+      "id": "how",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "コマンド パレットの Chat: Manage Language Models から Model Routers タブを開く",
+        "Add Router で名前と説明を入れ、ルートごとにモデルと使う場面を指定する",
+        "モデル ピッカーの Routers タブでルーターを選ぶ。New Router でチャットから追加も可能",
+        "chat.defaultModel を model-router:daily-driver の形にすると新規チャットを既定でルーターにできる"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "ルートは最大 10 件。該当なしのときは先頭の利用可能なルートが使われる",
+        "ルーターは ~/.agents/model-routers/ に <name>.model-router.yaml として保存される"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "応答上のルーティング行を選ぶと、各ルートのスコアや判断にかかった時間を確認できる",
+        "リモート ウィンドウではフォーム編集は使えず、Add Router は /model-router スキルのチャットを開く"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "モデル ルーター", "type": "feature", "oneLine": "作業の種類ごとに使うモデルを定義し、チャットごとにルートを選ばせる仕組み。" },
+    { "term": "Route switching", "type": "feature", "oneLine": "作業内容が明確に変わったときにチャットが別のルートへ移れるようにする設定。" }
+  ],
+  "suggestions": [
+    "ルートの文面を整えたいときは、More Actions の Edit with AI を使う"
+  ],
+  "qa": [
+    {
+      "q": "モデル ルーターはすぐ使えますか。",
+      "a": "実験的機能で既定はオフです。chat.copilot.modelRouter.enabled を有効にします。ドキュメントでは、VS Code Insiders のデスクトップの Copilot harness セッションで使えるとされています。"
+    },
+    {
+      "q": "ルーターはどうやって作りますか。",
+      "a": "Chat: Manage Language Models から Model Routers タブを開き、Add Router で名前と説明、ルートごとのモデルと使う場面を入力して Create を選びます。YAML を直接書く必要はありません。"
+    },
+    {
+      "q": "なぜそのルートが選ばれたか確認できますか。",
+      "a": "応答の上のルーティング行を選ぶと、提示されたルート、決定モデルが付けたスコア、送られた内容、判断にかかった時間を確認できます。"
+    },
+    {
+      "q": "ルートはいくつまで作れますか。",
+      "a": "1 つのルーターにつき最大 10 件です。最初のリクエストにどのルートも明確に合わない場合は、最初の利用可能なルートが使われます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.149 - Model router configuration editor (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_149#_model-router-configuration-editor-experimental"
+    },
+    "documents": [
+      {
+        "title": "Automatic model selection and routing in VS Code",
+        "url": "https://code.visualstudio.com/docs/agent-customization/automatic-model-selection"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_149#_model-router-configuration-editor-experimental",
+    "https://code.visualstudio.com/docs/agent-customization/automatic-model-selection"
+  ]
+}
