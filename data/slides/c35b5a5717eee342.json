@@ -1,0 +1,73 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c35b5a5717eee342",
+  "title": {
+    "ja": "Agents ウィンドウから PR に直接コメントを追加（試験的）",
+    "subtitleJa": "diff の行から Add PR Comment を選ぶと、エージェントに送らず PR に投稿できる",
+    "original": "Add pull request comments from the Agents window (Experimental)"
+  },
+  "date": "2026-12-02",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code の Agents ウィンドウでセッションの PR をレビューする開発者",
+    "change": "GitHub に切り替えずに、PR の diff の行へレビュー コメントを投稿できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すなら 2 つの試験的設定を有効にする"
+  },
+  "beforeAfter": {
+    "before": "セッションの PR にレビュー コメントを残すには GitHub に切り替える必要があった",
+    "after": "Agents ウィンドウの PR diff で行にコメントし、Add PR Comment で PR に投稿できる"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "chat.experimental.agentsWindowPRComments を有効にする",
+        "chat.experimental.agentsWindowEditorComments も有効にする",
+        "Agents ウィンドウで PR の diff の行にコメントし、Add PR Comment を選ぶ"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Add PR Comment は PR に投稿され、エージェントには送られない",
+        "機能は試験的（Experimental）として提供されている"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Agents ウィンドウ", "type": "feature", "oneLine": "VS Code でエージェントのセッションとその PR の変更を扱う画面。" }
+  ],
+  "qa": [
+    {
+      "q": "どうすれば使えるようになりますか？",
+      "a": "chat.experimental.agentsWindowPRComments と chat.experimental.agentsWindowEditorComments の 2 つの設定を有効にします。有効にすると、Agents ウィンドウの PR diff の行にコメントして Add PR Comment を選べます。"
+    },
+    {
+      "q": "コメントはどこに投稿されますか？",
+      "a": "Add PR Comment を選ぶと、エージェントに送られず、そのセッションの pull request に投稿されます。"
+    },
+    {
+      "q": "これまでと何が違いますか？",
+      "a": "以前は、セッションの PR にレビュー コメントを残すために GitHub へ切り替える必要がありました。今回は Agents ウィンドウ内の diff から直接投稿できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.149",
+      "url": "https://code.visualstudio.com/updates/v1_149#_add-pull-request-comments-from-the-agents-window-experimental"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_149#_add-pull-request-comments-from-the-agents-window-experimental"
+  ]
+}
