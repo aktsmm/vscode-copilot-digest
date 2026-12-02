@@ -1,0 +1,89 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "104cd0f440bfcd27",
+  "title": {
+    "ja": "Copilot インライン提案の統合モデルに関する技術レポート公開",
+    "subtitleJa": "補完・NES・長距離 NES を 1 つのモデルに統合した過程を arXiv で公開",
+    "original": "Technical report on the unified GitHub Copilot inline suggestions model"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "VS Code で Copilot のインライン提案を使う有料ユーザーと、モデル開発に関心がある開発者",
+    "change": "統合モデルの学習・評価の詳細を載せた技術レポートが arXiv で公開された",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "VS Code を最新版にし、next edit suggestions が有効なことを確認して試す"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "統合されたインライン提案は、VS Code の有料 GitHub Copilot ユーザー向けに提供中",
+        "補完、next edit suggestions、長距離 next edit suggestions を 1 つのモデルが担う"
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "VS Code を最新版に更新し、next edit suggestions を有効にする",
+        "設定は github.copilot.nextEditSuggestions.enabled",
+        "Tab で提案した編集へ移動し、もう一度 Tab で採用、Escape で破棄する"
+      ]
+    },
+    {
+      "id": "report",
+      "heading": "レポートの内容",
+      "priority": "detail",
+      "items": [
+        "データの収集と選別、教師あり微調整、強化学習と評価器の設計を扱う",
+        "オフラインとオンラインの A/B 評価、モデル選定、アブレーション実験も収録"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "next edit suggestions", "type": "feature", "oneLine": "直近の編集に基づき、次に行う変更とその場所を提案する機能。" },
+    { "term": "ghost text", "type": "feature", "oneLine": "カーソル位置に薄く表示される、コードの補完候補。" }
+  ],
+  "qa": [
+    {
+      "q": "この技術レポートには何が書かれていますか。",
+      "a": "近くの編集と長距離の編集を統合し、コード補完も同じモデルに入れるまでの過程です。データの収集と選別、教師あり微調整、強化学習と評価器の設計、オフライン・オンラインの A/B 評価、モデル選定を扱います。"
+    },
+    {
+      "q": "統合されたインライン提案は誰が使えますか。",
+      "a": "記事では、VS Code の有料 GitHub Copilot ユーザー向けに提供中とされています。"
+    },
+    {
+      "q": "使うために何をすればよいですか。",
+      "a": "VS Code を最新版に更新し、next edit suggestions を有効にします。設定名は github.copilot.nextEditSuggestions.enabled です。"
+    },
+    {
+      "q": "提案された編集はどう採用しますか。",
+      "a": "Tab で提案された編集へ移動し、内容を確認して再度 Tab で採用、Escape で破棄します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Technical report on the unified GitHub Copilot inline suggestions model",
+      "url": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model"
+    },
+    "documents": [
+      {
+        "title": "Inline suggestions from GitHub Copilot in VS Code",
+        "url": "https://code.visualstudio.com/docs/editing/ai-powered-suggestions"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+    "https://code.visualstudio.com/docs/editing/ai-powered-suggestions"
+  ]
+}
