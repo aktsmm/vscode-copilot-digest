@@ -1,0 +1,97 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "7c7c4f7fe6ac11dc",
+  "title": {
+    "ja": "Changes ビューで、テスト ファイルを分けて表示できるように",
+    "subtitleJa": "Agents ウィンドウの Changes で、テスト ファイルを折りたたみ可能な専用セクションにまとめる",
+    "original": "Separate test files in the Changes view"
+  },
+  "date": "2026-12-02",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "Agents ウィンドウでエージェントの変更をレビューする開発者",
+    "change": "テスト ファイルが実装ファイルと分かれ、実装の変更を先にレビューしやすくなる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "必要なら「Separate Test Files」を選び、sessions.changes.testFilePatterns を調整する"
+  },
+  "beforeAfter": {
+    "before": "テスト ファイルが実装ファイルとアルファベット順に混在していた",
+    "after": "テスト ファイルを Test Files セクションにまとめ、実装を先にレビューできる"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Toggle Details ドロップダウン、Files View サブメニュー、Changes ビューのタイトル メニューから Separate Test Files を選ぶ",
+        "該当ファイルは、件数バッジ付きの折りたたみ可能な Test Files セクションにまとまる",
+        "一覧表示、ツリー表示、Floating Details、モーダル差分のサイドバーに対応する"
+      ]
+    },
+    {
+      "id": "behavior",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "複数リポジトリのセッションでは、リポジトリごとにテスト ファイルをまとめる",
+        "複数ファイル差分エディターも、テストの差分をソースの後ろに並べ替える",
+        "判定は sessions.changes.testFilePatterns で、files.exclude と同じ glob マップ形式"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "既定パターンを false にすると、そのキーだけが無効になる。除外ルールではない",
+        "言語別の [languageId] 設定ブロックは、この設定には適用されない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Changes ビュー", "type": "feature", "oneLine": "Agents ウィンドウで、エージェントが行った変更をレビューするビュー。" },
+    { "term": "sessions.changes.testFilePatterns", "type": "feature", "oneLine": "テスト ファイルを判定する glob マップの設定。" }
+  ],
+  "suggestions": [
+    "プロジェクト固有のテスト ファイル名は、User または Workspace の settings.json に glob を true で追加する"
+  ],
+  "qa": [
+    {
+      "q": "どこで有効にしますか。",
+      "a": "Agents ウィンドウの Changes ビューで、Toggle Details ドロップダウン、Files View サブメニュー、またはビューのタイトル メニューから Separate Test Files を選びます。"
+    },
+    {
+      "q": "どのファイルがテストと判定されますか。",
+      "a": "sessions.changes.testFilePatterns の既定パターンで判定します。TypeScript、JavaScript、Python、Go、Rust、C、C++、Ruby、C#、Java、Kotlin、PHP、Swift の一般的な命名規則と、標準的なテスト フォルダーが対象です。"
+    },
+    {
+      "q": "独自のパターンを追加できますか。",
+      "a": "できます。files.exclude と同じ glob マップ形式で、User または Workspace の settings.json に新しい glob を true で追加します。既定のキーを false にするとそのキーだけが無効になります。"
+    },
+    {
+      "q": "複数リポジトリのセッションではどうなりますか。",
+      "a": "テスト ファイルはリポジトリごとにグループ化されます。複数ファイル差分エディターでも、テストの差分がソースの後ろに並びます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.149",
+      "url": "https://code.visualstudio.com/updates/v1_149#_separate-test-files-in-the-changes-view"
+    },
+    "documents": [
+      {
+        "title": "Review and revert agent changes",
+        "url": "https://code.visualstudio.com/docs/agents/run/review-code-edits#_separate-test-files"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_149",
+    "https://code.visualstudio.com/docs/agents/run/review-code-edits"
+  ]
+}
