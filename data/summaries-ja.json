@@ -4861,5 +4861,100 @@
       "AI Credits従量課金が無効、請求ロック、請求先なしの場合はMemberに設定される",
       "Copilotライセンスのないメンバー向けの設定は変わらない"
     ]
+  },
+  "3cf58e868ae67e42": {
+    "title": "Agents ウィンドウで Branch Changes の比較元ブランチを変更可能に",
+    "summary": "VS Code 1.149 の Agents ウィンドウで、Branch Changes の比較元ブランチを変更できるようになった。従来はセッション開始時に記録されたベースブランチに固定されており、レビューに適さない場合があった。",
+    "why": "セッション開始時のブランチと異なる基準でエージェントの作業をレビューしたい人は、比較元を切り替えられる。",
+    "points": [
+      "Changes ビューの変更セットのドロップダウンを開く",
+      "Branch 行にカーソルを合わせて鉛筆アイコンを選択",
+      "既定はセッション開始時に記録されたベースブランチ"
+    ]
+  },
+  "6aaa613557eaba64": {
+    "title": "セキュリティレビューでパスワード等の秘密情報も検出可能に(Preview)",
+    "summary": "Copilot harness セッションで /security-review を実行する際、トークン形式が定まらないパスワードなどの認証情報も、GitHub 専用のシークレット検出モデルで検出するよう設定できる。VS Code 1.149 のプレビュー機能。",
+    "why": "エージェントによるセキュリティレビューで漏えいしやすい認証情報まで検査したい場合に、オプトインして使える。",
+    "points": [
+      "対象は Copilot harness セッションの /security-review",
+      "設定は新規セッションと再開したセッションに適用",
+      "組織でプレビュー機能が許可されている必要がある"
+    ]
+  },
+  "7c7c4f7fe6ac11dc": {
+    "title": "Changes ビューでテストファイルを別枠にまとめて表示",
+    "summary": "Agents ウィンドウの Changes ビューで、テストファイルを実装ファイルから分けて表示できるようになった。従来は両者がアルファベット順に混在していた。複数ファイルの差分エディターも、テストの差分を後ろに並べ替える。",
+    "why": "エージェントの変更をレビューする際、まず実装の差分に集中し、テストは後からまとめて確認できる。",
+    "points": [
+      "Toggle Details のドロップダウン等から Separate Test Files を選択",
+      "テストは件数バッジ付きの折りたたみ Test Files に集約",
+      "パターンは sessions.changes.testFilePatterns で追加・無効化できる"
+    ]
+  },
+  "86bc4753e7a34e8e": {
+    "title": "Dev Container 内のエージェントで Git 認証情報を引き継ぎ可能に",
+    "summary": "VS Code 1.149 で Dev Container 上のエージェントセッションが強化された。Git 設定や認証情報、SSH・GPG エージェントが自動で渡され、エディターのチャットを Agents ウィンドウで継続でき、Windows では Docker なしの WSL コンテナーも試せる。",
+    "why": "Dev Container でエージェントを使う開発者は、再サインインなしで push や署名ができ、環境の選択肢も増える。",
+    "points": [
+      "chat.agentHost.devContainer.credentialForwarding.enabled で認証情報を転送",
+      "チャットの ... メニューの Open in Agents Window で継続",
+      "実験的な chat.agentHost.devContainer.containerEngine に wslc を指定(WSL 2.9.3 以降)",
+      "ターミナルサンドボックス時は Git のユーザー名とメールのみ渡される"
+    ]
+  },
+  "ad751edfdbf658db": {
+    "title": "モデルルーターを YAML なしで作成・編集できる設定画面(試験的)",
+    "summary": "1.147 で導入されたモデルルーターを、フォームで作成・管理できるようになった。モデルピッカーに Routers タブが加わり、ルートごとにモデルと使う場面を指定できる。実験的機能。",
+    "why": "作業内容ごとに使うモデルを切り替えたい人は、YAML を書かずにルーターを整備できる。",
+    "points": [
+      "コマンドパレットの Chat: Manage Language Models から Model Routers タブを開く",
+      "Add Router で名前・説明と各ルートのモデル・使う場面を入力",
+      "Route switching で作業の変化に応じてルートを切替",
+      "Edit with AI でルーターを改善できる"
+    ]
+  },
+  "b19d6a9ed01eeeb1": {
+    "title": "Agents ウィンドウのセッション配置をキーボードで操作可能に",
+    "summary": "Agents ウィンドウで複数のセッションを並べている場合、エディターグループと同じショートカットで入れ替えやレイアウト変更ができるようになった。タイトルをドラッグして入れ替えることも可能。",
+    "why": "複数のエージェントセッションを並行して見る人は、マウスなしで配置や大きさを整えられる。",
+    "points": [
+      "Ctrl+K の後に矢印キーで隣のセッションと入れ替え",
+      "Ctrl+K の後に Shift+矢印でレイアウトを変えて移動",
+      "Ctrl+K Ctrl+M で 1 つを最大化(再度押すと戻る)",
+      "sessions.splitSizing を distribute にすると均等サイズを維持"
+    ]
+  },
+  "c35b5a5717eee342": {
+    "title": "Agents ウィンドウから PR にコメントを直接投稿可能に(試験的)",
+    "summary": "Agents ウィンドウのプルリクエスト差分の行にコメントし、Add PR Comment でエージェントではなく PR に直接投稿できるようになった。従来は GitHub に切り替える必要があった。実験的機能。",
+    "why": "セッションの PR をレビューする人は、画面を切り替えずにコメントを残せる。",
+    "points": [
+      "chat.experimental.agentsWindowPRComments を有効化",
+      "chat.experimental.agentsWindowEditorComments も有効化が必要",
+      "差分の行でコメントし Add PR Comment を選択"
+    ]
+  },
+  "fba6081e67f0bcdf": {
+    "title": "チャット応答中の稼働時間と出力量をリアルタイム表示(試験的)",
+    "summary": "エージェントが長時間作業する間、応答下部の進行表示に稼働時間と出力トークン数が出るようになった。待機時間は含まれない。表示位置と内容は2つの設定で変えられる。",
+    "why": "長いタスクが進行中か止まっているかを判断したい人は、表示内容を設定で調整できる。",
+    "points": [
+      "chat.responseStats で progressWithMessage / progress / title / off を選択",
+      "chat.responseStatsTokens は speed(tk/s)か count(出力トークン数)",
+      "確認待ちの時間は稼働時間に含まれない",
+      "速度表示はエージェントが呼び出し時間を報告する場合のみ"
+    ]
+  },
+  "f92a355738b90322": {
+    "title": "VS Code 1.150 Insiders のリリースノートが公開",
+    "summary": "VS Code 1.150 Insiders のノートが開始された。拡張機能が agent 管理ワークスペースを検出できる workspace.isAgentManaged が確定し、Worktree Cleanup はマシン別の絞り込みと一覧の更新に対応した。",
+    "why": "拡張機能の作者や worktree を整理する人は、Insiders で先行して挙動を試せる。",
+    "points": [
+      "workspace.isAgentManaged を確定(拡張機能向け)",
+      "Worktree Cleanup でリモートマシン別に絞り込み",
+      "Refresh Worktrees で完了済みの項目を一覧から消去",
+      "バックグラウンドの実行予定と全体の削除進捗を表示"
+    ]
   }
 }
