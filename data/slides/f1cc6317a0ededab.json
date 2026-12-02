@@ -1,0 +1,78 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "f1cc6317a0ededab",
+  "title": {
+    "ja": "AI 時代の「遊び」：実験とオープンソースへの配慮",
+    "subtitleJa": "コードが速く出せる今、時間を区切って試し、共有前にメンテナーを考える",
+    "original": "Art of play in the age of AI"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "AI ツールで個人プロジェクトや実験をしたい開発者、OSS に貢献する人",
+    "change": "AI で試作の負担が下がり、自分の用途に絞った開発や学習が現実的になっている",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "試作は時間を区切って楽しみ、OSS へ送る前に貢献ガイドラインを確認する"
+  },
+  "panels": [
+    {
+      "id": "play",
+      "heading": "遊びの価値",
+      "priority": "core",
+      "items": [
+        "Octoverse では 9 月までにプル リクエストの 40% をエージェントが開始（3 月は 17%）",
+        "AI でアイデアを素早く動くコードにでき、学びが開発工程の別の部分へ移る",
+        "「遊びを学びと呼ぶ」許可を自分に出しつつ、時間を区切って出荷・共有する"
+      ]
+    },
+    {
+      "id": "badge",
+      "heading": "事例：Universe バッジ",
+      "priority": "core",
+      "items": [
+        "今年のバッジはカラー画面、充電式バッテリー、加速度センサー、タッチ式ゲーム操作を搭載",
+        "Copilot で加速度データを集め、ブラウザーで簡単な機械学習モデルを学習し、バッジに配備して歩数計を作成",
+        "歩行・静止・そわそわを判別できるか実際に歩いて検証した"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "AI の出力は確認、デバッグ、テストして自分のものにする。人の判断が必要",
+        "OSS へ送る前に、貢献ガイドラインと既存の issue を確認し、プロジェクトの必要を理解する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Octoverse", "type": "product", "oneLine": "GitHub が公開する開発動向のレポート。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Art of play in the age of AI - The GitHub Blog",
+      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/"
+  ],
+  "qa": [
+    {
+      "q": "この記事は何を伝えていますか。",
+      "a": "コードを速く出せるようになった今、目的のない個人プロジェクトにも時間を使え、そこから学べるという内容です。ただし時間を区切り、出荷・共有のタイミングを意識することを勧めています。"
+    },
+    {
+      "q": "40% というのは何の数字ですか。",
+      "a": "記事は Octoverse レポートを引き、9 月までにプル リクエストの 40% がエージェントによって開始されたと述べています。3 月は 17% でした。"
+    },
+    {
+      "q": "OSS に貢献するときの注意は。",
+      "a": "メンテナーに AI 由来の貢献が大量に届き負担が増えています。フォークで自由に試すのは良いが、本家へ送る前に貢献ガイドラインを読み、既存の issue を確認し、プロジェクトが必要とするものを理解することを勧めています。"
+    }
+  ]
+}
