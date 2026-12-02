@@ -1,0 +1,87 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "3cf58e868ae67e42",
+  "title": {
+    "ja": "Agents ウィンドウの Branch Changes で、比較先のベース ブランチを変更可能に",
+    "subtitleJa": "セッション開始時のベースが不適切でも、Changes ビューから別のブランチに切り替えて確認できる",
+    "original": "Change the base branch for Branch Changes"
+  },
+  "date": "2026-12-02",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code の Agents ウィンドウでエージェントの作業をレビューする開発者",
+    "change": "Branch Changes の比較先を、セッション開始時に記録されたベース以外のブランチに変更できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "既定のベースがレビューに合わない場合は、Changes ビューから別のブランチを選ぶ"
+  },
+  "beforeAfter": {
+    "before": "Branch Changes は、セッション開始時に記録されたベース ブランチとの比較だった",
+    "after": "Changes ビューで比較先のベース ブランチを選び直せる"
+  },
+  "panels": [
+    {
+      "id": "where",
+      "heading": "使える場所",
+      "priority": "core",
+      "items": [
+        "VS Code 1.149 の Agents ウィンドウにある Changes ビューの Branch Changes",
+        "Branch Changes は、セッションの作業をベース ブランチと比較する変更セット"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Changes ビューで変更セットのドロップダウンを開く",
+        "Branch 行にカーソルを合わせ、ペン アイコンを選ぶ",
+        "別のベース ブランチを選んで比較先を変更する"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "既定の比較先は、セッション開始時に記録されたベース ブランチ"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Branch Changes", "type": "feature", "oneLine": "Agents ウィンドウで、セッションの作業をベース ブランチと比較する変更セット。" }
+  ],
+  "qa": [
+    {
+      "q": "ベース ブランチはどこで変更できますか?",
+      "a": "Agents ウィンドウの Changes ビューで変更セットのドロップダウンを開き、Branch 行にカーソルを合わせてペン アイコンを選びます。"
+    },
+    {
+      "q": "なぜ変更が必要になるのですか?",
+      "a": "Branch Changes はセッション開始時に記録されたベース ブランチと比較しますが、そのベースがレビューに適したものとは限らないためです。"
+    },
+    {
+      "q": "どのバージョンの VS Code からですか?",
+      "a": "Visual Studio Code 1.149 のリリース ノートで紹介されている機能です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.149",
+      "url": "https://code.visualstudio.com/updates/v1_149#_change-the-base-branch-for-branch-changes"
+    },
+    "documents": [
+      {
+        "title": "Review and revert agent changes",
+        "url": "https://code.visualstudio.com/docs/agents/run/review-code-edits#_review-changes-in-the-agents-window"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_149#_change-the-base-branch-for-branch-changes",
+    "https://code.visualstudio.com/docs/agents/run/review-code-edits"
+  ]
+}
