@@ -1,0 +1,90 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "9c60ae96c5680390",
+  "title": {
+    "ja": "アプリケーション モダナイズの次の安全な一歩を、証拠から選ぶ方法",
+    "subtitleJa": "先に動く範囲の証拠を集め、変更の小さい手段から選び、手順をエージェント スキルにできる",
+    "original": "How to choose the next safe step in application modernization"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "unknown",
+  "audience": {
+    "who": "レガシー アプリケーションのモダナイズを検討している開発者・アーキテクト",
+    "change": "フレームワークを先に決めず、証拠の収集、最小限の変更、検証可能な範囲の順で進める手順を示した",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "まず 1 つのアプリで証拠を集め、1 つの実験だけを承認する"
+  },
+  "panels": [
+    {
+      "id": "evidence",
+      "heading": "まず証拠を集める",
+      "priority": "core",
+      "items": [
+        "マニフェスト、ビルド・テスト手順、ランタイムの固定、外部との契約を一覧にする",
+        "記録は「documented」「inferred」「unverified」の 3 区分で残す",
+        "対象は現在も使われているサポート終了のフレームワークや依存関係"
+      ]
+    },
+    {
+      "id": "treatment",
+      "heading": "変更の小さい順に選ぶ",
+      "priority": "core",
+      "items": [
+        "必要性の確認後、Keep → Upgrade → Swap → Wrap → Rewrite の順に検討する",
+        "古いだけでは不十分。パッチのない脆弱性などの根拠があるときに強い手段へ進む",
+        "時間を区切った実現性確認で、動くなら挙動を記録してから更新、動かないなら小さな新構成から作る"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "安全度は L0〜L4 で示し、証明できる範囲と残るリスクを明記する",
+        "承認するランタイムや変更管理は組織が決める。スキルは判断材料を見える化する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "agent skill", "type": "feature", "oneLine": "指示、スクリプト、リソースのフォルダー。関連するタスクで Copilot が読み込む。" },
+    { "term": "doc-and-modernize", "type": "product", "oneLine": "この手順を取り込んだ公開エージェント スキル。" }
+  ],
+  "suggestions": [
+    "担当者と観察できる業務フローが 1 つあるアプリで、ドキュメント化から始める"
+  ],
+  "qa": [
+    {
+      "q": "最初に何をすればよいですか。",
+      "a": "担当者、業務価値、観察できる業務フローが 1 つあるアプリを選び、ドキュメント化のワークフローを先に実行します。構成、コマンド、ランタイム、不明点を担当者と確認し、実験を 1 つだけ承認します。"
+    },
+    {
+      "q": "どの手段から検討しますか。",
+      "a": "必要性を確認した上で、Keep、Upgrade、Swap、Wrap、Rewrite の順に、変更の小さいものから検討します。コードが古いだけでは理由にならず、パッチのない脆弱性などの根拠が必要です。"
+    },
+    {
+      "q": "既存のテストが動かない場合は?",
+      "a": "旧コンポーネントを変更なしに動かせないなら、最も薄い有用なワークフローを新技術で先に作って検証し、広げます。完全な旧テストを求めるのは循環的で、テストの復旧自体がモダナイズの一部です。"
+    },
+    {
+      "q": "スキルは判断まで任せられますか。",
+      "a": "いいえ。承認済みのランタイム、重要度と許容リスク、セキュリティ要件、期待値にできる結果、承認者は組織が決めます。スキルはそれらの判断を見える化するものです。"
+    },
+    {
+      "q": "gh skill コマンドは使えますか。",
+      "a": "記事では gh skill コマンドはパブリック プレビューとされています。導入前にスキルと付属ファイルを確認し、最新のインストール手順を参照するよう案内しています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "How to choose the next safe step in application modernization - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+  ]
+}
