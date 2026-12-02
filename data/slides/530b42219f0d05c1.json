@@ -1,0 +1,91 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "530b42219f0d05c1",
+  "title": {
+    "ja": "Claude Opus 4.8 (fast) を2026年11月30日にCopilotで廃止",
+    "subtitleJa": "Anthropicのモデル提供終了に伴い、全Copilot体験で利用不可に",
+    "original": "Claude Opus 4.8 (fast) deprecated on November 30, 2026"
+  },
+  "date": "2026-11-30",
+  "topic": "GitHub Copilot",
+  "status": "retirement",
+  "statusEvidence": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences",
+  "audience": {
+    "who": "Claude Opus 4.8 (fast) をワークフローや連携で使っている開発者と、組織のCopilot管理者",
+    "change": "Claude Opus 4.8 (fast) が廃止され、Copilotのモデルピッカーに表示されなくなった",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "ワークフローと連携のモデル指定を、サポート対象のモデルへ切り替える",
+    "deadline": "2026-11-30"
+  },
+  "timeline": [
+    {
+      "when": "2026-11-30",
+      "label": "Claude Opus 4.8 (fast) を廃止"
+    }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "対象と後継モデル",
+      "priority": "core",
+      "items": [
+        "対象はChat、インライン編集、ask／agentモード、コード補完を含む全体験",
+        "廃止日は2026-11-30、後継の案内は最新のClaude Opusモデル",
+        "Anthropicがこのモデルへのアクセスを終了したことによる廃止"
+      ]
+    },
+    {
+      "id": "admin-action",
+      "heading": "切り替えの準備",
+      "priority": "core",
+      "items": [
+        "既定のモデル有効化では、後継モデルがEnterprise／Businessで自動有効化される",
+        "管理者が全体の既定をオフ、またはモデルを明示的に無効化していると自動有効化されない",
+        "既定をオフにしている場合は、Copilot設定のモデルポリシーで後継モデルを有効にする"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "廃止されたモデルを削除する操作は不要"
+      ]
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026 - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+  ],
+  "qa": [
+    {
+      "q": "なぜClaude Opus 4.8 (fast) は廃止されたのですか？",
+      "a": "Anthropicがこのモデルへのアクセスを終了する決定をしたことに伴うものです。2026年11月30日付で、Copilotのすべての体験で廃止されました。"
+    },
+    {
+      "q": "後継モデルは何ですか？",
+      "a": "案内されている代替は「最新のClaude Opusモデル」です。モデルの名称は記事では具体的に示されていません。"
+    },
+    {
+      "q": "Enterprise／Businessで後継モデルは自動で使えますか？",
+      "a": "既定のモデル有効化の設定では自動で有効になります。ただし管理者が全体の既定をオフにしている、またはモデルを明示的に無効化している場合は対象外です。"
+    },
+    {
+      "q": "既定をオフにしている場合はどうすればよいですか？",
+      "a": "Copilot設定のモデルポリシーから後継モデルへのアクセスを有効にします。有効化後、サポートされる体験のChatモデルセレクターに表示されます。"
+    },
+    {
+      "q": "廃止されたモデルを削除する作業は必要ですか？",
+      "a": "不要です。廃止モデルを取り除く操作は必要ありません。ワークフローや連携のモデル指定はサポート対象のモデルに更新してください。"
+    }
+  ]
+}
