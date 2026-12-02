@@ -1,0 +1,99 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "bf01440d21fc771b",
+  "title": {
+    "ja": "非公開の脆弱性報告（PVR）の利用が急拡大、トリア待ちも増加",
+    "subtitleJa": "2026年1〜8月に85,520件の報告。トリア待ちは40,440件（37.6%）に増えた",
+    "original": "Private vulnerability reporting is reshaping open source security on GitHub"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "公開リポジトリのメンテナーと、脆弱性を報告するセキュリティ研究者",
+    "change": "PVR の有効化と報告が急増し、報告の増加にトリアが追いついていない",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "公開リポジトリで PVR を有効にし、通知と SECURITY.md を整える"
+  },
+  "panels": [
+    {
+      "id": "adoption",
+      "heading": "採用と報告数",
+      "priority": "core",
+      "items": [
+        "2026年9月3日時点で、1.90 million 超の公開リポジトリが PVR を有効化",
+        "2026年1〜8月に680,651リポジトリが有効化。2025年通年より40.2%多い",
+        "2026年1〜8月の報告は85,520件で、2025年通年の8.4倍"
+      ]
+    },
+    {
+      "id": "triage",
+      "heading": "トリアの状況",
+      "priority": "core",
+      "items": [
+        "トリア判断は51,257件（受理21,323件、不受理クローズ29,934件）",
+        "判断の割合は流入の59.9%で、2024〜2025年平均の73.4%より低下",
+        "トリア待ちは2025年末の6,256件（28.5%）から40,440件（37.6%）に増加"
+      ]
+    },
+    {
+      "id": "actions",
+      "heading": "メンテナーと研究者の対応",
+      "priority": "core",
+      "items": [
+        "メンテナー: PVR の有効化（gh secure 拡張で一括可）、通知設定、SECURITY.md の整備、早めの受領連絡",
+        "研究者: 再現手順と影響、影響を受けるパッケージとバージョン、修正版を記載する",
+        "研究者: 各リポジトリが独立して影響を受けない限り重複報告を避け、CVE 要求は事前に調整する"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "有効化は報告の発生を意味しない。2026年1月に有効化したリポジトリで180日以内に報告があったのは0.55%",
+        "公開時の必須項目は重大度と影響を受けるバージョン。修正版は推奨だが必須ではない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "PVR", "type": "feature", "oneLine": "公開リポジトリで研究者とメンテナーが脆弱性を非公開で報告・議論・修正する仕組み。" },
+    { "term": "トリア", "type": "term", "oneLine": "報告を受理するか、受理せずクローズするかを判断すること。" },
+    { "term": "temporary private fork", "type": "feature", "oneLine": "修正が整うまで脆弱性を公開せずにパッチを作るための一時的な非公開フォーク。" }
+  ],
+  "qa": [
+    {
+      "q": "PVR とは何で、いつから使えるのですか。",
+      "a": "公開リポジトリで、研究者とメンテナーが脆弱性を非公開で開示・議論・修正するための機能です。2022年にパブリック ベータとして導入され、2023年に一般提供になりました。"
+    },
+    {
+      "q": "メンテナーは何をすればよいですか。",
+      "a": "公開リポジトリで PVR を有効にし、通知を設定して新しい報告を見逃さないようにします。SECURITY.md で対象範囲と有用な報告の内容を示し、早めに受領を伝えます。gh secure 拡張で有効化できます。"
+    },
+    {
+      "q": "報告が急増していて、何が問題になっていますか。",
+      "a": "2026年1〜8月の報告は85,520件で、トリア待ちは2025年末の6,256件（28.5%）から2026年8月末に40,440件（37.6%）へ増えました。重要な脆弱性が見落とされないよう支援することが課題とされています。"
+    },
+    {
+      "q": "報告を受けた後の修正作業はどう進めますか。",
+      "a": "メンテナーは一時的な非公開フォークを作成し、脆弱性を公開せずにパッチを共同で作れます。このワークスペースはリポジトリのセキュリティ アドバイザリにリンクされます。"
+    },
+    {
+      "q": "アドバイザリを公開するのに必要な情報は何ですか。",
+      "a": "公開前に、重大度（または CVSS 評価）と影響を受けるバージョンが必須です。修正版は推奨ですが必須ではありません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub - The GitHub Blog",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+  ]
+}
