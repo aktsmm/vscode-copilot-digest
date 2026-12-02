@@ -1,0 +1,99 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c309e1d28a6e60d1",
+  "title": {
+    "ja": "GitHub のプラットフォーム上限（ユーザー・Team・Organization 数）が導入へ",
+    "subtitleJa": "2027-01-05 から、組織と Enterprise の規模にソフト上限とハード上限を設定",
+    "original": "Upcoming GitHub platform limits protect the customer experience"
+  },
+  "date": "2026-12-01",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "大規模な Organization / Enterprise を管理する GitHub の管理者",
+    "change": "ハード上限に達すると、メンバー追加や Organization 作成など使用量が増える操作がブロックされうる",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "info",
+    "summary": "現在のユーザー数・Team 数・Organization 数を上限と照らして把握しておく",
+    "deadline": "2027-01-05"
+  },
+  "timeline": [
+    { "when": "2027-01-05", "label": "プラットフォーム上限の導入開始" }
+  ],
+  "panels": [
+    {
+      "id": "limits",
+      "heading": "上限の値",
+      "priority": "core",
+      "items": [
+        "Organization のユーザー数・Team 数: ソフト 25,000 / ハード 50,000",
+        "Enterprise の Organization 数: ソフト 500 / ハード 1,000",
+        "Enterprise のユーザー数: ソフト 50,000 / ハード 100,000"
+      ]
+    },
+    {
+      "id": "behavior",
+      "heading": "上限に達したときの動作",
+      "priority": "core",
+      "items": [
+        "ソフト上限に近づくと、管理者にアプリ内バナーとメールで案内が出る",
+        "ハード上限では既存のリソースは削除されず、使用量が増える操作がブロックされうる",
+        "ソフト上限・ハード上限への到達は監査ログに記録される"
+      ]
+    },
+    {
+      "id": "scope",
+      "heading": "対象と例外",
+      "priority": "detail",
+      "items": [
+        "github.com の Free / Team / Enterprise Cloud と、データ所在地指定の ghe.com が対象",
+        "GitHub Enterprise Server は対象外",
+        "すでに上限を超える場合は、現在の使用量に基づく個別の上限が割り当てられることがある"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "ソフト上限", "type": "term", "oneLine": "到達すると警告・メール・監査ログ記録が行われるが、変更はブロックされない上限。" },
+    { "term": "ハード上限", "type": "term", "oneLine": "到達すると、上限を超える変更がブロックされる上限。既存のリソースは削除されない。" }
+  ],
+  "qa": [
+    {
+      "q": "いつから適用されますか？",
+      "a": "2027-01-05 から、Organization と Enterprise の主要な機能に対するプラットフォーム上限が導入されます。"
+    },
+    {
+      "q": "どのプランが対象ですか？",
+      "a": "github.com の Free、Team、Enterprise Cloud と、データ所在地指定の ghe.com の Enterprise Cloud が対象です。GitHub Enterprise Server は対象外です。"
+    },
+    {
+      "q": "ハード上限に達すると既存のユーザーは削除されますか？",
+      "a": "削除されません。既存の Organization、ユーザー、Team、リソースは残りますが、メンバー追加や Organization 作成など使用量が増える操作はブロックされることがあります。"
+    },
+    {
+      "q": "すでに上限を超えている場合はどうなりますか？",
+      "a": "現在の使用量に基づいて、GitHub が個別の上限を割り当てることがあります。上限を超えるお客様には、アカウントチームが利用が途切れないよう対応します。"
+    },
+    {
+      "q": "上限への到達はどう知らされますか？",
+      "a": "ソフト上限に近づくと、管理者にアプリ内バナーとメールで案内が出ます。ソフト上限・ハード上限への到達は監査ログにも記録されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Upcoming GitHub platform limits protect the customer experience - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+    },
+    "documents": [
+      {
+        "title": "Organization and enterprise account limits - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/ja/enterprise-cloud@latest/organizations/managing-organization-settings/organization-and-enterprise-account-limits"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+    "https://docs.github.com/ja/enterprise-cloud@latest/organizations/managing-organization-settings/organization-and-enterprise-account-limits"
+  ]
+}
