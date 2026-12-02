@@ -1,0 +1,87 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c3441c4662617c17",
+  "title": {
+    "ja": "エージェント スキルの実践ガイド：一度書いて、どのエージェントでも動かす",
+    "subtitleJa": "SKILL.md で繰り返し作業を共有。ツールや権限は実行するホスト側が提供する",
+    "original": "Build once, run on any agent: A practical guide to agent skills"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "繰り返しの作業を Copilot などのエージェントに再利用させたい開発者・チーム",
+    "change": "スキルの設計方法と、複数のエージェント クライアントに配布して検証する実践手順が示された",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "毎回説明し直している作業を 1 つ選び、スキルとして書き出して別のエージェントでも試す"
+  },
+  "panels": [
+    {
+      "id": "design",
+      "heading": "スキルの設計",
+      "priority": "core",
+      "items": [
+        "スキルは SKILL.md を中心とするバージョン管理されたディレクトリで、作業の内容と使う場面を記述する",
+        "1 つのスキルに明確な役割・入力・出力を持たせ、大きな作業は複数のスキルで連携させる",
+        "プロジェクト固有の名前やスキーマはマニフェストに集約し、各スキルはそれを読む"
+      ]
+    },
+    {
+      "id": "packaging",
+      "heading": "配布と検証",
+      "priority": "core",
+      "items": [
+        "skills/*/SKILL.md を元にし、スクリプトで Claude Code・Cursor・GitHub Copilot 用のファイルを生成する",
+        "CI では node scripts/package.mjs --check で生成物を検査する",
+        "導入後は、クライアントがスキルを認識し、参照を読み込み、必要なツールを使えるかを確認する"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "detail",
+      "items": [
+        "スキルは手順を示すだけで、データベースへのアクセス権やツール、認証情報は与えない",
+        "安定したインターフェースや監査証跡、モデル外での権限制御が必要な処理はアプリケーションが向く",
+        "マージをブロックしたい検査は、リポジトリのルールで必須にする"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "SKILL.md", "type": "term", "oneLine": "繰り返し作業をいつ・どう行うかを記述する、スキルの中心ファイル。" },
+    { "term": "マニフェスト", "type": "term", "oneLine": "プロジェクト、メトリクス ストア、プラットフォームなどの設定をまとめたファイル。" }
+  ],
+  "suggestions": [
+    "「毎回説明し直している作業」から始め、必要なもの・終了条件・レビューで見る点を書き出す"
+  ],
+  "qa": [
+    {
+      "q": "スキルを書けば、どのエージェントでも同じ権限で動きますか。",
+      "a": "いいえ。スキルは手順を共有できますが、ツール、認証情報、権限は実行するホストが提供します。スキルはデータベースの使い方を書けても、アクセス権は与えません。"
+    },
+    {
+      "q": "複数のクライアントに対応するには、どう管理しますか。",
+      "a": "記事の例では skills/*/SKILL.md を元にし、パッケージ用スクリプトで Claude Code、Cursor、GitHub Copilot 向けのファイルを生成します。CI では node scripts/package.mjs --check で検査します。"
+    },
+    {
+      "q": "スキルとアプリケーションはどう使い分けますか。",
+      "a": "チェックリスト、リリース、移行、メトリクス パイプラインのような範囲の決まった繰り返し作業はスキル向きです。安定したインターフェース、共有状態、監査証跡、長時間の制御、モデル外での権限制御が必要ならアプリケーションが向きます。"
+    },
+    {
+      "q": "導入後に何を確認すればよいですか。",
+      "a": "クライアントが対象の作業でスキルを認識するか、参照を読み込むか、必要なツールを使えるか、スキルが求める根拠を返すかを確認します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Build once, run on any agent: A practical guide to agent skills - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
+  ]
+}
