@@ -1,0 +1,93 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "520c2054fbd163be",
+  "title": {
+    "ja": "GitHub Code Quality の組織設定が反映されない不具合の修正",
+    "subtitleJa": "有効化・無効化が全リポジトリで効くよう修正。対象リポジトリを管理者の既存設定に合わせて更新",
+    "original": "GitHub Code Quality enablement and disablement fixes"
+  },
+  "date": "2026-11-30",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "GitHub Team / GitHub Enterprise Cloud の組織で Code Quality を管理する管理者・請求担当者",
+    "change": "組織設定どおりに Code Quality が動くよう修正。追加で有効になったリポジトリは料金が増える場合がある",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "組織レベルの Code Quality 設定を見直し、請求ダッシュボードで利用状況と料金を確認する"
+  },
+  "timeline": [
+    { "when": "2026-09-24", "label": "対象リポジトリを既存設定に合わせて更新" },
+    { "when": "2026-09-29", "label": "同様に対象リポジトリを更新" }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.com の GitHub Team と GitHub Enterprise Cloud の組織が対象",
+        "データ所在地（data residency）を使う Enterprise も含む",
+        "影響を受けた場合は、管理者または請求担当者にメールで通知済み"
+      ]
+    },
+    {
+      "id": "what-fixed",
+      "heading": "修正された内容",
+      "priority": "core",
+      "items": [
+        "無効にしたのに Code Quality が動き続け、料金が発生しうる不具合を修正",
+        "有効にした場所で動かない不具合も修正",
+        "Code Quality は引き続きオプトイン。この修正でデフォルト有効にはならない"
+      ]
+    },
+    {
+      "id": "impact",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "追加のリポジトリで有効になった場合、ライセンスと従量課金が増える可能性がある",
+        "料金には GitHub Actions の利用分も含まれる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Code Quality", "type": "product", "oneLine": "GitHub のコード品質機能。組織レベルで有効・無効を設定する。" }
+  ],
+  "suggestions": [
+    "料金の詳細は Code Quality の課金ドキュメントで確認し、不明点は GitHub Support に問い合わせる"
+  ],
+  "qa": [
+    {
+      "q": "どの組織が対象ですか。",
+      "a": "github.com の GitHub Team と GitHub Enterprise Cloud の組織が対象で、データ所在地を使う Enterprise も含みます。"
+    },
+    {
+      "q": "Code Quality は自動で有効になりましたか。",
+      "a": "いいえ。Code Quality は引き続きオプトインで、この修正でデフォルト有効にはなりません。管理者の既存設定に合わせて対象リポジトリを更新しました。"
+    },
+    {
+      "q": "いつ更新されましたか。",
+      "a": "2026年9月24日と29日に、影響を受けたリポジトリを管理者の既存設定に合わせて更新しました。"
+    },
+    {
+      "q": "料金は増えますか。",
+      "a": "この修正で追加のリポジトリが有効になった場合、ライセンスと従量課金（GitHub Actions の利用を含む）が増える可能性があります。請求ダッシュボードで確認してください。"
+    },
+    {
+      "q": "影響を受けたかどうかはどう分かりますか。",
+      "a": "影響を受けた場合は、管理者または請求担当者にメールで詳細を送付済みです。対象リポジトリや料金の不明点は GitHub Support に問い合わせます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Code Quality enablement and disablement fixes - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/"
+  ]
+}
