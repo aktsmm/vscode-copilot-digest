@@ -510,6 +510,23 @@
       },
       "headings": [],
       "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "github changelog copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-11-25T22:40:04.062Z",
+      "publishedAt": "2026-11-25T22:18:03.000Z",
+      "title": "Copilot code review billing will default to the organization",
+      "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+      "summary": "If you haven’t chosen how to bill Copilot code review for members with a Copilot license, those reviews will be billed to your organization starting December 30, 2026. To keep billing unchanged, select Member before then. This change applies to organizations and enterprises with Copilot Business or Copilot Enterprise. Today, when no billing choice is saved, reviews by members who have a paid Copilot license use the m",
+      "categories": [
+        "copilot"
+      ],
+      "isFutureDated": false,
+      "score": 3,
+      "backfilled": true
     }
   ],
   "errors": [

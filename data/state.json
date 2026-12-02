@@ -3,6 +3,7 @@
   "sources": {
     "github-changelog": {
       "seenIds": [
+        "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
         "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
         "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
         "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
@@ -336,13 +337,20 @@
         "https://github.blog/changelog/2026-04-08-github-mobile-research-and-code-with-copilot-cloud-agent-anywhere"
       ],
       "futureSeenIds": [],
-      "lastCheckedAt": "2026-12-01T10:01:19.608Z"
+      "lastCheckedAt": "2026-12-02T00:03:57.367Z"
     },
     "github-changelog-copilot": {
       "seenIds": [
+        "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+        "https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+        "https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+        "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
         "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
         "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+        "https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+        "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
         "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+        "https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
         "https://github.blog/changelog/2026-11-18-connect-supabase-clickup-buildkite-and-more-to-copilot",
         "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot",
         "https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team",
@@ -674,10 +682,20 @@
         "https://github.blog/changelog/2026-04-02-copilot-sdk-in-public-preview"
       ],
       "futureSeenIds": [],
-      "lastCheckedAt": "2026-12-01T10:01:20.111Z"
+      "lastCheckedAt": "2026-12-02T00:03:57.392Z"
     },
     "github-copilot-blog": {
       "seenIds": [
+        "https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+        "https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+        "https://github.blog/art-of-play-in-the-age-of-ai",
+        "https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization",
+        "https://github.blog/these-are-the-gifts-developers-will-actually-want",
+        "https://github.blog/the-best-things-in-open-source-are-built-together",
+        "https://github.blog/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+        "https://github.blog/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+        "https://github.blog/github-availability-report-october-2026",
+        "https://github.blog/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
         "https://github.blog/?p=100505",
         "https://github.blog/?p=99982",
         "https://github.blog/?p=100122",
@@ -743,10 +761,11 @@
         "https://github.blog/?p=94179"
       ],
       "futureSeenIds": [],
-      "lastCheckedAt": "2026-12-01T10:01:20.164Z"
+      "lastCheckedAt": "2026-12-02T00:03:57.431Z"
     },
     "vscode-feed": {
       "seenIds": [
+        "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
         "https://code.visualstudio.com/updates/v1_148",
         "https://code.visualstudio.com/updates/v1_147",
         "https://code.visualstudio.com/blogs/2026/11/18/copilot-harness",
@@ -813,26 +832,26 @@
       "futureSeenIds": [
         "https://code.visualstudio.com/updates/v1_149"
       ],
-      "lastCheckedAt": "2026-12-01T10:01:21.099Z"
+      "lastCheckedAt": "2026-12-02T00:03:58.594Z"
     },
     "vscode-updates": {
       "releasePublishedAt": "2026-11-25T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.148",
       "snapshotHash": "aac8c71f7195e596f0ba781ce6583b9f6ac487f7f987b85136e3c7f5300ef1f3",
-      "lastCheckedAt": "2026-12-01T10:01:25.243Z",
+      "lastCheckedAt": "2026-12-02T00:03:58.708Z",
       "lastError": "Failed to fetch https://code.visualstudio.com/updates/: 500 Internal Server Error"
     },
     "vscode-release-notes-1-109": {
       "releasePublishedAt": "2026-02-04T00:00:00.000Z",
       "releaseTitle": "January 2026 (version 1.109)",
       "snapshotHash": "156d6e5ba6fd7c255937f4cee7752e9d53ea82ae1571531efcdb0041c6d1f03b",
-      "lastCheckedAt": "2026-12-01T10:01:35.628Z"
+      "lastCheckedAt": "2026-12-02T00:03:58.917Z"
     },
     "copilot-whats-new": {
-      "releasePublishedAt": "2026-12-01T10:01:36.420Z",
+      "releasePublishedAt": "2026-12-02T00:03:59.117Z",
       "releaseTitle": "Changelog",
-      "snapshotHash": "28d4fd4fb274e39384696f90be7219e73cdf49ea0dbbf5508adccdab1ed9a6b9",
-      "lastCheckedAt": "2026-12-01T10:01:36.420Z",
+      "snapshotHash": "7f8d0d224ec489da7e3e89a3e9a918ed3076f561cbe633c469272eb06afc71a5",
+      "lastCheckedAt": "2026-12-02T00:03:59.208Z",
       "lastError": "Failed to fetch https://github.com/features/copilot/whats-new: 504 Gateway Timeout"
     },
     "publickey": {
@@ -856,7 +875,7 @@
         "tag:www.publickey1.jp,2026://2.8527"
       ],
       "futureSeenIds": [],
-      "lastCheckedAt": "2026-12-01T10:01:36.594Z",
+      "lastCheckedAt": "2026-12-02T00:03:59.821Z",
       "lastError": "Failed to fetch https://www.publickey1.jp/atom.xml: 403 Forbidden"
     },
     "vscode-release-notes-1-115": {
@@ -1022,38 +1041,38 @@
       "lastCheckedAt": "2026-07-21T15:22:00.037Z"
     },
     "docs-github-copilot": {
-      "releasePublishedAt": "2026-12-01T10:01:36.824Z",
+      "releasePublishedAt": "2026-12-02T00:03:59.946Z",
       "releaseTitle": "GitHub Copilot documentation",
       "snapshotHash": "198e688a72e67996c2fb14d202feeef99b857296f4aae036c1dc1f24ae46022e",
-      "lastCheckedAt": "2026-12-01T10:01:36.827Z",
+      "lastCheckedAt": "2026-12-02T00:03:59.946Z",
       "snapshotVersion": 2
     },
     "docs-github-cloud-agent": {
-      "releasePublishedAt": "2026-12-01T10:01:36.872Z",
+      "releasePublishedAt": "2026-12-02T00:04:00.141Z",
       "releaseTitle": "GitHub Copilot cloud agent",
       "snapshotHash": "ca7e81839dc4919e59c3761de26c1445ddc72c59c867121b1aaea643850f1cab",
-      "lastCheckedAt": "2026-12-01T10:01:36.872Z",
+      "lastCheckedAt": "2026-12-02T00:04:00.142Z",
       "snapshotVersion": 2
     },
     "docs-github-copilot-howtos": {
-      "releasePublishedAt": "2026-12-01T10:01:38.240Z",
+      "releasePublishedAt": "2026-12-02T00:04:00.187Z",
       "releaseTitle": "How-tos for GitHub Copilot",
       "snapshotHash": "96373c3742ba72e24b1764e49a2ec067e2bc758562ccf7c86858624e5ececf83",
-      "lastCheckedAt": "2026-12-01T10:01:38.242Z",
+      "lastCheckedAt": "2026-12-02T00:04:00.188Z",
       "snapshotVersion": 2
     },
     "docs-github-copilot-concepts": {
-      "releasePublishedAt": "2026-12-01T10:01:38.646Z",
+      "releasePublishedAt": "2026-12-02T00:04:00.235Z",
       "releaseTitle": "Concepts for GitHub Copilot",
       "snapshotHash": "8376b5612fe751087f6aec587fed164e5b8cafdba48c001ac2c887471158cd5d",
-      "lastCheckedAt": "2026-12-01T10:01:38.646Z",
+      "lastCheckedAt": "2026-12-02T00:04:00.236Z",
       "snapshotVersion": 2
     },
     "docs-github-copilot-reference": {
-      "releasePublishedAt": "2026-12-01T10:01:38.766Z",
+      "releasePublishedAt": "2026-12-02T00:04:00.723Z",
       "releaseTitle": "Reference for GitHub Copilot",
       "snapshotHash": "29c28184b53da6a3ad7ad4a81663b6345709e8b71558bd5005475f6679b11fe4",
-      "lastCheckedAt": "2026-12-01T10:01:38.766Z",
+      "lastCheckedAt": "2026-12-02T00:04:00.724Z",
       "snapshotVersion": 2
     },
     "vscode-release-notes-1-127": {
@@ -1269,34 +1288,34 @@
       "lastCheckedAt": "2026-11-18T02:59:01.473Z"
     },
     "vscode-docs-agents-nav": {
-      "releasePublishedAt": "2026-12-01T10:01:38.908Z",
+      "releasePublishedAt": "2026-12-02T00:04:00.776Z",
       "releaseTitle": "VS Code Docs / Agents (new pages)",
       "snapshotHash": "2045595d5223fee6c319ccdc8dd08798a762048aff1ab9975afcc1530dbdabf2",
-      "lastCheckedAt": "2026-12-01T10:01:38.909Z"
+      "lastCheckedAt": "2026-12-02T00:04:00.776Z"
     },
     "vscode-docs-agents-automations": {
-      "releasePublishedAt": "2026-12-01T10:01:39.860Z",
+      "releasePublishedAt": "2026-12-02T00:04:00.829Z",
       "releaseTitle": "Create and manage agent automations",
       "snapshotHash": "a902d479bd99ae18d78fd103f0c4c18f45633edf59f67c5b71e8d68f01e9c7cf",
-      "lastCheckedAt": "2026-12-01T10:01:39.861Z"
+      "lastCheckedAt": "2026-12-02T00:04:00.830Z"
     },
     "vscode-docs-agents-window": {
-      "releasePublishedAt": "2026-12-01T10:01:40.012Z",
+      "releasePublishedAt": "2026-12-02T00:04:00.879Z",
       "releaseTitle": "Use the Agents window",
       "snapshotHash": "72d2b0ceacf3f1cf82a37e9900bc1911a2258cc66c53cdb066d41cd6d6040744",
-      "lastCheckedAt": "2026-12-01T10:01:40.012Z"
+      "lastCheckedAt": "2026-12-02T00:04:00.880Z"
     },
     "vscode-docs-agents-remote-sessions": {
-      "releasePublishedAt": "2026-12-01T10:01:40.285Z",
+      "releasePublishedAt": "2026-12-02T00:04:01.107Z",
       "releaseTitle": "Run and manage remote agent sessions",
       "snapshotHash": "bf37374c0e6e9c49f55ca2c0d0d2bd24fc490b2aa4b22291d3ae07aad4426caf",
-      "lastCheckedAt": "2026-12-01T10:01:40.286Z"
+      "lastCheckedAt": "2026-12-02T00:04:01.107Z"
     },
     "vscode-docs-agents-cheat-sheet": {
-      "releasePublishedAt": "2026-12-01T10:01:42.112Z",
+      "releasePublishedAt": "2026-12-02T00:04:01.679Z",
       "releaseTitle": "AI features cheat sheet",
       "snapshotHash": "d653a540865f1de2564dcae962135de0b3bc6d8d74ab2317ba8d4f9f89ec7d9f",
-      "lastCheckedAt": "2026-12-01T10:01:42.112Z"
+      "lastCheckedAt": "2026-12-02T00:04:01.679Z"
     },
     "vscode-release-notes-1-143": {
       "sectionHashes": {
@@ -1328,7 +1347,7 @@
       "releasePublishedAt": "2026-10-28T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.144",
       "snapshotHash": "0679b210a3773dc8e19b9b7fa3289653fb8fa3248c374438bad8be6e40ed1a0f",
-      "lastCheckedAt": "2026-12-01T10:01:44.418Z"
+      "lastCheckedAt": "2026-12-02T00:04:02.187Z"
     },
     "vscode-release-notes-1-145": {
       "sectionHashes": {
@@ -1344,7 +1363,7 @@
       "releasePublishedAt": "2026-11-04T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.145",
       "snapshotHash": "320a196fdb55ef788083863251caa7593c8f4df9bcefa51ce53d74aeef53f63f",
-      "lastCheckedAt": "2026-12-01T10:01:44.080Z"
+      "lastCheckedAt": "2026-12-02T00:04:02.127Z"
     },
     "vscode-release-notes-1-146": {
       "sectionHashes": {
@@ -1360,7 +1379,7 @@
       "releasePublishedAt": "2026-11-11T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.146",
       "snapshotHash": "afec5fa9ec3ec7b88610a29722ac1918e487419c12c30e6426a53f3840c05255",
-      "lastCheckedAt": "2026-12-01T10:01:43.930Z"
+      "lastCheckedAt": "2026-12-02T00:04:02.080Z"
     },
     "vscode-release-notes-1-147": {
       "sectionHashes": {
@@ -1376,7 +1395,7 @@
       "releasePublishedAt": "2026-11-18T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.147",
       "snapshotHash": "bb587cd6816d0d69bd9ee0184aee22829f1b0f509f2dc95748ca6ef51ac8aac2",
-      "lastCheckedAt": "2026-12-01T10:01:43.157Z"
+      "lastCheckedAt": "2026-12-02T00:04:01.805Z"
     },
     "vscode-release-notes-1-148": {
       "sectionHashes": {
@@ -1392,7 +1411,7 @@
       "releasePublishedAt": "2026-11-25T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.148",
       "snapshotHash": "aac8c71f7195e596f0ba781ce6583b9f6ac487f7f987b85136e3c7f5300ef1f3",
-      "lastCheckedAt": "2026-12-01T10:01:42.273Z"
+      "lastCheckedAt": "2026-12-02T00:04:01.743Z"
     }
   }
 }

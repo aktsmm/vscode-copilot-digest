@@ -1,0 +1,451 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T00:04:02.194Z",
+  "latestRun": {
+    "generatedAt": "2026-12-02T00:04:02.194Z",
+    "newEventsCount": 20,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+      "github-changelog-copilot:https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "github-changelog-copilot:https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "github-changelog-copilot:https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "github-changelog-copilot:https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+      "github-copilot-blog:https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "github-copilot-blog:https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "github-copilot-blog:https://github.blog/art-of-play-in-the-age-of-ai",
+      "github-copilot-blog:https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization",
+      "github-copilot-blog:https://github.blog/these-are-the-gifts-developers-will-actually-want",
+      "github-copilot-blog:https://github.blog/the-best-things-in-open-source-are-built-together",
+      "github-copilot-blog:https://github.blog/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+      "github-copilot-blog:https://github.blog/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+      "github-copilot-blog:https://github.blog/github-availability-report-october-2026",
+      "github-copilot-blog:https://github.blog/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
+      "vscode-feed:https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+      "copilot-whats-new:7f8d0d224ec489da7e3e89a3e9a918ed3076f561cbe633c469272eb06afc71a5"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:7f8d0d224ec489da7e3e89a3e9a918ed3076f561cbe633c469272eb06afc71a5",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-02T00:03:59.207Z",
+      "publishedAt": "2026-12-02T00:03:59.117Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 934 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 934,
+        "headings": [
+          "December 2026",
+          "November 2026",
+          "October 2026",
+          "September 2026",
+          "August 2026",
+          "July 2026",
+          "June 2026",
+          "May 2026",
+          "April 2026",
+          "March 2026",
+          "February 2026",
+          "January 2026",
+          "Filters"
+        ],
+        "additions": [
+          "H2: December 2026",
+          "DEC.1RetiredTargeted organization model rules are closing down×Enterprise Management ToolsCopilot… +1",
+          "×",
+          "Enterprise Management Tools",
+          "Copilot",
+          "… +1",
+          "DEC.1ReleaseUpcoming GitHub platform limits protect the customer experience×Platform GovernanceEnterprise Management Tools… +1",
+          "Platform Governance",
+          "DEC.1ReleaseThe GitHub command palette, rebuiltEcosystem and Accessibility",
+          "Ecosystem and Accessibility",
+          "H2: November 2026",
+          "NOV.30RetiredDeprecating redirect URI fragments for OAuth and GitHub AppsApplication Security",
+          "Application Security",
+          "NOV.30RetiredClaude Opus 4.8 (fast) deprecated on November 30, 2026Copilot",
+          "NOV.30ReleaseAutomation and more in GitHub Copilot for JetBrainsCopilot",
+          "NOV.30ImprovementGitHub Code Quality enablement and disablement fixes×Application SecurityEnterprise Management Tools… +1"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 15
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.367Z",
+      "publishedAt": "2026-12-01T22:10:45.000Z",
+      "title": "Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…\nThe post Targeted organization model rules are closing down appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Enterprise Management Tools",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.392Z",
+      "publishedAt": "2026-12-01T22:10:45.000Z",
+      "title": "Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12…\nThe post Targeted organization model rules are closing down appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Enterprise Management Tools",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.392Z",
+      "publishedAt": "2026-12-01T21:10:28.000Z",
+      "title": "Upcoming GitHub platform limits protect the customer experience",
+      "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "summary": "Starting January 5, 2027, GitHub will introduce platform limits for key enterprise and organization capabilities. These limits are intended to help maintain platform stability, availability, and perf…\nThe post Upcoming GitHub platform limits protect the customer experience appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Platform Governance",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.392Z",
+      "publishedAt": "2026-12-01T20:08:10.000Z",
+      "title": "The GitHub command palette, rebuilt",
+      "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "summary": "GitHub's command palette has been rebuilt from the ground up, and it's now generally available. After five years in feature preview, the rebuilt palette brings keyboard-first navigation and search to…\nThe post The GitHub command palette, rebuilt appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Ecosystem and Accessibility"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+      "sourceId": "vscode-feed",
+      "sourceName": "VS Code Feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:58.594Z",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "title": "Technical report on the unified GitHub Copilot inline suggestions model",
+      "url": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+      "summary": "Explore the full technical report on training, evaluation, and editor design behind GitHub Copilot's new unified inline code editing model.\n Read the full article",
+      "categories": [
+        "blog"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.392Z",
+      "publishedAt": "2026-11-30T23:04:03.000Z",
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+      "summary": "Starting February 1, 2027, GitHub will reject OAuth authorization requests that use a redirect URI containing a URL fragment. If your app’s callback URL includes a fragment, remove it now to avoid di…\nThe post Deprecating redirect URI fragments for OAuth and GitHub Apps appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.392Z",
+      "publishedAt": "2026-11-30T19:41:45.000Z",
+      "title": "GitHub Code Quality enablement and disablement fixes",
+      "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+      "summary": "We’ve fixed bugs that prevented your organization-level GitHub Code Quality settings from consistently taking effect across repositories. These bugs could leave Code Quality running and incurring cha…\nThe post GitHub Code Quality enablement and disablement fixes appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.392Z",
+      "publishedAt": "2026-11-30T17:36:51.000Z",
+      "title": "npm batch approval releases for staged packages",
+      "url": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+      "summary": "npm’s Staged Publishing Plans let package maintainers bundle multiple staged versions—up to one version per package—into a single grouped batch and release them together under one two-factor authenti…\nThe post npm batch approval releases for staged packages appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise.\nThe post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "GitHub Copilot code review"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "summary": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead.\nThe post Private vulnerability reporting is reshaping open source security on GitHub appeared firs...",
+      "categories": [
+        "Security",
+        "Vulnerability research",
+        "GitHub Security Lab",
+        "open source security",
+        "private vulnerability reporting",
+        "repository security advisories",
+        "security research",
+        "supply chain security",
+        "vulnerability disclosure"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/art-of-play-in-the-age-of-ai",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-25T16:00:00.000Z",
+      "title": "Art of play in the age of AI",
+      "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "summary": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers.\nThe post Art of play in the age of AI appeared first on The GitHub Blog.",
+      "categories": [
+        "News & insights",
+        "Company news",
+        "GitHub Shop"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/how-to-choose-the-next-safe-step-in-application-modernization",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-25T15:00:00.000Z",
+      "title": "How to choose the next safe step in application modernization",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "summary": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill.\nThe post How to choose the next safe step in application modernization appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "application modernization"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-11-24-more-predictable-notifications-on-github-com",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.392Z",
+      "publishedAt": "2026-11-24T16:40:59.000Z",
+      "title": "More predictable notifications on GitHub.com",
+      "url": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+      "summary": "Starting December 1, 2026, we’re migrating notifications on GitHub.com over the course of a week to make subscriptions more predictable, correct unexpected behavior, and support the growing scale of…\nThe post More predictable notifications on GitHub.com appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Community Engagement"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/these-are-the-gifts-developers-will-actually-want",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "title": "These are the gifts developers will actually want",
+      "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "summary": "The developer you’re shopping for hasn’t shared their holiday wish list with you yet? Check out these gifts, plus our Black Friday discount all week long.\nThe post These are the gifts developers will actually want appeared first on The GitHub Blog.",
+      "categories": [
+        "News & insights",
+        "Company news",
+        "GitHub Shop"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/the-best-things-in-open-source-are-built-together",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-19T16:00:00.000Z",
+      "title": "The best things in open source are built together",
+      "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "summary": "Introducing Replica and the Open Source Accessibility Framework, new open source projects for collaboration and inclusion.\nThe post The best things in open source are built together appeared first on The GitHub Blog.",
+      "categories": [
+        "Open Source",
+        "Maintainers",
+        "accessibility",
+        "Collaboration",
+        "community",
+        "open source",
+        "open source community"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/maintainers-dont-need-more-ai-bug-reports-they-need-fixes",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-17T18:29:29.000Z",
+      "title": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "summary": "In the Codename MDASH pilot, GitHub and Microsoft turned thousands of raw AI findings into 99 checked, private reports with suggested fixes for six widely used open source projects. Maintainers have already fixed more than half.\nThe post Maintainers don’t need more AI bug reports. They need fixes. appeared first on Th...",
+      "categories": [
+        "Open Source",
+        "Maintainers",
+        "AI security",
+        "GitHub Security Lab",
+        "maintainers",
+        "open source",
+        "Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/building-the-agent-host-protocol-for-sessions-that-continue-across-devices",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-17T18:20:40.000Z",
+      "title": "Building the Agent Host Protocol for sessions that continue across devices",
+      "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "summary": "Discover how we built the open Agent Host Protocol to keep your agent sessions accessible across editors, apps, phones, and the cloud.\nThe post Building the Agent Host Protocol for sessions that continue across devices appeared first on The GitHub Blog.",
+      "categories": [
+        "Engineering",
+        "Engineering principles",
+        "GitHub Copilot",
+        "VS Code"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/github-availability-report-october-2026",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-13T00:20:16.000Z",
+      "title": "GitHub availability report: October 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "summary": "In October, we experienced eight incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: October 2026 appeared first on The GitHub Blog.",
+      "categories": [
+        "News & insights",
+        "Company news",
+        "GitHub Availability Report"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-02T00:03:57.431Z",
+      "publishedAt": "2026-11-12T22:54:52.000Z",
+      "title": "Build once, run on any agent: A practical guide to agent skills",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "summary": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them.\nThe post Build once, run on any agent: A practical guide to agent skills appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "GitHub Universe"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    }
+  ],
+  "errors": []
+}

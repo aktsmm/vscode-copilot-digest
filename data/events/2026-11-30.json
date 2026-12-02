@@ -185,6 +185,40 @@
       },
       "headings": [],
       "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "github changelog copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-11-30T17:12:01.386Z",
+      "publishedAt": "2026-11-30T21:12:27.000Z",
+      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). This change follows Anthropic’s decision to end access to the model. Claude Opus 4.8 (fast) is no longer available in the Copilot model picker.",
+      "categories": [
+        "copilot"
+      ],
+      "isFutureDated": false,
+      "score": 3,
+      "backfilled": true
+    },
+    {
+      "eventId": "github-changelog-copilot:https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "github changelog copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-11-30T17:12:01.386Z",
+      "publishedAt": "2026-11-30T19:59:59.000Z",
+      "title": "Automation and more in GitHub Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. In Copilot for JetBrains, you can now create automated tasks and run them on a regular schedule.",
+      "categories": [
+        "copilot"
+      ],
+      "isFutureDated": false,
+      "score": 3,
+      "backfilled": true
     }
   ],
   "errors": []

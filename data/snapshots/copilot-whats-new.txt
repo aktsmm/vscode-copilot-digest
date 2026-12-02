@@ -1,119 +1,2711 @@
 H1: Changelog
-H2: Filters (0 selected)
-Account management
+H2: December 2026
+DEC.1RetiredTargeted organization model rules are closing down×Enterprise Management ToolsCopilot… +1
+×
+Enterprise Management Tools
+Copilot
+… +1
+DEC.1ReleaseUpcoming GitHub platform limits protect the customer experience×Platform GovernanceEnterprise Management Tools… +1
+×
+Platform Governance
+Enterprise Management Tools
+… +1
+DEC.1ReleaseThe GitHub command palette, rebuiltEcosystem and Accessibility
+Ecosystem and Accessibility
+H2: November 2026
+NOV.30RetiredDeprecating redirect URI fragments for OAuth and GitHub AppsApplication Security
+Application Security
+NOV.30RetiredClaude Opus 4.8 (fast) deprecated on November 30, 2026Copilot
+Copilot
+NOV.30ReleaseAutomation and more in GitHub Copilot for JetBrainsCopilot
+Copilot
+NOV.30ImprovementGitHub Code Quality enablement and disablement fixes×Application SecurityEnterprise Management Tools… +1
+×
+Application Security
+Enterprise Management Tools
+… +1
+NOV.30Releasenpm batch approval releases for staged packagesSupply Chain Security
+Supply Chain Security
+NOV.25ImprovementCopilot code review billing will default to the organizationCopilot
+Copilot
+NOV.24ImprovementMore predictable notifications on GitHub.comCommunity Engagement
+Community Engagement
+NOV.23ReleaseIssue statuses and repository boards are in public previewProjects and Issues
+Projects and Issues
+NOV.23ImprovementSecret scanning reduces false positives for SlackApplication Security
+Application Security
+NOV.23ImprovementCode coverage uploads now flag invalid report formatsApplication Security
+Application Security
+NOV.23ImprovementUsage reports will include a user ID column starting December 1×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+NOV.20ImprovementSecurity advisory permissions are now generally available×Enterprise Management ToolsSupply Chain Security… +1
+×
+Enterprise Management Tools
+Supply Chain Security
+… +1
+NOV.20ReleaseGitHub Enterprise Server 3.23 release candidateCollaboration Tools
+Collaboration Tools
+NOV.20ImprovementPin your favorite repositories to your dashboardCollaboration Tools
+Collaboration Tools
+NOV.20ImprovementGitHub Desktop now supports multiple accounts per hostClient Apps
+Client Apps
+NOV.20ImprovementImprovements on the pull request overview in public previewCollaboration Tools
+Collaboration Tools
+NOV.19ReleaseEnterprise Live Migrations from Azure DevOps generally availableEnterprise Management Tools
+Enterprise Management Tools
+NOV.19ImprovementRed Hat Enterprise Linux runner images now generally availableActions
+Actions
+NOV.19ImprovementS3 audit log streaming with OpenID Connect expands to GHE.com×Enterprise Management ToolsPlatform Governance… +1
+×
+Enterprise Management Tools
+Platform Governance
+… +1
+NOV.19ReleaseWait for pull request events with GitHub CLI×Client AppsEcosystem and Accessibility… +1
+×
+Client Apps
+Ecosystem and Accessibility
+… +1
+NOV.18ImprovementConnect Supabase, Box, Calendly, and more to CopilotCopilot
+Copilot
+NOV.18ReleaseGemini 4 Neon in GitHub CopilotCopilot
+Copilot
+NOV.18ImprovementSecurity risk assessments run automatically on GitHub TeamApplication Security
+Application Security
+NOV.18ReleaseCustomize GitHub Copilot for your teamCopilot
+Copilot
+NOV.17ReleaseOpenAI’s GPT-6.2 Astra and GPT-6.2 Sol now availableCopilot
+Copilot
+NOV.17ImprovementGitHub Copilot Fusion updates: more availability, benchmarks, and modelsCopilot
+Copilot
+NOV.17ReleaseGitHub Copilot app, Microsoft Ignite releasesCopilot
+Copilot
+NOV.17ReleaseCopilot code review: Adaptive effort, secret detection, and moreCopilot
+Copilot
+NOV.17ReleaseMAI Code 2 and MAI Code 2 Flash in GitHub CopilotCopilot
+Copilot
+NOV.17ReleaseGitHub Copilot in JetBrains, Ignite releases×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+NOV.17ReleaseMonitor GitHub Copilot activity through Microsoft Agent 365Copilot
+Copilot
+NOV.17ReleaseGitHub Copilot CLI adds Microsoft Entra sign-in as a preview×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+NOV.17ReleaseTrack Copilot code review outcomes in Repository insights×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+NOV.17ReleaseGitHub Copilot Evals is now in public preview×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+NOV.17ReleaseSecret scanning on demand for developers and agents×Application SecurityCopilot… +1
+×
+Application Security
+Copilot
+… +1
+NOV.17ReleaseGitHub Copilot benchmarks site adds harness comparisonsCopilot
+Copilot
+NOV.17ReleaseGitHub Event Streams is now in preview×Collaboration ToolsEcosystem and Accessibility… +1
+×
+Collaboration Tools
+Ecosystem and Accessibility
+… +1
+NOV.17RetiredUpcoming deprecation of MAI-Code-1.1-Flash in DecemberCopilot
+Copilot
+NOV.17ReleaseLet GitHub Copilot interact with your browserCopilot
+Copilot
+NOV.17ImprovementDependabot alert dismissal requests now last one yearSupply Chain Security
+Supply Chain Security
+NOV.16ReleaseGitHub Copilot weekly releases — November 9Copilot
+Copilot
+NOV.16ImprovementBudget limit increased to 40,000 budgets per accountEnterprise Management Tools
+Enterprise Management Tools
+NOV.16RetiredGitHub Copilot models deprecated on November 16, 2026Copilot
+Copilot
+NOV.16ImprovementControl where GitHub Copilot customizations come fromCopilot
+Copilot
+NOV.16RetiredVS Code retires the Local harness in February 2027×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+NOV.16ImprovementBulk start AI Scan for repositoriesApplication Security
+Application Security
+NOV.16ImprovementTake GitHub Mobile with you on iPhone DuoClient Apps
+Client Apps
+NOV.13RetiredUpcoming deprecation of selected GitHub Copilot models in DecemberCopilot
+Copilot
+NOV.13ReleaseGitHub Enterprise Server support in the GitHub Copilot appCopilot
+Copilot
+NOV.13ReleaseGemini 4 Hydrogen in GitHub CopilotCopilot
+Copilot
+NOV.13ImprovementManage AI Scan for repositories using the REST APIApplication Security
+Application Security
+NOV.12RetiredActions for ARM32 Linux & Windows retirementActions
+Actions
+NOV.12ImprovementSecret scanning detects Cloudflare service tokensApplication Security
+Application Security
+NOV.12ImprovementPublic monitoring alerts now have direct linksApplication Security
+Application Security
+NOV.11ImprovementIssue types and fields are available for personal accountsProjects and Issues
+Projects and Issues
+NOV.11ImprovementGitHub App support for Enterprise Copilot seat management×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+NOV.10ReleaseGemini 4 Carbon in GitHub CopilotCopilot
+Copilot
+NOV.10ImprovementC++ language server now auto-configures MSBuild buildsCopilot
+Copilot
+NOV.10ImprovementDependabot alerts will pause on inactive repositoriesSupply Chain Security
+Supply Chain Security
+NOV.10ImprovementA more informative GitHub dashboardCollaboration Tools
+Collaboration Tools
+NOV.9ReleaseClaude Fable 5.2 in GitHub CopilotCopilot
+Copilot
+NOV.9ImprovementSecret scanning detects secrets in GitHub Actions workflow logsApplication Security
+Application Security
+NOV.7ImprovementCopilot code review: API management and review overview updatesCopilot
+Copilot
+NOV.6ImprovementCopilot impact dashboard adds chat and VS Code agent usage×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+NOV.6ReleaseGitHub Copilot weekly releases — November 2Copilot
+Copilot
+NOV.6Release@GitHub in Slack and Teams is generally available and more×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+NOV.6ImprovementUsage metrics API adds code review details and addressed rate×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+NOV.6ImprovementUsage metrics API flags telemetry and version gaps×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+NOV.5ImprovementSecret scanning upgrades detectors, adds SpaceX as partnerApplication Security
+Application Security
+NOV.5ReleaseNew pull request overview page in public previewCollaboration Tools
+Collaboration Tools
+NOV.4ImprovementCodeQL 2.27.4 improves accuracy and query metadataApplication Security
+Application Security
+NOV.4ReleaseGitHub Copilot is now available in Xcode’s coding assistantCopilot
+Copilot
+NOV.4ImprovementBYOK and enterprise custom models in the Copilot usage API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+NOV.3ImprovementDependabot version updates support Agent Package ManagerSupply Chain Security
+Supply Chain Security
+NOV.3ReleaseLook up a resource’s cost center with the GitHub REST API×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+NOV.3ReleaseGitHub Copilot is now available in JetBrains AirCopilot
+Copilot
+NOV.3ImprovementCodeQL 2.27.3 adds Python 3.15 features and JSON data extensionsApplication Security
+Application Security
+NOV.3ImprovementDependabot now supports Python 3.15Supply Chain Security
+Supply Chain Security
+NOV.3ImprovementGitHub Desktop adds short-lived authentication tokens×Account ManagementApplication SecurityClient Apps… +2
+×
+Account Management
+Application Security
+Client Apps
+… +2
+NOV.2ImprovementSecurity risk assessments include repository protection statusApplication Security
+Application Security
+NOV.2Retiredpull_request_target blocked by default December 2×ActionsApplication Security… +1
+×
 Actions
 Application Security
-Client apps
-Collaboration tools
-Community engagement
+… +1
+H2: October 2026
+OCT.29ImprovementWebhook IP ranges added to the Meta APIEcosystem and Accessibility
+Ecosystem and Accessibility
+OCT.28ReleaseRoute and orchestrate models with GitHub Copilot Fusion×CopilotEnterprise Management ToolsUniverse ‘26… +2
+×
 Copilot
-Ecosystem & accessibility
-Enterprise management tools
-Platform governance
-Projects & Issues
-Supply chain security
+Enterprise Management Tools
 Universe ‘26
-H2: November
- Nov
- 2026
-H3: Nov.30 Retired
-H3: Nov.30 Release
-H3: Nov.25 Improvement
-H3: Nov.18 Improvement
-H3: Nov.18 Release
-H3: Nov.18 Release
-H3: Nov.17 Release
-H3: Nov.17 Improvement
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Release
-H3: Nov.17 Retired
-H3: Nov.17 Release
-H3: Nov.16 Release
-H3: Nov.16 Retired
-H3: Nov.16 Improvement
-H3: Nov.16 Retired
-H3: Nov.13 Retired
-H3: Nov.13 Release
-H3: Nov.13 Release
-H3: Nov.10 Improvement
-H3: Nov.10 Release
-H3: Nov.10 Improvement
-H3: Nov.09 Release
-H3: Nov.06 Improvement
-H3: Nov.06 Improvement
-H3: Nov.06 Release
-H3: Nov.06 Release
-H3: Nov.05 Improvement
-H3: Nov.05 Improvement
-H3: Nov.04 Release
-H3: Nov.03 Improvement
-H3: Nov.03 Release
-H2: October
- Oct
- 2026
-H2: September
- Sep
- 2026
-H2: August
- Aug
- 2026
-H2: July
- Jul
- 2026
-H2: June
- Jun
- 2026
-H2: May
- May
- 2026
-H2: April
- Apr
- 2026
-H2: March
- Mar
- 2026
-H2: February
- Feb
- 2026
-H2: January
- Jan
- 2026
-H2: Pagination
-Prev
-2026
-
- 2025
- 
- 2024
- 
- ...
-
- 2018
-2026
-2025
-2024
-...
-2018
-2026
-
- 2025
- 
- ...
- 
- 2018
-2026
-2025
-...
-2018
-Next
-H2: Subscribe to our developer newsletter
-Discover tips, technical guides, and best practices in our biweekly newsletter just for devs.
-By submitting, I agree to let GitHub and its affiliates use my information for personalized communications, targeted advertising, and campaign effectiveness. See the GitHub Privacy Statement for more details.
+… +2
+OCT.28ReleaseGitHub Copilot app, Universe releases×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleaseGitHub Enterprise now includes access to GitHub Copilot×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleaseSecurity extension for the GitHub Copilot app×Application SecurityCopilotUniverse ‘26… +2
+×
+Application Security
+Copilot
+Universe ‘26
+… +2
+OCT.28ReleaseGitHub intelligence puts your code, context, and history to work×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ImprovementBuild shared workflows for your team with Copilot Automations×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleaseGitHub Copilot in VS Code, Universe releases×CopilotUniverse ‘26VS Code… +2
+×
+Copilot
+Universe ‘26
+VS Code
+… +2
+OCT.28ImprovementRepository plugin defaults and enterprise plugin controls generally available×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleaseGenerate and edit images directly in Copilot×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleaseGitHub Copilot Fusion now supports selection of local models×Client AppsCopilotUniverse ‘26… +2
+×
+Client Apps
+Copilot
+Universe ‘26
+… +2
+OCT.28ReleaseGitHub Agentic Workflows generally available×ActionsCopilotUniverse ‘26… +2
+×
+Actions
+Copilot
+Universe ‘26
+… +2
+OCT.28ReleaseAgent Merge watches and fixes pull requests in the cloud×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleaseAI Scan for repositories in public preview×Application SecurityUniverse ‘26… +1
+×
+Application Security
+Universe ‘26
+… +1
+OCT.28ReleaseCode scanning for AI applications in public preview×Application SecurityUniverse ‘26… +1
+×
+Application Security
+Universe ‘26
+… +1
+OCT.28ReleaseConnect your tools to Copilot without all the setup×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ImprovementCopilot Automations now learn from outcomes and self-improve×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleaseCopilot code review: Merge with confidence with Max and approvals×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ImprovementCreate and manage Copilot Automations in Visual Studio Code×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ImprovementGitHub Actions adds multi-cloud compute to improve reliability×ActionsUniverse ‘26… +1
+×
+Actions
+Universe ‘26
+… +1
+OCT.28ReleaseGitHub Actions workflow lockfiles are generally available×ActionsUniverse ‘26… +1
+×
+Actions
+Universe ‘26
+… +1
+OCT.28ReleaseGitHub Copilot in JetBrains Universe releases×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ImprovementGitHub Copilot SDK is becoming Microsoft Copilot SDK×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleaseIntroducing Replica, an open-source AI prototyping tool×Collaboration ToolsCommunity EngagementUniverse ‘26… +2
+×
+Collaboration Tools
+Community Engagement
+Universe ‘26
+… +2
+OCT.28ReleaseIssue artifacts are now in public preview×CopilotProjects and IssuesUniverse ‘26… +2
+×
+Copilot
+Projects and Issues
+Universe ‘26
+… +2
+OCT.28ReleaseModerate role for GitHub Issues generally available×Collaboration ToolsCommunity EngagementUniverse ‘26… +2
+×
+Collaboration Tools
+Community Engagement
+Universe ‘26
+… +2
+OCT.28ImprovementNew tools, triggers, and cost controls for Copilot Automations×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.28ReleasePrioritize Dependabot alerts with reachability analysis×Supply Chain SecurityUniverse ‘26… +1
+×
+Supply Chain Security
+Universe ‘26
+… +1
+OCT.28ReleasePublic monitoring for enterprises generally available×Application SecurityUniverse ‘26… +1
+×
+Application Security
+Universe ‘26
+… +1
+OCT.28ReleasePull request limits: Exempt contributors by age or history×Collaboration ToolsUniverse ‘26… +1
+×
+Collaboration Tools
+Universe ‘26
+… +1
+OCT.28ReleasePush protection beyond predefined secret patterns×Application SecurityUniverse ‘26… +1
+×
+Application Security
+Universe ‘26
+… +1
+OCT.28ReleaseWork from anywhere with a new, connected Copilot cloud experience×CopilotUniverse ‘26… +1
+×
+Copilot
+Universe ‘26
+… +1
+OCT.27ReleaseGitHub Copilot supports server-to-server authenticationCopilot
+Copilot
+OCT.26ReleaseGitHub Copilot assisted permissions generally availableCopilot
+Copilot
+OCT.26ReleaseGPT-6.1 Terra in GitHub CopilotCopilot
+Copilot
+OCT.23ImprovementUsage metrics API adds usage from tools like OpenCode×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+OCT.23ImprovementTurn notifications into code with GitHub Copilot in Teams×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+OCT.23ImprovementEMU deletions fixAccount Management
+Account Management
+OCT.23ImprovementPublic monitoring adds triage, validity, API, and webhooksApplication Security
+Application Security
+OCT.23ImprovementEnterprise installations for GitHub Apps generally available×Ecosystem and AccessibilityEnterprise Management Tools… +1
+×
+Ecosystem and Accessibility
+Enterprise Management Tools
+… +1
+OCT.23ReleaseGitHub Copilot in Visual Studio — September updateCopilot
+Copilot
+OCT.22ImprovementCustom skills, agents, and MCP servers in usage metrics API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+OCT.22ImprovementGlobal default for Copilot features generally available×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+OCT.22ImprovementMeta API endpoints updated for Actions blob storageActions
+Actions
+OCT.22ImprovementPublic monitoring now available with data residencyApplication Security
+Application Security
+OCT.22ImprovementPull requests: Saved whitespace preferences and improved split viewCollaboration Tools
+Collaboration Tools
+OCT.22ImprovementIndustry comparisons in the Copilot impact dashboard×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+OCT.21ReleaseGitHub CLI: Opt in to expiring, auto-refreshing OAuth tokens×Application SecurityClient Apps… +1
+×
+Application Security
+Client Apps
+… +1
+OCT.20ImprovementBulk migrate branch protections to rulesets for a repositoryPlatform Governance
+Platform Governance
+OCT.20ImprovementUpdates to GitHub secret scanningApplication Security
+Application Security
+OCT.20ImprovementDependabot alerts REST API now includes dependency versionsSupply Chain Security
+Supply Chain Security
+OCT.20ReleaseGitHub package firewall in public preview×Supply Chain SecurityUniverse ‘26… +1
+×
+Supply Chain Security
+Universe ‘26
+… +1
+OCT.20ImprovementDependabot now supports npm 12, pnpm 11 and 12, and Bun 1.4Supply Chain Security
+Supply Chain Security
+OCT.19ImprovementCopilot model policy API for enterprise, orgs, and teams×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+OCT.19RetiredGitHub Copilot models deprecated on October 19, 2026Copilot
+Copilot
+OCT.19ImprovementSome Git over HTTPS may temporarily require authenticationAccount Management
+Account Management
+OCT.19RetiredCodeQL changes for macOS 27, Xcode 27, and Swift 6.4Application Security
+Application Security
+OCT.16ReleaseOpen source license compliance generally available×Supply Chain SecurityUniverse ‘26… +1
+×
+Supply Chain Security
+Universe ‘26
+… +1
+OCT.16ReleaseXcode 27 runner image generally availableActions
+Actions
+OCT.16ImprovementMulti-repository support and other improvements for GitHub in Slack and Teams×Collaboration ToolsCopilot… +1
+×
+Collaboration Tools
+Copilot
+… +1
+OCT.15ImprovementDownload GitHub Code Quality license usage as a CSV×Account ManagementApplication Security… +1
+×
+Account Management
+Application Security
+… +1
+OCT.15RetiredUpcoming deprecation of selected GitHub Copilot models in mid-NovemberCopilot
+Copilot
+OCT.15ReleaseAI Scan for pull requests generally available×Application SecurityUniverse ‘26… +1
+×
+Application Security
+Universe ‘26
+… +1
+OCT.15ReleaseAgentic autofix for code scanning alerts general availability×Application SecurityCopilotUniverse ‘26… +2
+×
+Application Security
+Copilot
+Universe ‘26
+… +2
+OCT.15RetiredEmail notifications for repository push events have been retiredCommunity Engagement
+Community Engagement
+OCT.14ReleaseHydraFusion updates and new Max optionCopilot
+Copilot
+OCT.14ReleaseGitHub Actions workflow lockfiles in public previewActions
+Actions
+OCT.13ImprovementGitHub App improvements for least privilege and management×Enterprise Management ToolsPlatform Governance… +1
+×
+Enterprise Management Tools
+Platform Governance
+… +1
+OCT.13ReleaseGemini 4 Argon in GitHub CopilotCopilot
+Copilot
+OCT.13ImprovementAudit GitHub Code Quality finding dismissals and reopenings×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+OCT.13ImprovementSecret scanning blocks Anthropic keys by default, adds SalesforceApplication Security
+Application Security
+OCT.13ImprovementEnterprise managed settings enforcement updates×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+OCT.13ImprovementImproved detection for withdrawn Dependabot alertsSupply Chain Security
+Supply Chain Security
+OCT.13ImprovementSearch and filter for budgets now available×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+OCT.13ImprovementCode scanning AI Scan metrics in security overviewApplication Security
+Application Security
+OCT.12ImprovementClient telemetry user attribution and configurable capture×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+OCT.12ReleasePush attribution for commits in limited public preview×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+OCT.12ImprovementAnonymous organization-level registries for DependabotSupply Chain Security
+Supply Chain Security
+OCT.10ReleaseNew controls and chat improvements in Copilot for JetBrains×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+OCT.9ReleaseGitHub Copilot weekly releases — October 5Copilot
+Copilot
+OCT.9ImprovementCodeQL 2.27.2 improves C++, Go, Rust, and JavaScript analysisApplication Security
+Application Security
+OCT.8ImprovementCopilot code review: New organization billing options and controlsCopilot
+Copilot
+OCT.8ImprovementTriage role users or higher can now archive pull requestsCollaboration Tools
+Collaboration Tools
+OCT.8ImprovementScreen readers can navigate timelines as lists×Ecosystem and AccessibilityProjects and Issues… +1
+×
+Ecosystem and Accessibility
+Projects and Issues
+… +1
+OCT.8ImprovementDraft pull requests count toward pull request limitsCollaboration Tools
+Collaboration Tools
+OCT.7ReleaseClaude Haiku 5.5 in GitHub CopilotCopilot
+Copilot
+OCT.7ReleasePurpose-built model for leaked secret detection×Application SecurityCopilot… +1
+×
+Application Security
+Copilot
+… +1
+OCT.7ReleaseLocal sandboxing for GitHub Copilot now generally available×Application SecurityCopilotPlatform Governance… +2
+×
+Application Security
+Copilot
+Platform Governance
+… +2
+OCT.7ImprovementDiscover local models in GitHub Copilot CLICopilot
+Copilot
+OCT.6ImprovementUpdate your IDE to restore agent activity in Copilot usage metrics×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+OCT.6ReleaseStacked pull requests generally availableCollaboration Tools
+Collaboration Tools
+OCT.6ImprovementCode scanning AI Scan enablement status in security overviewApplication Security
+Application Security
+OCT.5ImprovementSecret scanning adds detectors for Lovable, Supabase, and moreApplication Security
+Application Security
+OCT.2ImprovementStateless GitHub App installation tokens rolled out×ActionsEcosystem and Accessibility… +1
+×
+Actions
+Ecosystem and Accessibility
+… +1
+OCT.2ImprovementCopilot code review: API support and new default effort levelCopilot
+Copilot
+OCT.2RetiredUnvalidated npm trusted publishing configurations now expireSupply Chain Security
+Supply Chain Security
+OCT.2Improvementnpm staged publishing now supports creating new packagesSupply Chain Security
+Supply Chain Security
+OCT.2RetiredSelected models in GitHub Copilot deprecatedCopilot
+Copilot
+OCT.2ReleaseGitHub Copilot weekly releases — September 28Copilot
+Copilot
+OCT.2ImprovementNew fields for SecurityAdvisory GraphQL API×Ecosystem and AccessibilitySupply Chain Security… +1
+×
+Ecosystem and Accessibility
+Supply Chain Security
+… +1
+OCT.2ReleaseConfidential comments on repository security advisoriesSupply Chain Security
+Supply Chain Security
+OCT.2ReleaseRepository security advisory comments API in public preview×Ecosystem and AccessibilitySupply Chain Security… +1
+×
+Ecosystem and Accessibility
+Supply Chain Security
+… +1
+OCT.1ImprovementRate limits for private vulnerability reportsSupply Chain Security
+Supply Chain Security
+OCT.1ReleaseStructured forms for private vulnerability reportsSupply Chain Security
+Supply Chain Security
+OCT.1ReleaseGitHub Copilot can now interact with desktop apps with computer use×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+OCT.1RetiredGitHub Actions: macOS 14 runner image retirementActions
+Actions
+OCT.1ReleaseGitHub Copilot in VS Code, September 2026 releasesCopilot
+Copilot
+OCT.1ImprovementAccessibility statements highlighted on repository overviewEcosystem and Accessibility
+Ecosystem and Accessibility
+OCT.1RetiredActions retention now covers checks, runs, and statusesActions
+Actions
+OCT.1ImprovementScheduled code scanning skips inactive repositoriesApplication Security
+Application Security
+OCT.1ImprovementCode coverage uploads no longer fail CI for new branchesApplication Security
+Application Security
+OCT.1ReleaseDynamic workflows in Copilot CLI and the Copilot appCopilot
+Copilot
+OCT.1ImprovementNew dashboard experience now the defaultCollaboration Tools
+Collaboration Tools
+OCT.1ReleaseGitHub async merge API generally availableCollaboration Tools
+Collaboration Tools
+OCT.1ReleaseActions Runner Controller release 0.15.0Actions
+Actions
+H2: September 2026
+SEP.30ImprovementOpt-in dist-tag permissions for npm trusted publishingSupply Chain Security
+Supply Chain Security
+SEP.30ReleaseGitHub Advanced Security trials for GitHub TeamApplication Security
+Application Security
+SEP.30ReleaseHydraFusion in VS Code and the GitHub Copilot appCopilot
+Copilot
+SEP.30RetiredX25519-only TLS ends for GHE.com on October 7×Application SecurityEcosystem and AccessibilityEnterprise Management Tools… +2
+×
+Application Security
+Ecosystem and Accessibility
+Enterprise Management Tools
+… +2
+SEP.29ImprovementRepository custom runner settings for DependabotSupply Chain Security
+Supply Chain Security
+SEP.29ReleaseBring business context with external custom propertiesPlatform Governance
+Platform Governance
+SEP.29ReleaseGPT-6.1 Sol in GitHub CopilotCopilot
+Copilot
+SEP.28RetiredSelf-hosted runner version enforcement date has movedActions
+Actions
+SEP.28ReleaseClaude Sonnet 5.5 in GitHub CopilotCopilot
+Copilot
+SEP.25ImprovementEnterprise managed settings in-product validator×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+SEP.25ImprovementUsage metrics API adds pull request review stages×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+SEP.25ImprovementPrivate saved views for repository issues and “Relates to” issue relationship is generally availableProjects and Issues
+Projects and Issues
+SEP.25ImprovementChanges to query results in the GitHub Actions API and UIActions
+Actions
+SEP.25ImprovementAgentic autofix now uses Copilot Memory×Application SecurityCopilot… +1
+×
+Application Security
+Copilot
+… +1
+SEP.25ReleaseGitHub Copilot weekly releases — September 21Copilot
+Copilot
+SEP.25ImprovementUpdates to GitHub Copilot for Slack and Microsoft Teams×Collaboration ToolsCopilot… +1
+×
+Collaboration Tools
+Copilot
+… +1
+SEP.25ImprovementCodeQL 2.27.1 adds C and C++ query and Kotlin 2.4.20 supportApplication Security
+Application Security
+SEP.25ImprovementDefault Enablement of Copilot features for Copilot Business and Enterprise×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+SEP.24ReleaseRequire proof of presence for high-impact actions×Account ManagementApplication SecurityEnterprise Management Tools… +2
+×
+Account Management
+Application Security
+Enterprise Management Tools
+… +2
+SEP.24ImprovementExpired GitHub Actions artifacts no longer shown in UI and APIActions
+Actions
+SEP.23More ways to request and configure Copilot code reviewsCopilot
+Copilot
+SEP.23RetiredNode 20 is no longer available in GitHub ActionsActions
+Actions
+SEP.23ReleaseLocal sandboxing in the GitHub Copilot appCopilot
+Copilot
+SEP.23ReleaseOpenTelemetry in the GitHub Copilot appCopilot
+Copilot
+SEP.23ReleaseNew features and improvements in Copilot for JetBrainsCopilot
+Copilot
+SEP.22ReleaseFaster C++ code intelligence with whole codebase indexingCopilot
+Copilot
+SEP.22ReleaseClaude Opus 5.5 is now available in GitHub CopilotCopilot
+Copilot
+SEP.22ReleaseOpenAI’s GPT-6 Sol and GPT-6 Luna now availableCopilot
+Copilot
+SEP.22RetiredSecurity improvements for SSH×Account ManagementApplication Security… +1
+×
+Account Management
+Application Security
+… +1
+SEP.22RetiredDeprecation notice: All-platform CodeQL bundleApplication Security
+Application Security
+SEP.22ReleaseRefreshed repository pull requests page generally availableCollaboration Tools
+Collaboration Tools
+SEP.21ReleaseGitHub Enterprise adds credential inventory exports×Application SecurityEnterprise Management Tools… +1
+×
+Application Security
+Enterprise Management Tools
+… +1
+SEP.21ReleaseGrok 4.7 is now available in GitHub CopilotCopilot
+Copilot
+SEP.18ImprovementCopilot code review: An improved review experienceCopilot
+Copilot
+SEP.18ImprovementManage the code coverage ruleset condition with the REST APIApplication Security
+Application Security
+SEP.18ReleaseGitHub Copilot weekly releases — September 14Copilot
+Copilot
+SEP.18RetiredUpcoming deprecation of selected GitHub Copilot models in mid-OctoberCopilot
+Copilot
+SEP.18ImprovementStage-only npm tokens for safer automationSupply Chain Security
+Supply Chain Security
+SEP.17ImprovementCopilot impact dashboard now shows feature engagement×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+SEP.17ImprovementAgentic CLI customizations now in the usage metrics API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+SEP.17ImprovementUbuntu 26 generally available and latest migrationActions
+Actions
+SEP.17ReleaseWorkflow execution protections in GitHub Actions generally available×ActionsSupply Chain Security… +1
+×
+Actions
+Supply Chain Security
+… +1
+SEP.16ReleaseAutomate SSO authorization for classic PATs and SSH keys×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+SEP.16ImprovementSCIM user responses now include a profileUrl attributeEnterprise Management Tools
+Enterprise Management Tools
+SEP.16ReleaseCopilot budget increase requests are generally availableCopilot
+Copilot
+SEP.16ImprovementCode scanning AI Scan no longer requires CodeQL default setupApplication Security
+Application Security
+SEP.15ImprovementEnforce GitHub Advanced Security configurationsApplication Security
+Application Security
+SEP.15ReleaseGitHub Copilot suggests custom properties definitions×CopilotPlatform Governance… +1
+×
+Copilot
+Platform Governance
+… +1
+SEP.15RetiredSHA-1 in HTTPS on GitHub sunsetEcosystem and Accessibility
+Ecosystem and Accessibility
+SEP.14ReleaseConfigure cost and quality in Copilot auto model selectionCopilot
+Copilot
+SEP.11ImprovementProfiles now show your highest achievement badge tierCommunity Engagement
+Community Engagement
+SEP.11ImprovementAdd VS Code Agents to Copilot usage metrics×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+SEP.11ImprovementAuto-resolution and analysis updates in Copilot code reviewCopilot
+Copilot
+SEP.10ReleaseGitHub Copilot weekly releases — September 7Copilot
+Copilot
+SEP.10ReleaseRefreshed repository pull requests page in public previewCollaboration Tools
+Collaboration Tools
+SEP.10ImprovementAI Scan for pull request APIs in public previewApplication Security
+Application Security
+SEP.10ImprovementControl GitHub Actions cache access with cache-mode×ActionsApplication SecuritySupply Chain Security… +2
+×
+Actions
+Application Security
+Supply Chain Security
+… +2
+SEP.10RetiredMAI-Code-1-Flash deprecatedCopilot
+Copilot
+SEP.10ImprovementXcode 27 runner image now runs on macOS 27Actions
+Actions
+SEP.9Improvementnpm extends recovery-code security holds to all accountsSupply Chain Security
+Supply Chain Security
+SEP.9ImprovementCodeQL 2.27.0 adds support for Linux ARM64Application Security
+Application Security
+SEP.9ImprovementEnterprise managed permissions for GitHub Copilot agent operations×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+SEP.9ImprovementGitHub Advanced Security expands trial availabilityApplication Security
+Application Security
+SEP.9ImprovementBlock pull requests with exposed secrets from merging×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+SEP.9ReleaseRemediate Code Quality findings with agentic autofixApplication Security
+Application Security
+SEP.9ReleaseEnterprise-managed sandbox in Copilot for JetBrains×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+SEP.8ReleaseGitHub Enterprise Server 3.22 is now generally availableCollaboration Tools
+Collaboration Tools
+SEP.8ReleaseNew customer portal help.github.comAccount Management
+Account Management
+SEP.8ImprovementAutomatic Dependabot access to GitHub-hosted registriesSupply Chain Security
+Supply Chain Security
+SEP.4ReleaseGitHub Copilot weekly releases — August 31Copilot
+Copilot
+SEP.4ReleaseGPT-6 Astra is generally available in GitHub CopilotCopilot
+Copilot
+SEP.4ReleaseNew API endpoint provides privacy-safe star history dataCollaboration Tools
+Collaboration Tools
+SEP.3ReleaseMultiple trusted publishing configurations for npmSupply Chain Security
+Supply Chain Security
+SEP.3ImprovementGitHub Actions: Early September 2026 updatesActions
+Actions
+SEP.3RetiredUpcoming deprecation of selected GitHub Copilot modelsCopilot
+Copilot
+SEP.3RetiredGitHub CLI Linux package signing key expires September 5Client Apps
+Client Apps
+SEP.3ReleaseGemini 3.8 Flash is now available in GitHub CopilotCopilot
+Copilot
+SEP.3ReleaseReopening Copilot Business and Enterprise signups×Account ManagementCopilot… +1
+×
+Account Management
+Copilot
+… +1
+SEP.3ImprovementCodeQL 2.26.4 improves GitHub actions security detectionsApplication Security
+Application Security
+SEP.2ImprovementEnterprise-managed settings support any default model×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+SEP.2ReleaseContent exclusions generally available in Copilot app and CLICopilot
+Copilot
+SEP.1ReleaseEnterprise Live Migrations from GHES to ghe.com generally availableEnterprise Management Tools
+Enterprise Management Tools
+SEP.1ImprovementSet an expiration date for individual user budgets×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+SEP.1ReleaseCopilot code review can now approve pull requestsCopilot
+Copilot
+SEP.1ImprovementBlock users from discussion comments in personal repositoriesCollaboration Tools
+Collaboration Tools
+SEP.1ReleaseClaude Fable 5.1 is generally available in GitHub CopilotCopilot
+Copilot
+SEP.1ReleaseGitHub CLI: Media in issues, pull requests, and commentsClient Apps
+Client Apps
+H2: August 2026
+AUG.31ImprovementCopilot model access update for GitHub Team plans×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+AUG.31RetiredSelected GitHub Copilot models deprecatedCopilot
+Copilot
+AUG.31ReleaseGitHub Copilot in VS Code, August 2026 releasesCopilot
+Copilot
+AUG.28ReleaseGitHub Copilot in Visual Studio — August updateCopilot
+Copilot
+AUG.28ReleaseGitHub Copilot weekly releases — August 24Copilot
+Copilot
+AUG.28ImprovementUpcoming changes to GitHub Copilot policies and billingCopilot
+Copilot
+AUG.27ImprovementBetter label management on issues is generally availableProjects and Issues
+Projects and Issues
+AUG.27ImprovementCopilot code review: Resolution reasons and expanded capabilitiesCopilot
+Copilot
+AUG.27RetiredGitHub Classroom deprecatedCommunity Engagement
+Community Engagement
+AUG.27RetiredActions retention will cover checks, workflow runs, and statusesActions
+Actions
+AUG.27ImprovementClose all open contributions authored by a blocked userCollaboration Tools
+Collaboration Tools
+AUG.27ImprovementEnterprise-managed settings now support autoUpdate for plugin marketplaces×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+AUG.26ImprovementGlobal model policy generally available×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+AUG.26ReleaseGitHub Apps can now access enterprise billing data×Account ManagementEcosystem and AccessibilityEnterprise Management Tools… +2
+×
+Account Management
+Ecosystem and Accessibility
+Enterprise Management Tools
+… +2
+AUG.25ImprovementRule insights dashboard generally availablePlatform Governance
+Platform Governance
+AUG.25ReleaseGitHub Copilot app Customize tab is generally availableCopilot
+Copilot
+AUG.25ImprovementBlock users directly from security advisoriesCollaboration Tools
+Collaboration Tools
+AUG.25ImprovementPush rules in rulesets now support path exceptionsPlatform Governance
+Platform Governance
+AUG.25ReleaseCopilot harness generally available in Copilot for JetBrainsCopilot
+Copilot
+AUG.21ImprovementBetter tools for managing blocked usersCollaboration Tools
+Collaboration Tools
+AUG.21ReleaseThe new GitHub Copilot experience in Slack×Collaboration ToolsCopilot… +1
+×
+Collaboration Tools
+Copilot
+… +1
+AUG.21ReleaseShared agentic work with GitHub Copilot in Microsoft Teams×Collaboration ToolsCopilot… +1
+×
+Collaboration Tools
+Copilot
+… +1
+AUG.20ImprovementPinning saved views to the repository issues sidebar is generally available and moreProjects and Issues
+Projects and Issues
+AUG.20ImprovementWindows 11 arm64 VS2026 image generally availableActions
+Actions
+AUG.20ReleaseCode scanning adds a mitigated alert dismissal reasonApplication Security
+Application Security
+AUG.20ImprovementSeparate GitHub Actions path for GitHub Code Quality×ActionsApplication Security… +1
+×
+Actions
+Application Security
+… +1
+AUG.20ImprovementTrack GitHub Code Quality enablement changes in the audit log×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+AUG.19ImprovementCodeQL 2.26.3 improves GitHub Actions queries and JavaScript modelingApplication Security
+Application Security
+AUG.19ImprovementTrack organization code quality trends×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+AUG.18ReleaseEnterprise managed settings in GitHub Copilot for JetBrains×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+AUG.18ImprovementCredential revocation and deauthorization by token type×Application SecurityEnterprise Management Tools… +1
+×
+Application Security
+Enterprise Management Tools
+… +1
+AUG.14ImprovementMultiple redirect URIs and token refresh for OAuth appsClient Apps
+Client Apps
+AUG.14ReleaseGrok 4.6 is now available in GitHub CopilotCopilot
+Copilot
+AUG.14ReleaseGitHub Copilot weekly releases — August 10Copilot
+Copilot
+AUG.13ImprovementLicense data quality improvementsSupply Chain Security
+Supply Chain Security
+AUG.13ImprovementBlock users from comments in personal repositoriesCollaboration Tools
+Collaboration Tools
+AUG.13ReleaseGemini 3.7 Flash is now available in GitHub CopilotCopilot
+Copilot
+AUG.12ReleaseAgent Plugins 1.0 in VS Code, Copilot CLI, and the Copilot appCopilot
+Copilot
+AUG.12ImprovementRule insights for organizations in public previewPlatform Governance
+Platform Governance
+AUG.11ReleaseGitHub Enterprise Server 3.22 release candidateCollaboration Tools
+Collaboration Tools
+AUG.11ReleaseCopilot memory and Ollama in GitHub Copilot for JetBrains×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+AUG.11ReleaseAutomatically migrate branch protection rules to repository rulesetsPlatform Governance
+Platform Governance
+AUG.11RetiredUpcoming deprecation of MAI-Code-1-FlashCopilot
+Copilot
+AUG.11ReleaseMAI-Code-1.1-Flash available in GitHub CopilotCopilot
+Copilot
+AUG.11ImprovementPer-model token breakdown in the usage report×Account ManagementCopilot… +1
+×
+Account Management
+Copilot
+… +1
+AUG.10ImprovementCopilot on web expands conversation controlsCopilot
+Copilot
+AUG.10ImprovementGitHub billing in India now supports automatic recurring paymentsAccount Management
+Account Management
+AUG.10RetiredCustom thread subscriptions are being deprecated×Collaboration ToolsCommunity EngagementProjects and Issues… +2
+×
+Collaboration Tools
+Community Engagement
+Projects and Issues
+… +2
+AUG.7ReleaseGitHub Copilot weekly releases — August 3Copilot
+Copilot
+AUG.7ImprovementEnterprises can now install third-party GitHub Apps×Ecosystem and AccessibilityEnterprise Management Tools… +1
+×
+Ecosystem and Accessibility
+Enterprise Management Tools
+… +1
+AUG.7ImprovementCopilot impact dashboard adds a return on investment section×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+AUG.7ReleaseCopilot code review effort levels are generally availableCopilot
+Copilot
+AUG.7ImprovementCopilot usage metrics API adds agent app activity×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+AUG.7Release“Relates to” issue relationship in public preview and multi-select fields is generally availableProjects and Issues
+Projects and Issues
+AUG.7ImprovementSecret scanning coverage updatesApplication Security
+Application Security
+AUG.7RetiredGitHub Code Quality no longer adds Copilot as a reviewer×Application SecurityCopilot… +1
+×
+Application Security
+Copilot
+… +1
+AUG.7ReleaseMCP allowlists in enterprise managed settingsCopilot
+Copilot
+AUG.6ImprovementSet pull request limits at the organization levelCollaboration Tools
+Collaboration Tools
+AUG.6ReleaseKimi K3 is now available in GitHub CopilotCopilot
+Copilot
+AUG.4ReleaseCustomize code scanning default setup at scaleApplication Security
+Application Security
+AUG.4RetiredRetiring the Copilot Billing Preview app×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+AUG.4RetiredUpcoming deprecation of GitHub Spark on github.com×CopilotEcosystem and Accessibility… +1
+×
+Copilot
+Ecosystem and Accessibility
+… +1
+AUG.4ImprovementCustomize Dependabot pull request branch namesSupply Chain Security
+Supply Chain Security
+AUG.4ImprovementCode coverage automatic enablement in Code Quality settingsApplication Security
+Application Security
+AUG.4ImprovementCodeQL 2.26.2 adds Swift 6.3.3 and Kotlin 2.4.10 supportApplication Security
+Application Security
+AUG.3ReleaseCustomize the reasoning level for Copilot cloud agentCopilot
+Copilot
+AUG.3ReleaseEnterprise team specialization for managed settings×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+AUG.3ReleaseTrigger Copilot automations with commentsCopilot
+Copilot
+AUG.3ImprovementTriage role can bypass issue creation restrictionsCollaboration Tools
+Collaboration Tools
+AUG.3ReleaseMigrate from GitLab to GitHub with GitHub Enterprise ImporterEnterprise Management Tools
+Enterprise Management Tools
+H2: July 2026
+JUL.31RetiredUpcoming August 2026 model deprecations in GitHub CopilotCopilot
+Copilot
+JUL.31RetiredGemini 2.5 Pro and Gemini 3 Flash deprecatedCopilot
+Copilot
+JUL.31ImprovementEnterprise teams model policy targeting in public preview×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JUL.31RetiredRestricting npm bypass-2FA granular access tokensSupply Chain Security
+Supply Chain Security
+JUL.30RetiredGitHub Models is now retiredEcosystem and Accessibility
+Ecosystem and Accessibility
+JUL.30ReleaseReference same-repository actions with self-repository syntaxActions
+Actions
+JUL.30ReleaseStacked pull requests are now in public previewCollaboration Tools
+Collaboration Tools
+JUL.30ReleaseGitHub Copilot in Visual Studio — July updateCopilot
+Copilot
+JUL.30ImprovementLimit remote control to managed devicesCopilot
+Copilot
+JUL.30ReleaseGitHub Copilot in Visual Studio Code, July 2026 releasesCopilot
+Copilot
+JUL.29ImprovementCopilot code review: Agent skills and MCP now generally availableCopilot
+Copilot
+JUL.29ImprovementDefault model enablement for Copilot Business and EnterpriseCopilot
+Copilot
+JUL.29ImprovementCodeQL 2.26.1 improves analysis accuracy and framework coverageApplication Security
+Application Security
+JUL.28ImprovementGitHub Copilot app usage metrics now expand across report rollups×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUL.28Releasenpm publish-time malware scanning and dual-use metadataSupply Chain Security
+Supply Chain Security
+JUL.28ReleaseGrok 4.5 is now available in GitHub CopilotCopilot
+Copilot
+JUL.28ImprovementDependabot alerts on malicious packages across more ecosystemsSupply Chain Security
+Supply Chain Security
+JUL.28ImprovementGitHub Actions holds potentially malicious workflows for approval×ActionsSupply Chain Security… +1
+×
+Actions
+Supply Chain Security
+… +1
+JUL.28ReleaseGitHub Copilot for JetBrains adds improved OpenTelemetry configuration and model management×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JUL.27ReleaseManage GitHub Copilot app access with a dedicated policy×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUL.27ReleaseEnterprise managed settings in the GitHub Copilot app and Copilot cloud agent×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUL.24ReleaseClaude Opus 5 is now available in GitHub CopilotCopilot
+Copilot
+JUL.23ReleaseCopilot cloud agent for Linear is now generally availableCopilot
+Copilot
+JUL.23ReleaseGitHub MCP Server supports the next MCP specificationCopilot
+Copilot
+JUL.23ImprovementGitHub Mobile: Fix failing Actions checks with Copilot cloud agentClient Apps
+Client Apps
+JUL.23ImprovementMulti-select fields for Projects and Issues in public previewProjects and Issues
+Projects and Issues
+JUL.23ReleaseAgent automation controls in GitHub Issues in public preview×Collaboration ToolsCopilotProjects and Issues… +2
+×
+Collaboration Tools
+Copilot
+Projects and Issues
+… +2
+JUL.22ReleaseNew Copilot usage metrics impact dashboard×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUL.22RetiredUpcoming GHES change impacting uploading support bundlesCollaboration Tools
+Collaboration Tools
+JUL.21ReleaseGemini 3.6 Flash is now available in GitHub CopilotCopilot
+Copilot
+JUL.20ImprovementAI credit pools for cost centers in the billing UI×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JUL.20ImprovementCopilot users can now see AI credits used per billing cycle×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUL.20ReleaseGitHub Code Quality is now generally availableApplication Security
+Application Security
+JUL.17ReleaseRepository-level GitHub Copilot usage metrics generally available×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUL.17ImprovementGitHub Copilot app now available in the usage metrics API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUL.17ImprovementCopilot code review: Customization and configurability improvementsCopilot
+Copilot
+JUL.17ImprovementGitHub Mobile: Fix pull request comments with Copilot cloud agentClient Apps
+Client Apps
+JUL.16ImprovementAdvanced search for Projects is generally availableProjects and Issues
+Projects and Issues
+JUL.16ReleaseRepository admins can archive pull requestsCollaboration Tools
+Collaboration Tools
+JUL.16ImprovementREST API endpoints for Visual Studio Subscription managementEnterprise Management Tools
+Enterprise Management Tools
+JUL.16ReleaseXcode 27 runner image now in public previewActions
+Actions
+JUL.15ImprovementImprovements to secret scanning and public monitoringApplication Security
+Application Security
+JUL.15ReleaseGitHub Copilot in Visual Studio — June updateCopilot
+Copilot
+JUL.14ImprovementGitHub Copilot for JetBrains expands BYOK capabilitiesCopilot
+Copilot
+JUL.14ReleaseCode scanning shows AI security detections on pull requestsApplication Security
+Application Security
+JUL.14ImprovementDependabot version updates introduce default package cooldownSupply Chain Security
+Supply Chain Security
+JUL.14ImprovementSecurity reviews now available in the GitHub Copilot app×Application SecurityCopilot… +1
+×
+Application Security
+Copilot
+… +1
+JUL.13ReleaseManage secret scanning custom patterns via REST APIApplication Security
+Application Security
+JUL.13ReleaseGitHub Code Quality license estimate in public preview×Account ManagementApplication Security… +1
+×
+Account Management
+Application Security
+… +1
+JUL.13ImprovementSeparate SSO and Organizations pages in SettingsAccount Management
+Account Management
+JUL.10ImprovementCodeQL 2.26.0 adds Kotlin 2.4.0 support and AI prompt injection detectionApplication Security
+Application Security
+JUL.10ImprovementClearer names for secret scanning detector typesApplication Security
+Application Security
+JUL.10ReleaseAgentic autofix for code scanning alerts in public preview×Application SecurityCopilot… +1
+×
+Application Security
+Copilot
+… +1
+JUL.10ReleasePer-user states for multi-user budgets in the REST API×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+JUL.10ImprovementGitHub Mobile: Improved filters and sorting for Copilot sessionsClient Apps
+Client Apps
+JUL.9ReleaseNew pull requests dashboard is now generally availableCollaboration Tools
+Collaboration Tools
+JUL.9ReleaseOpenAI’s GPT-5.6 Sol, Terra, and Luna are now available in GitHub CopilotCopilot
+Copilot
+JUL.9ReleaseOrganization-level targeting for GitHub Code Quality×Application SecurityEnterprise Management ToolsPlatform Governance… +2
+×
+Application Security
+Enterprise Management Tools
+Platform Governance
+… +2
+JUL.9ReleaseAsk Copilot for a repository overviewCopilot
+Copilot
+JUL.8ReleaseInnersource security advisories are generally availableSupply Chain Security
+Supply Chain Security
+JUL.8ReleaseEnterprise-managed OpenTelemetry export for VS Code and CLI×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUL.8ReleaseDeploy managed Copilot settings via MDM in VS Code and CLI×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUL.8ReleaseGitHub Copilot in Visual Studio Code, June 2026 releasesCopilot
+Copilot
+JUL.8Releasesetup-java v5.5.0: signature verification, Kona JDK, and Maven fixesActions
+Actions
+JUL.8Retirednpm install-time security and GAT bypass2fa deprecationSupply Chain Security
+Supply Chain Security
+JUL.8ReleaseGitHub Mobile: Fix merge conflicts with Copilot cloud agentClient Apps
+Client Apps
+JUL.8ReleaseGitHub Mobile: Live notifications for Copilot CLI sessionsClient Apps
+Client Apps
+JUL.8ImprovementAdd review cycles and time to adoption phases in the usage API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUL.8ImprovementCodex as agent provider and agentic enhancements in JetBrains IDEsCopilot
+Copilot
+JUL.8ReleaseKimi K2.7 now available for Copilot Business and EnterpriseCopilot
+Copilot
+JUL.7ImprovementPer-user budgets for cost centers in the billing UI×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JUL.7ReleaseSecret scanning extended metadata and multipart validationApplication Security
+Application Security
+JUL.7ReleaseRestrict who can dismiss reviews in rulesetsPlatform Governance
+Platform Governance
+JUL.7ReleaseGitHub Copilot app available to allCopilot
+Copilot
+JUL.7RetiredCopilot Billing Preview app will be retired on August 3×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JUL.2ImprovementImproved accuracy and coverage in Copilot usage metrics reports×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUL.2RetiredUpcoming deprecation of Gemini 2.5 Pro and Gemini 3 FlashCopilot
+Copilot
+JUL.2ReleaseCopilot CLI no longer needs a personal access token in GitHub ActionsCopilot
+Copilot
+JUL.2ImprovementCopilot agent session streaming is now in public preview×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JUL.2ReleaseCost centers now support AI credit pools×Account ManagementCopilot… +1
+×
+Account Management
+Copilot
+… +1
+JUL.2ReleaseIssue fields are now generally availableProjects and Issues
+Projects and Issues
+JUL.2ReleaseSecret scanning public monitoring for enterprisesApplication Security
+Application Security
+JUL.1ImprovementEnterprises can default to auto model selection×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUL.1RetiredGitHub Models is being fully retired on July 30, 2026Ecosystem and Accessibility
+Ecosystem and Accessibility
+JUL.1ReleaseEnterprise managed-settings.json is generally available×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUL.1ImprovementSecret scanning adds validators for Asana, IBM, and MessageBirdApplication Security
+Application Security
+JUL.1ImprovementNew C++ language server config skill for Copilot CLICopilot
+Copilot
+JUL.1ReleaseKimi K2.7 Code is generally available in GitHub CopilotCopilot
+Copilot
+JUL.1ReleaseCopilot vision is generally availableCopilot
+Copilot
+JUL.1ReleaseSet AI credit session limits in Copilot CLI and SDK×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JUL.1ReleaseBrowser tools for GitHub Copilot in VS Code are generally availableCopilot
+Copilot
+JUL.1ImprovementCopilot CLI auto model selection routes based on taskCopilot
+Copilot
+H2: June 2026
+JUN.30ReleaseClaude Sonnet 5 is generally available for GitHub CopilotCopilot
+Copilot
+JUN.30ImprovementGitHub code coverage merge protection for pull requestsApplication Security
+Application Security
+JUN.30ImprovementReleases: Sidebar navigation and per-asset download countsCollaboration Tools
+Collaboration Tools
+JUN.30ReleaseCopilot Agent is now available in JetBrains AI AssistantCopilot
+Copilot
+JUN.30ReleaseOpen source license compliance is in public previewSupply Chain Security
+Supply Chain Security
+JUN.30ImprovementDependabot no longer infers .npmrcSupply Chain Security
+Supply Chain Security
+JUN.30ImprovementUpcoming cloud data retention policy for closed security alerts×Application SecuritySupply Chain Security… +1
+×
+Application Security
+Supply Chain Security
+… +1
+JUN.30RetiredUpcoming access restrictions to public API endpoints and UI viewsApplication Security
+Application Security
+JUN.30ReleasePer-user AI credit budgets available for cost centers×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JUN.29ReleaseClaude Opus 4.8 (fast mode) is now in preview for GitHub CopilotCopilot
+Copilot
+JUN.29ImprovementRestrict issue creation to collaborators onlyCollaboration Tools
+Collaboration Tools
+JUN.26ImprovementTrack total merges by adoption phase in enterprise and organization reports×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUN.26ImprovementRead-only Actions cache for untrusted triggers×ActionsSupply Chain Security… +1
+×
+Actions
+Supply Chain Security
+… +1
+JUN.26ReleaseMAI-Code-1-Flash for Copilot Business and Copilot EnterpriseCopilot
+Copilot
+JUN.26ImprovementCost center limit increased to 1,000 per enterprise×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+JUN.26ReleaseGitHub Desktop 3.6: Worktrees and deeper Copilot integrationClient Apps
+Client Apps
+JUN.25ImprovementCopilot code review: Analysis depth and efficiency updatesCopilot
+Copilot
+JUN.25ImprovementEnterprise-managed settings now support strictKnownMarketplaces in VS Code and GitHub Copilot CLI×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUN.25ReleaseSaved views for repository issues – Public Preview and adjustable row heights in projectsProjects and Issues
+Projects and Issues
+JUN.25ReleaseMore control over your GitHub-hosted runnersActions
+Actions
+JUN.25ImprovementActions steps can now be run in parallelActions
+Actions
+JUN.25Improvementnpm adds preventive account protection for high-impact accountsSupply Chain Security
+Supply Chain Security
+JUN.25ReleaseRed Hat Enterprise Linux runner images are now in public previewActions
+Actions
+JUN.25ImprovementGitHub Copilot for Jira is now generally available×Collaboration ToolsCopilot… +1
+×
+Collaboration Tools
+Copilot
+… +1
+JUN.25ImprovementCost centers now support enterprise teams×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+JUN.24ImprovementSelf-service credential revocation for incident response×Application SecurityEnterprise Management Tools… +1
+×
+Application Security
+Enterprise Management Tools
+… +1
+JUN.24ImprovementChanges to model selection for Free and Student plansCopilot
+Copilot
+JUN.23ImprovementSecret scanning adds extended metadata for Replicate secretsApplication Security
+Application Security
+JUN.23ReleaseFetch Code Quality findings via REST APIApplication Security
+Application Security
+JUN.23ReleaseCopilot CLI: New terminal interface is generally available×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JUN.23RetiredDeprecation of Python 3.9 for DependabotSupply Chain Security
+Supply Chain Security
+JUN.23ReleaseGitHub Copilot app support for BYOKCopilot
+Copilot
+JUN.22ImprovementNew features and Claude as agent provider preview in JetBrains IDEsCopilot
+Copilot
+JUN.19ReleaseAI credits consumed per user now in the Copilot usage metrics API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUN.18RetiredUpcoming deprecation of Opus 4.6 (fast)Copilot
+Copilot
+JUN.18ReleaseMAI-Code-1-Flash available on more Copilot surfacesCopilot
+Copilot
+JUN.18ImprovementCopilot code review: AGENTS.md support and UI improvementsCopilot
+Copilot
+JUN.18ReleaseDetecting Duplicate Issues – Public Preview and issue fields MCP support for GitHub IssuesProjects and Issues
+Projects and Issues
+JUN.18ImprovementCopilot-authored pull requests now included in author searches×Client AppsCollaboration ToolsCopilot… +2
+×
+Client Apps
+Collaboration Tools
+Copilot
+… +2
+JUN.18ImprovementRepository switcher generally available in global navigationCollaboration Tools
+Collaboration Tools
+JUN.18ImprovementActions: Build custom images from custom imagesActions
+Actions
+JUN.18ReleaseSafer pull_request_target defaults for GitHub Actions checkout×ActionsSupply Chain Security… +1
+×
+Actions
+Supply Chain Security
+… +1
+JUN.18ReleaseControl who and what triggers GitHub Actions workflows×ActionsSupply Chain Security… +1
+×
+Actions
+Supply Chain Security
+… +1
+JUN.18ImprovementGenerated release notes credit you for Copilot pull requestsCopilot
+Copilot
+JUN.17ReleaseRead remote repository content with GitHub CLIClient Apps
+Client Apps
+JUN.17ImprovementSecret scanning updates – June 2026Application Security
+Application Security
+JUN.17ImprovementEnterprise-managed settings now support bypass permission controls×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUN.17ReleaseAuto mode in Copilot Chat available for all usersCopilot
+Copilot
+JUN.17ImprovementLimit open pull requests for users without write accessCollaboration Tools
+Collaboration Tools
+JUN.17ReleaseAgent finder for GitHub Copilot now availableCopilot
+Copilot
+JUN.17ReleaseCopilot individual plan sign-ups are reopeningCopilot
+Copilot
+JUN.17ReleaseCopilot CLI supports enterprise bring your own key (BYOK) models×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JUN.17ReleaseGitHub Copilot app generally availableCopilot
+Copilot
+JUN.16RetiredGitHub Models is no longer available to new customersEcosystem and Accessibility
+Ecosystem and Accessibility
+JUN.16ReleaseGitHub Code Quality generally available July 20, 2026×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+JUN.16ReleaseOrganization-level enablement for GitHub Code Quality×Application SecurityEnterprise Management Tools… +1
+×
+Application Security
+Enterprise Management Tools
+… +1
+JUN.15ImprovementCopilot usage metrics now include more of your active users×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JUN.12ImprovementCopilot code review: New configurations and controlsCopilot
+Copilot
+JUN.12RetiredGitHub Actions: Minimum version enforcement timeline for self-hosted runnersActions
+Actions
+JUN.11ReleaseGitHub Enterprise Server 3.21 is now generally availableCollaboration Tools
+Collaboration Tools
+JUN.11ImprovementBot-created pull requests can run workflows if approvedActions
+Actions
+JUN.11ImprovementAI usage report updatesEnterprise Management Tools
+Enterprise Management Tools
+JUN.11ReleaseCopilot CLI: Configure everything from one place with /settings×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JUN.11ReleaseNew runner images in public previewActions
+Actions
+JUN.11ReleaseGitHub Agentic Workflows is now in public preview×ActionsCopilot… +1
+×
+Actions
+Copilot
+… +1
+JUN.11ReleaseAgentic workflows no longer need a personal access tokenCopilot
+Copilot
+JUN.10ReleaseList, view, and create discussions in GitHub CLIClient Apps
+Client Apps
+JUN.10ReleaseManage sub-issues, types, and dependencies from GitHub CLIClient Apps
+Client Apps
+JUN.10ReleaseCopilot Chat now sees your agent sessionsCopilot
+Copilot
+JUN.10ImprovementEnterprises can now create up to 500 cost centers×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+JUN.10ImprovementIncremental analysis for Go, C/C++, and CodeQL CLIApplication Security
+Application Security
+JUN.10ImprovementDedicated security review command now available in Copilot CLI×Application SecurityClient AppsCopilot… +2
+×
+Application Security
+Client Apps
+Copilot
+… +2
+JUN.10ReleaseDependabot version updates now support the Deno ecosystemSupply Chain Security
+Supply Chain Security
+JUN.9RetiredUpcoming breaking changes for npm v12Supply Chain Security
+Supply Chain Security
+JUN.9ReleaseClaude Fable 5 is generally available for GitHub CopilotCopilot
+Copilot
+JUN.9ReleasePeriodic code scanning of inactive repositories×Application SecurityEnterprise Management Tools… +1
+×
+Application Security
+Enterprise Management Tools
+… +1
+JUN.9ImprovementSecurity validation for third-party coding agents×Application SecurityCopilot… +1
+×
+Application Security
+Copilot
+… +1
+JUN.8ImprovementIP allow list coverage for EMU namespaces in general availabilityEnterprise Management Tools
+Enterprise Management Tools
+JUN.5RetiredGPT-5.2 and GPT-5.2-Codex deprecatedCopilot
+Copilot
+JUN.5ImprovementCodeQL 2.25.6 adds Swift 6.3.2 support and improves C# coverageApplication Security
+Application Security
+JUN.5ImprovementEnterprise-managed plugins in VS Code in public preview×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+JUN.4ImprovementFix with Copilot for failing Actions now in Pro, Pro+, and MaxCopilot
+Copilot
+JUN.4ReleaseAgent tasks REST API now available for Copilot Pro, Pro+, and MaxCopilot
+Copilot
+JUN.4ReleaseBudget and usage management APIs now generally available×Account ManagementEnterprise Management Tools… +1
+×
+Account Management
+Enterprise Management Tools
+… +1
+JUN.4ReleaseAPI access to billing usage reports now generally availableEnterprise Management Tools
+Enterprise Management Tools
+JUN.4ReleaseLarger context windows and configurable reasoning levels for GitHub CopilotCopilot
+Copilot
+JUN.4ReleaseGitHub Copilot in Visual Studio — May updateCopilot
+Copilot
+JUN.4ReleaseEnterprise Teams is now generally availableEnterprise Management Tools
+Enterprise Management Tools
+JUN.4ReleaseCopilot Chat brings richer context to pull requestsCopilot
+Copilot
+JUN.3ReleaseGitHub Copilot in Visual Studio Code, May releasesCopilot
+Copilot
+JUN.2RetiredGPT-4.1 deprecatedCopilot
+Copilot
+JUN.2ImprovementExpanded technical preview availability for the GitHub Copilot app×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JUN.2ReleaseCopilot SDK is now generally availableCopilot
+Copilot
+JUN.2ReleaseCopilot CLI: Improved UI, rubber duck, prompt scheduling, and voice input×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JUN.2ReleaseCloud and local sandboxes for GitHub Copilot now in public preview×Application SecurityCopilotPlatform Governance… +2
+×
+Application Security
+Copilot
+Platform Governance
+… +2
+JUN.2ReleaseGitHub Copilot code review for Azure Repos is now in technical previewCopilot
+Copilot
+JUN.2ImprovementShape Copilot code review around your teamCopilot
+Copilot
+JUN.2ReleaseExtend GitHub with agent appsCopilot
+Copilot
+JUN.2ImprovementIntroducing Copilot CLI and agentic capabilities enhancements in JetBrains IDEsCopilot
+Copilot
+JUN.2ReleaseGemini models in Copilot CLI, cloud agent, and the Copilot appCopilot
+Copilot
+JUN.2ReleaseCopilot Memory supports user preferences for Business, Enterprise×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JUN.2ReleaseGain insights across your agent sessions with /chronicleCopilot
+Copilot
+JUN.2ReleaseGitHub Copilot in Eclipse: BYOK, skills, and chat updatesCopilot
+Copilot
+JUN.2ReleaseMAI-Code-1-Flash is now available for GitHub CopilotCopilot
+Copilot
+JUN.2ReleaseSchedule and automate tasks with Copilot cloud agentCopilot
+Copilot
+JUN.1ReleaseEvaluation models in auto for individual plansCopilot
+Copilot
+JUN.1ReleaseUpdates to GitHub Copilot billing and plansCopilot
+Copilot
+H2: May 2026
+MAY.29ImprovementCopilot usage metrics API adds cohorts for AI adoption×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+MAY.28ReleaseHard budget limits now available for GitHub Advanced SecurityApplication Security
+Application Security
+MAY.28ImprovementCodeQL 2.25.5 improves query accuracy for GitHub ActionsApplication Security
+Application Security
+MAY.28ReleaseClaude Opus 4.8 is generally available for GitHub CopilotCopilot
+Copilot
+MAY.26ImprovementCopilot Memory has more controls for deletion, scope, and the Copilot CLICopilot
+Copilot
+MAY.26ReleaseGitHub Code Quality: Repository Enablement API×Application SecurityEnterprise Management Tools… +1
+×
+Application Security
+Enterprise Management Tools
+… +1
+MAY.26ImprovementTarget Copilot models to organizations with model rules×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+MAY.26ReleaseDependabot version updates now support the sbt ecosystemSupply Chain Security
+Supply Chain Security
+MAY.26ImprovementFilter secret scanning approval requests by sort order and bypass statusApplication Security
+Application Security
+MAY.26RetiredGitHub Classroom sign-ups are no longer availableCommunity Engagement
+Community Engagement
+MAY.26ReleaseCode coverage on pull requests is now in public preview×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+MAY.22ReleaseStaged publishing and new install-time controls for npmSupply Chain Security
+Supply Chain Security
+MAY.21ReleaseGitHub Copilot for Eclipse is open sourceCopilot
+Copilot
+MAY.21ReleaseIssue fields are now in public preview for all organizationsProjects and Issues
+Projects and Issues
+MAY.20ImprovementCopilot usage metrics reports now use GitHub-owned download URLs×Account ManagementCopilot… +1
+×
+Account Management
+Copilot
+… +1
+MAY.20RetiredUpdates to available models in Copilot on webCopilot
+Copilot
+MAY.20ImprovementAuto model selection now routes based on your task in VS CodeCopilot
+Copilot
+MAY.20ReleaseSemantic issue search in Copilot Chat×CopilotProjects and Issues… +1
+×
+Copilot
+Projects and Issues
+… +1
+MAY.19ImprovementEasily apply Copilot code review feedback with Copilot cloud agentCopilot
+Copilot
+MAY.19RetiredUpcoming deprecation of Python 3.9 for DependabotSupply Chain Security
+Supply Chain Security
+MAY.19ReleaseGemini 3.5 Flash is generally available for GitHub CopilotCopilot
+Copilot
+MAY.19ImprovementExpanded OIDC support for Dependabot and code scanning×Application SecuritySupply Chain Security… +1
+×
+Application Security
+Supply Chain Security
+… +1
+MAY.19ImprovementStart a GitHub Advanced Security trial from a risk assessment×Application SecuritySupply Chain Security… +1
+×
+Application Security
+Supply Chain Security
+… +1
+MAY.19RetiredRemoval of code_scanning_upload field from rate_limit API endpointApplication Security
+Application Security
+MAY.18ImprovementOne-click fixes for failing Actions with Copilot cloud agentCopilot
+Copilot
+MAY.18ReleaseCopilot cloud agent: Fast, cost-efficient models for simple tasksCopilot
+Copilot
+MAY.18ReleaseAsk questions in context with Copilot on webCopilot
+Copilot
+MAY.18ReleaseAudit repository Copilot cloud agent configuration via the REST APICopilot
+Copilot
+MAY.18ReleaseCopilot Spaces API now generally availableCopilot
+Copilot
+MAY.18ReleaseRemote control for Copilot CLI sessions now generally available on mobile, web, and VS Code×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+MAY.18ReleaseGPT-5.3-Codex is now the base model for Copilot Business and EnterpriseCopilot
+Copilot
+MAY.16ImprovementGitHub App installation tokens: Per-request override headerEcosystem and Accessibility
+Ecosystem and Accessibility
+MAY.15RetiredGrok Code Fast 1 deprecatedCopilot
+Copilot
+MAY.15ImprovementCopilot Memory supports user preferences for Pro, Pro+ usersCopilot
+Copilot
+MAY.15ImprovementTimestamp fields in GitHub ProjectsProjects and Issues
+Projects and Issues
+MAY.14ReleaseTeam-level Copilot usage metrics now available via API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+MAY.14ImprovementGitHub Actions: Upcoming image migrationsActions
+Actions
+MAY.14ReleaseGitHub Copilot app is now available in technical preview×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+MAY.14ImprovementCopilot cloud agent supports auto model selectionCopilot
+Copilot
+MAY.14ImprovementIntroducing Copilot CLI agent and unified sessions view in GitHub Copilot for JetBrains IDEsCopilot
+Copilot
+MAY.13ImprovementNew enterprise installation API now in public previewEcosystem and Accessibility
+Ecosystem and Accessibility
+MAY.13ReleaseStart Copilot cloud agent tasks via the REST APICopilot
+Copilot
+MAY.13ReleaseGitHub Enterprise Server 3.21 release candidate is availableCollaboration Tools
+Collaboration Tools
+MAY.12ImprovementCopilot code review: Comment experience improvementsCopilot
+Copilot
+MAY.12ImprovementApril reports are now available to prepare for usage-based billingCopilot
+Copilot
+MAY.12ImprovementCodeQL 2.25.4 adds Swift 6.3.1 support, improvements to C# and Java, and moreApplication Security
+Application Security
+MAY.12RetiredSynchronous SBOM API deprecatedSupply Chain Security
+Supply Chain Security
+MAY.11ImprovementCross-org Dependabot access for internal repositoriesSupply Chain Security
+Supply Chain Security
+MAY.11ReleaseCreate repositories on the go with GitHub MobileClient Apps
+Client Apps
+MAY.8RetiredUpcoming deprecation of Grok Code Fast 1Copilot
+Copilot
+MAY.8ReleaseCopilot code review comment types now in usage metrics API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+MAY.8ImprovementDisable commit comments on the user levelCollaboration Tools
+Collaboration Tools
+MAY.8ReleaseMore flexible secrets and variables for Copilot cloud agentCopilot
+Copilot
+MAY.8ImprovementCodeQL 2.25.3 adds Swift 6.3 supportApplication Security
+Application Security
+MAY.8ImprovementGitHub Actions concurrency groups now allow larger queuesActions
+Actions
+MAY.8RetiredUpcoming deprecation of GPT-4.1Copilot
+Copilot
+MAY.7RetiredClaude Sonnet 4 deprecatedCopilot
+Copilot
+MAY.7ReleaseEnterprise Live Migrations is now in public previewEnterprise Management Tools
+Enterprise Management Tools
+MAY.7ImprovementRubber Duck in GitHub Copilot CLI now supports more modelsCopilot
+Copilot
+MAY.7ImprovementRepository rulesets: User bypass and branch renamingPlatform Governance
+Platform Governance
+MAY.6ImprovementEnterprise-managed plugins in GitHub Copilot CLI are now in public preview×Client AppsCopilotEnterprise Management Tools… +2
+×
+Client Apps
+Copilot
+Enterprise Management Tools
+… +2
+MAY.6ReleaseGitHub Copilot in Visual Studio Code, April releasesCopilot
+Copilot
+MAY.6ReleaseSearch and filter bar for repository security advisoriesSupply Chain Security
+Supply Chain Security
+MAY.5ReleaseSecret scanning with GitHub MCP Server is now generally availableApplication Security
+Application Security
+MAY.5ReleaseDependency scanning with GitHub MCP Server is in public previewSupply Chain Security
+Supply Chain Security
+MAY.5ReleaseCode-to-cloud risk visibility with Microsoft Defender for Cloud is now generally available×Application SecuritySupply Chain Security… +1
+×
+Application Security
+Supply Chain Security
+… +1
+MAY.5RetiredDeprecation notice: code_scanning_upload field will be removed from rate_limit API endpointApplication Security
+Application Security
+MAY.1RetiredUpcoming deprecation of GPT-5.2 and GPT-5.2-CodexCopilot
+Copilot
+H2: April 2026
+APR.30ReleaseGitHub Copilot in Visual Studio — April updateCopilot
+Copilot
+APR.27RetiredCopilot Student GPT-5.3-Codex removal from model pickerCopilot
+Copilot
+APR.27ImprovementCopilot cloud agent starts 20% faster with Actions custom images×ActionsCopilot… +1
+×
+Actions
+Copilot
+… +1
+APR.27ReleaseGitHub Copilot code review will start consuming GitHub Actions minutes on June 1, 2026×ActionsCopilot… +1
+×
+Actions
+Copilot
+… +1
+APR.24ImprovementNotice about upcoming new format for GitHub App installation tokens×ActionsApplication SecurityClient AppsCopilot… +3
+×
+Actions
+Application Security
+Client Apps
+Copilot
+… +3
+APR.24ImprovementChanges to notification retention and archived repository watchesCommunity Engagement
+Community Engagement
+APR.24ReleaseGPT-5.5 is generally available for GitHub CopilotCopilot
+Copilot
+APR.24ImprovementInline agent mode in preview and more in GitHub Copilot for JetBrains IDEsCopilot
+Copilot
+APR.23ImprovementCopilot Chat improvements for pull requestsCopilot
+Copilot
+APR.23ImprovementGlobal pull requests dashboard moves to opt-out public previewCollaboration Tools
+Collaboration Tools
+APR.23ImprovementImmutable subject claims for GitHub Actions OIDC tokensActions
+Actions
+APR.23ReleaseCopilot cloud agent fields added to usage metrics×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+APR.23ImprovementDependabot-based dependency graphs for PythonSupply Chain Security
+Supply Chain Security
+APR.23ImprovementDisable commit comments across your organizationCollaboration Tools
+Collaboration Tools
+APR.23ImprovementBetter debugging with GitHub Copilot on the webCopilot
+Copilot
+APR.23ReleaseView and manage agent sessions from issues and projects×CopilotProjects and Issues… +1
+×
+Copilot
+Projects and Issues
+… +1
+APR.23RetiredPausing new self-serve signups for GitHub Copilot BusinessCopilot
+Copilot
+APR.23ImprovementGitHub Copilot for Jira: Our latest enhancements×Collaboration ToolsCopilot… +1
+×
+Collaboration Tools
+Copilot
+… +1
+APR.22ImprovementUpcoming change to Copilot usage metrics report download URLs×Account ManagementCopilot… +1
+×
+Account Management
+Copilot
+… +1
+APR.22ImprovementCopilot code review user counts now aggregate in usage metrics API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+APR.22ReleaseGitHub CLI: Opt-out usage telemetryClient Apps
+Client Apps
+APR.22ImprovementBring your own language model key in VS Code now availableCopilot
+Copilot
+APR.22ReleaseC++ code intelligence for GitHub Copilot CLI in public previewCopilot
+Copilot
+APR.21RetiredDeprecation of security-related organization API fields×Application SecuritySupply Chain Security… +1
+×
+Application Security
+Supply Chain Security
+… +1
+APR.21ReleaseCodeQL now supports sanitizers and validators in models-as-dataApplication Security
+Application Security
+APR.20RetiredChanges to GitHub Copilot plans for individualsCopilot
+Copilot
+APR.20RetiredSunsetting SHA-1 in HTTPS on GitHubEcosystem and Accessibility
+Ecosystem and Accessibility
+APR.17ReleaseGitHub Copilot CLI now supports Copilot auto model selectionCopilot
+Copilot
+APR.16ImprovementCopilot CLI supports custom registry based MCP allowlistsCopilot
+Copilot
+APR.16ReleaseManage agent skills with GitHub CLICopilot
+Copilot
+APR.16ImprovementRule insights dashboard and unified filter barPlatform Governance
+Platform Governance
+APR.16ReleaseClaude Opus 4.7 is generally availableCopilot
+Copilot
+APR.15ImprovementCodeQL 2.25.2 adds Kotlin 2.3.20 support and other updatesApplication Security
+Application Security
+APR.15ImprovementEnable Copilot cloud agent via custom properties×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+APR.14ImprovementOIDC support for Dependabot and code scanning×Application SecuritySupply Chain Security… +1
+×
+Application Security
+Supply Chain Security
+… +1
+APR.14ReleaseDeployment context in repository properties and alerts×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+APR.14ReleaseLink code scanning alerts to GitHub IssuesApplication Security
+Application Security
+APR.14ImprovementDependabot and code scanning: Org-level private registriesSupply Chain Security
+Supply Chain Security
+APR.14ImprovementSecret scanning pattern updates and product improvementsApplication Security
+Application Security
+APR.14ImprovementSBOM exports are now computed asynchronouslySupply Chain Security
+Supply Chain Security
+APR.14ImprovementModel selection for Claude and Codex agents on github.comCopilot
+Copilot
+APR.14ImprovementGitHub Code Quality: Improvements to standard findings in public preview×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+APR.13ReleaseData residency (US + EU) and FedRAMP-authorized models now available in Copilot×CopilotPlatform Governance… +1
+×
+Copilot
+Platform Governance
+… +1
+APR.13ImprovementFix merge conflicts in three clicks with Copilot cloud agentCopilot
+Copilot
+APR.13ReleaseRemote control CLI sessions on web and mobile in public previewCopilot
+Copilot
+APR.10RetiredEnforcing new limits and retiring Opus 4.6 Fast from Copilot Pro+Copilot
+Copilot
+APR.10ImprovementCopilot usage metrics now aggregate Copilot cloud agent active user counts×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+APR.10RetiredPausing new GitHub Copilot Pro trialsCopilot
+Copilot
+APR.10RetiredActions workflows are limited to 50 rerunsActions
+Actions
+APR.10ImprovementCopilot CLI activity now included in usage metrics totals and feature breakdowns×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+APR.10ImprovementCopilot cloud agent’s validation tools are now 20% fasterCopilot
+Copilot
+APR.9ImprovementAsk Copilot in security assessments now availableApplication Security
+Application Security
+APR.9ImprovementNew Low Quality option in the Hide comment menuPlatform Governance
+Platform Governance
+APR.9ImprovementNew Sort by control added to NotificationsCollaboration Tools
+Collaboration Tools
+APR.9ImprovementRepository member role labels now in pull request list viewCollaboration Tools
+Collaboration Tools
+APR.9ImprovementRelease information in issue sidebar and default values for project fieldsProjects and Issues
+Projects and Issues
+APR.8ReleaseCopilot-reviewed pull request merge metrics now in the usage metrics API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+APR.8ImprovementSecret scanning improvements to alert APIs, webhooks, and delegated workflowsApplication Security
+Application Security
+APR.8ImprovementGitHub Mobile: Research and code with Copilot cloud agent anywhere×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+APR.8ReleaseCode Security risk assessment available for organizationsApplication Security
+Application Security
+APR.8ImprovementNew PGP signing key for GitHub CLI Linux packagesClient Apps
+Client Apps
+APR.8ReleaseGitHub Copilot in Visual Studio Code, March ReleasesCopilot
+Copilot
+APR.7ReleasePrioritize security alerts with runtime context from Dynatrace×Application SecuritySupply Chain Security… +1
+×
+Application Security
+Supply Chain Security
+… +1
+APR.7ReleaseCopilot CLI now supports BYOK and local models×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+APR.7ImprovementDependabot alerts are now assignable to AI agents for remediationSupply Chain Security
+Supply Chain Security
+APR.7ReleaseDependabot version updates now support the Nix ecosystemSupply Chain Security
+Supply Chain Security
+APR.7ImprovementCode scanning: Batch apply security alert suggestions on pull requestsApplication Security
+Application Security
+APR.7Improvementnpm trusted publishing now supports CircleCISupply Chain Security
+Supply Chain Security
+APR.6ReleaseCopilot usage metrics now identify active and passive Copilot code review users×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+APR.3ReleaseOrganization runner controls for Copilot cloud agentCopilot
+Copilot
+APR.3RetiredGPT-5.1, GPT-5.1 Codex, GPT-5.1-Codex-Max, and GPT-5.1-Codex-Mini deprecatedCopilot
+Copilot
+APR.3ImprovementOrganization firewall settings for Copilot cloud agentCopilot
+Copilot
+APR.3ImprovementCopilot cloud agent signs its commitsCopilot
+Copilot
+APR.2ReleaseCopilot SDK in public previewCopilot
+Copilot
+APR.2ImprovementCopilot usage metrics now includes per-user GitHub Copilot CLI activity in organization reports×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+APR.2ImprovementGitHub Actions: Early April 2026 updatesActions
+Actions
+APR.2ReleaseGitHub Copilot in Visual Studio — March updateCopilot
+Copilot
+APR.2ImprovementThe Security tab is now Security & quality×Application SecurityEnterprise Management ToolsPlatform Governance… +2
+×
+Application Security
+Enterprise Management Tools
+Platform Governance
+… +2
+APR.2ImprovementImproved search for GitHub Issues is now generally availableProjects and Issues
+Projects and Issues
+APR.2ImprovementCopilot organization custom instructions are generally availableCopilot
+Copilot
+APR.1ReleaseResearch, plan, and code with Copilot cloud agentCopilot
+Copilot
+APR.1ImprovementCodespaces is now generally available for GitHub Enterprise with data residencyCollaboration Tools
+Collaboration Tools
+APR.1ReleaseGPT-5.4 mini is now available in Copilot Student auto model selectionCopilot
+Copilot
+APR.1ReleaseGitHub Mobile: Stay in flow with a refreshed Copilot tab and native session logs×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+APR.1ImprovementGitHub Mobile: Faster, more flexible agent assignment from issues×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+H2: March 2026
+APR.1RetiredUpcoming deprecation of Claude Sonnet 4 in GitHub CopilotCopilot
+Copilot
+MAR.31ImprovementDependabot now supports Xcode projects using SwiftPM with .xcodeproj manifestsSupply Chain Security
+Supply Chain Security
+MAR.31ImprovementGitHub secret scanning — coverage updateApplication Security
+Application Security
+MAR.31ImprovementCodeQL 2.25.0 adds Swift 6.2.4 supportApplication Security
+Application Security
+MAR.31ImprovementCodeQL pull requests insights on security overview now cover all protected branchesApplication Security
+Application Security
+MAR.31ImprovementEU data residency region expanding to include EFTA countriesEnterprise Management Tools
+Enterprise Management Tools
+MAR.30ReleaseCreate issues from Slack with Copilot×CopilotProjects and Issues… +1
+×
+Copilot
+Projects and Issues
+… +1
+MAR.26RetiredGemini 3 Pro deprecatedCopilot
+Copilot
+MAR.26ImprovementCredential revocation API now supports GitHub OAuth and GitHub app credentialsApplication Security
+Application Security
+MAR.26ImprovementAsk @copilot to resolve merge conflicts on pull requestsCopilot
+Copilot
+MAR.26ReleaseNew pull requests dashboard is in public previewCollaboration Tools
+Collaboration Tools
+MAR.26ImprovementView Agentic Workflow configs in the Actions run summaryActions
+Actions
+MAR.26ReleaseAgent activity in GitHub Issues and ProjectsProjects and Issues
+Projects and Issues
+MAR.26ReleaseCustom images for GitHub-hosted runners are now generally availableActions
+Actions
+MAR.25ImprovementGitHub Copilot for Jira — Public preview enhancements×Collaboration ToolsCopilot… +1
+×
+Collaboration Tools
+Copilot
+… +1
+MAR.25ReleaseUpdates to our Privacy Statement and Terms of Service: How we use your data×Account ManagementCopilotPlatform Governance… +2
+×
+Account Management
+Copilot
+Platform Governance
+… +2
+MAR.25ImprovementCopilot usage metrics now identify active Copilot coding agent usersCopilot
+Copilot
+MAR.25ImprovementDisable comments on individual commitsCollaboration Tools
+Collaboration Tools
+MAR.24RetiredUpcoming deprecation of security-related organization API fields×Application SecuritySupply Chain Security… +1
+×
+Application Security
+Supply Chain Security
+… +1
+MAR.24ImprovementAsk @copilot to make changes to a pull requestCopilot
+Copilot
+MAR.24ReleaseManage Copilot coding agent repository access via the API×Account ManagementCopilot… +1
+×
+Account Management
+Copilot
+… +1
+MAR.24ImprovementFaster incremental analysis with CodeQL in pull requestsApplication Security
+Application Security
+MAR.23ReleaseGemini 3.1 Pro is now available in JetBrains IDEs, Xcode, and EclipseCopilot
+Copilot
+MAR.23ImprovementPush protection exemptions from repository settingsApplication Security
+Application Security
+MAR.20ImprovementCopilot usage metrics now resolve auto model selection to actual modelsCopilot
+Copilot
+MAR.20ImprovementTrace any Copilot coding agent commit to its session logsCopilot
+Copilot
+MAR.20ImprovementMonitor Copilot coding agent logs live in RaycastCopilot
+Copilot
+MAR.20ImprovementA smoother navigation experience in GitHub Mobile for AndroidClient Apps
+Client Apps
+MAR.19ImprovementMore visibility into Copilot coding agent sessionsCopilot
+Copilot
+MAR.19ImprovementGitHub Actions: Late March 2026 updatesActions
+Actions
+MAR.19ReleaseActions Runner Controller release 0.14.0Actions
+Actions
+MAR.19ImprovementCopilot coding agent now starts work 50% fasterCopilot
+Copilot
+MAR.19ImprovementCodespaces with data residency now available in JapanCollaboration Tools
+Collaboration Tools
+MAR.19ImprovementView code and comments side-by-side in pull request Files changed pageCollaboration Tools
+Collaboration Tools
+MAR.19ImprovementHierarchy view in GitHub Projects is now generally availableProjects and Issues
+Projects and Issues
+MAR.18ImprovementConfigure Copilot coding agent’s validation toolsCopilot
+Copilot
+MAR.18ReleaseGPT-5.3-Codex long-term support in GitHub CopilotCopilot
+Copilot
+MAR.17ImprovementCopilot coding agent works faster with semantic code searchCopilot
+Copilot
+MAR.17ImprovementDependabot now detects malware in npm dependenciesSupply Chain Security
+Supply Chain Security
+MAR.17ReleaseSecret scanning in AI coding agents via the GitHub MCP ServerApplication Security
+Application Security
+MAR.17ReleaseGitHub Enterprise Server 3.20 is now generally availableCollaboration Tools
+Collaboration Tools
+MAR.17ReleaseGPT-5.4 mini is now generally available for GitHub CopilotCopilot
+Copilot
+MAR.17ImprovementCopilot usage metrics now includes organization-level GitHub Copilot CLI activity×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+MAR.17ImprovementPush protection exemptions for roles, teams, and appsApplication Security
+Application Security
+MAR.17ImprovementGitHub Advanced Security setup made simpleApplication Security
+Application Security
+MAR.17RetiredCode Quality permissions removed from security manager roleApplication Security
+Application Security
+MAR.17ImprovementGitHub Code Quality: Batch apply quality suggestions on pull requestsApplication Security
+Application Security
+MAR.16RetiredDeprecating the cost center integration on the enterprise People pageAccount Management
+Account Management
+MAR.13ImprovementOptionally skip approval for Copilot coding agent Actions workflowsCopilot
+Copilot
+MAR.13RetiredSelf-hosted runner minimum version enforcement pausedActions
+Actions
+MAR.13ReleaseUpdates to GitHub Copilot for studentsCopilot
+Copilot
+MAR.12ReleaseREST API version 2026-03-10 is now availableEcosystem and Accessibility
+Ecosystem and Accessibility
+MAR.12ReleaseCopilot auto model selection is generally available in JetBrains IDEsCopilot
+Copilot
+MAR.12ReleaseActions OIDC tokens now support repository custom propertiesActions
+Actions
+MAR.12ReleaseIssue fields: Structured issue metadata is in public previewProjects and Issues
+Projects and Issues
+MAR.11ImprovementRequest Copilot code review from GitHub CLI×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+MAR.11ImprovementMajor agentic capabilities improvements in GitHub Copilot for JetBrains IDEsCopilot
+Copilot
+MAR.11ReleaseExplore a repository using Copilot on the webCopilot
+Copilot
+MAR.10ImprovementSecret scanning pattern updates — March 2026Application Security
+Application Security
+MAR.10ImprovementCodeQL 2.24.3 adds Java 26 support and other improvementsApplication Security
+Application Security
+MAR.10ImprovementDependabot now supports pre-commit hooksSupply Chain Security
+Supply Chain Security
+MAR.6ReleaseFigma MCP server can now generate design layers from VS CodeCopilot
+Copilot
+MAR.6ReleaseGitHub Copilot in Visual Studio Code v1.110 – February releaseCopilot
+Copilot
+MAR.5ReleaseGPT-5.4 is generally available in GitHub CopilotCopilot
+Copilot
+MAR.5ImprovementDiscover and manage agent activity with new session filters×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+MAR.5ImprovementPick a model for @copilot in pull request commentsCopilot
+Copilot
+MAR.5ImprovementHierarchy view improvements and file uploads in issue formsProjects and Issues
+Projects and Issues
+MAR.5ReleaseGitHub Copilot coding agent for Jira is now in public preview×Collaboration ToolsCopilot… +1
+×
+Collaboration Tools
+Copilot
+… +1
+MAR.5ReleaseCopilot code review now runs on an agentic architectureCopilot
+Copilot
+MAR.5ReleaseQuick access to merge status in pull requests is in public previewCollaboration Tools
+Collaboration Tools
+MAR.5Add images to agent sessionsCopilot
+Copilot
+MAR.5ReleaseCopilot usage metrics now includes user-level GitHub Copilot CLI activity×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+MAR.5ReleaseGitHub Copilot in Visual Studio — February updateCopilot
+Copilot
+MAR.4ImprovementLock and unlock draft repository security advisoriesSupply Chain Security
+Supply Chain Security
+MAR.4ReleaseGrok Code Fast 1 is now available in Copilot Free auto model selectionCopilot
+Copilot
+MAR.4ImprovementCopilot Memory now on by default for Pro and Pro+ users in public previewCopilot
+Copilot
+MAR.3ImprovementDependabot alert assignees are now generally availableSupply Chain Security
+Supply Chain Security
+MAR.3ReleaseGitHub Code Quality enterprise policy×Application SecurityEnterprise Management ToolsPlatform Governance… +2
+×
+Application Security
+Enterprise Management Tools
+Platform Governance
+… +2
+MAR.3ImprovementEmail notifications for included usage thresholdsAccount Management
+Account Management
+MAR.2RetiredUpcoming deprecation of Gemini 3 Pro and GPT-5.1 modelsCopilot
+Copilot
+MAR.2ImprovementNetwork configuration changes for Copilot coding agent now in effectCopilot
+Copilot
+MAR.2ReleaseCopilot metrics now includes plan mode×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+MAR.2ImprovementCopilot metrics reports now return consistent usernames for Enterprise Managed Users×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+H2: February 2026
+FEB.27ReleaseCopilot usage metrics now includes enterprise-level GitHub Copilot CLI activity×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+FEB.27ReleaseCopilot metrics is now generally available×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+FEB.26ImprovementGitHub Actions now supports uploading and downloading non-zipped artifactsActions
+Actions
+FEB.26ImprovementCopilot metrics report URLs update×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+FEB.26ReleaseEnterprise AI Controls & agent control plane now generally available×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+FEB.26ReleaseClaude and Codex now available for Copilot Business & Pro usersCopilot
+Copilot
+FEB.26Releasemacos-26 is now generally available for GitHub-hosted runnersActions
+Actions
+FEB.26ReleaseCopilot Content Exclusion REST API in public previewCopilot
+Copilot
+FEB.26ReleaseGitHub Mobile: Track coding agent progress in real time with Live Notifications×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+FEB.26ImprovementImproved search on the issues dashboardProjects and Issues
+Projects and Issues
+FEB.26ReleaseOrg-level metrics API now includes pull request throughput metric parity×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+FEB.25ReleaseGenerate pull request titles with Copilot on the webCopilot
+Copilot
+FEB.25ReleaseGPT-5.3-Codex is now available in github.com, GitHub Mobile, and Visual StudioCopilot
+Copilot
+FEB.25ReleaseImproved web search in Copilot on github.comCopilot
+Copilot
+FEB.25ImprovementGitHub Copilot CLI is now generally available×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+FEB.24ReleaseGitHub Enterprise Server 3.20 release candidate is availableCollaboration Tools
+Collaboration Tools
+FEB.24ImprovementCodeQL adds Go 1.26 and Kotlin 2.3.10 support and improves query accuracyApplication Security
+Application Security
+FEB.24ImprovementDependabot can group updates by dependency name across multiple directoriesSupply Chain Security
+Supply Chain Security
+FEB.24ImprovementGitHub Code Quality: Organization-level dashboard in public preview×Application SecurityPlatform Governance… +1
+×
+Application Security
+Platform Governance
+… +1
+FEB.24ReleaseRepository dashboard is now generally availableCollaboration Tools
+Collaboration Tools
+FEB.24ReleaseEnterprise-defined custom organization roles are generally availableEnterprise Management Tools
+Enterprise Management Tools
+FEB.23ImprovementIP allow list coverage extended to EMU namespaces in public previewEnterprise Management Tools
+Enterprise Management Tools
+FEB.23ImprovementEnterprise team support in organization APIsEnterprise Management Tools
+Enterprise Management Tools
+FEB.20ReleaseOrganization-level Copilot usage metrics dashboard available in public preview×Account ManagementCopilot… +1
+×
+Account Management
+Copilot
+… +1
+FEB.19ImprovementWorkflow dispatch API now returns run IDs×ActionsClient Apps… +1
+×
+Actions
+Client Apps
+… +1
+FEB.19ImprovementGitHub Copilot support in Zed generally availableCopilot
+Copilot
+FEB.19ImprovementChanges to test merge commit generation for pull requestsCollaboration Tools
+Collaboration Tools
+FEB.19ImprovementCopilot coding agent model picker for Copilot Business and EnterpriseCopilot
+Copilot
+FEB.19RetiredSelected Anthropic and OpenAI models are now deprecatedCopilot
+Copilot
+FEB.19ReleaseGitHub Projects: Import items based on a query and hierarchy view improvementsProjects and Issues
+Projects and Issues
+FEB.19ImprovementAccess all pull request comments without leaving the new Files changed pageCollaboration Tools
+Collaboration Tools
+FEB.19ReleaseGemini 3.1 Pro is now in public preview in GitHub CopilotCopilot
+Copilot
+FEB.19ReleasePull request throughput and time to merge available in Copilot usage metrics API×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+FEB.18ImprovementUse Copilot coding agent with Windows projectsCopilot
+Copilot
+FEB.18ImprovementCopilot coding agent supports code referencingCopilot
+Copilot
+FEB.18ImprovementSecret scanning improvements to extended metadata checksApplication Security
+Application Security
+FEB.18ReleaseClaude Opus 4.6 is now available in Visual Studio, JetBrains IDEs, Xcode, and EclipseCopilot
+Copilot
+FEB.18ImprovementGitHub Desktop 3.5.5 adds Git hooks supportClient Apps
+Client Apps
+FEB.18Releasenpm bulk trusted publishing config and script security now generally availableSupply Chain Security
+Supply Chain Security
+FEB.17ImprovementAPI access to billing usage reports in public previewEnterprise Management Tools
+Enterprise Management Tools
+FEB.17ImprovementEnterprise-wide credential management tools for incident response×Application SecurityEnterprise Management Tools… +1
+×
+Application Security
+Enterprise Management Tools
+… +1
+FEB.17ReleaseClaude Sonnet 4.6 is now generally available in GitHub CopilotCopilot
+Copilot
+FEB.17ImprovementMCP Registry and more improvements in Copilot in EclipseCopilot
+Copilot
+FEB.17ReleaseDelegate tasks to Copilot coding agent from Visual StudioCopilot
+Copilot
+FEB.17ImprovementAssign issues to Copilot coding agent from RaycastCopilot
+Copilot
+FEB.17ReleaseRequired reviewer rule is now generally available×Collaboration ToolsPlatform Governance… +1
+×
+Collaboration Tools
+Platform Governance
+… +1
+FEB.17ImprovementCustom properties and rule insights improvementsPlatform Governance
+Platform Governance
+FEB.14ImprovementNew features and improvements in GitHub Copilot in JetBrains IDEsCopilot
+Copilot
+FEB.14ImprovementUpdated GitHub status page experience×ActionsCollaboration ToolsCopilotPlatform GovernanceProjects and Issues… +4
+×
+Actions
+Collaboration Tools
+Copilot
+Platform Governance
+Projects and Issues
+… +4
+FEB.13ReleaseShow profile names (first and last name) alongside user handlesEnterprise Management Tools
+Enterprise Management Tools
+FEB.13ReleaseNew repository settings for configuring pull request accessCollaboration Tools
+Collaboration Tools
+FEB.13ImprovementNetwork configuration changes for Copilot coding agentCopilot
+Copilot
+FEB.13ReleaseGitHub Agentic Workflows are now in technical preview×ActionsCollaboration ToolsCopilotProjects and Issues… +3
+×
+Actions
+Collaboration Tools
+Copilot
+Projects and Issues
+… +3
+FEB.11ReleaseGitHub Mobile: Model picker for Copilot coding agent×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+FEB.10ImprovementTrack additional Dependabot configuration changes in audit logsSupply Chain Security
+Supply Chain Security
+FEB.9ReleaseGPT-5.3-Codex is now generally available for GitHub CopilotCopilot
+Copilot
+FEB.9ImprovementGitHub Apps can now utilize public preview Enterprise Teams APIs via fine-grained permissionsEnterprise Management Tools
+Enterprise Management Tools
+FEB.7ReleaseFast mode for Claude Opus 4.6 is now in preview for GitHub CopilotCopilot
+Copilot
+FEB.7ImprovementCodeQL 2.24.1 improves Maven private registry support and improves query accuracyApplication Security
+Application Security
+FEB.5ImprovementImproved pull request Files changed – February 5 updatesCollaboration Tools
+Collaboration Tools
+FEB.5ReleasePinned comments on GitHub IssuesProjects and Issues
+Projects and Issues
+FEB.5ReleaseClaude Opus 4.6 is now generally available for GitHub CopilotCopilot
+Copilot
+FEB.5RetiredGitHub Actions: Self-hosted runner minimum version enforcement extendedActions
+Actions
+FEB.5ReleaseGitHub Actions: Early February 2026 updatesActions
+Actions
+FEB.4ImprovementShowing tool calls and other improvements to Copilot chat on the webCopilot
+Copilot
+FEB.4ReleaseGitHub Copilot in Visual Studio Code v1.109 – January ReleaseCopilot
+Copilot
+FEB.4ReleaseGitHub Copilot in Visual Studio — January updateCopilot
+Copilot
+FEB.4ReleaseClaude and Codex are now available in public preview on GitHubCopilot
+Copilot
+FEB.4ImprovementSimplified Copilot model enablement experience for individual usersCopilot
+Copilot
+FEB.3ImprovementDependabot now supports OIDC authenticationSupply Chain Security
+Supply Chain Security
+FEB.3ReleaseThe Dependabot Proxy is now open source with an MIT license×Ecosystem and AccessibilitySupply Chain Security… +1
+×
+Ecosystem and Accessibility
+Supply Chain Security
+… +1
+FEB.3ReleaseGitHub Mobile: Comment on unchanged lines in pull request filesClient Apps
+Client Apps
+H2: January 2026
+JAN.30ImprovementDocker and Docker Compose version upgrades on hosted runnersActions
+Actions
+JAN.29ReleaseCodespaces is now in public preview for GitHub Enterprise with data residencyCollaboration Tools
+Collaboration Tools
+JAN.29ImprovementCodeQL 2.24.0 adds Swift 6.2 and .NET 10 support, and improves file handling for minified JavaScriptApplication Security
+Application Security
+JAN.29ReleaseCopilot metrics in GitHub Enterprise Cloud with data residency in public preview×CopilotEnterprise Management Tools… +1
+×
+Copilot
+Enterprise Management Tools
+… +1
+JAN.29ImprovementGitHub Actions: Smarter editing, clearer debugging, and a new case functionActions
+Actions
+JAN.29Improvementarm64 standard runners are now available in private repositoriesActions
+Actions
+JAN.29RetiredClosing down notice of legacy Copilot metrics APIs×Account ManagementCopilotEnterprise Management Tools… +2
+×
+Account Management
+Copilot
+Enterprise Management Tools
+… +2
+JAN.29ReleaseImproved search for GitHub Issues in public previewProjects and Issues
+Projects and Issues
+JAN.28ImprovementACP support in Copilot CLI is now in public previewCopilot
+Copilot
+JAN.28ReleaseGitHub MCP Server: New Projects tools, OAuth scope filtering, and new featuresCopilot
+Copilot
+JAN.27RetiredChanges to GitHub Dependabot pull request comment commandsSupply Chain Security
+Supply Chain Security
+JAN.26ReleaseIntroducing the Agents tab in your repositoryCopilot
+Copilot
+JAN.26ReleaseGPT-5.2-Codex is now available in Visual Studio, JetBrains IDEs, Xcode, and EclipseCopilot
+Copilot
+JAN.23ImprovementImproved pull request “Files changed” page on by defaultCollaboration Tools
+Collaboration Tools
+JAN.22ImprovementFaster loading for GitHub IssuesProjects and Issues
+Projects and Issues
+JAN.22Release1 vCPU Linux runner now generally available in GitHub ActionsActions
+Actions
+JAN.21ImprovementGitHub Copilot CLI: Plan before you build, steer as you go×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JAN.21ImprovementInstall and Use GitHub Copilot CLI directly from the GitHub CLI×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JAN.20ImprovementCodeQL 2.23.9 has been releasedApplication Security
+Application Security
+JAN.20ImprovementStrengthen your supply chain with code-to-cloud traceability and SLSA Build Level 3 security×ActionsApplication SecuritySupply Chain Security… +2
+×
+Actions
+Application Security
+Supply Chain Security
+… +2
+JAN.20ImprovementEnterprise-scoped budgets that exclude cost center usage in public previewEnterprise Management Tools
+Enterprise Management Tools
+JAN.16ReleaseGitHub Copilot now supports OpenCodeCopilot
+Copilot
+JAN.16RetiredRate limiting for actions cache entriesActions
+Actions
+JAN.15ImprovementSecret scanning extended metadata to be automatically enabled for certain repositoriesApplication Security
+Application Security
+JAN.15ReleaseAgentic memory for GitHub Copilot is in public previewCopilot
+Copilot
+JAN.15ReleaseHierarchy view now available in GitHub ProjectsProjects and Issues
+Projects and Issues
+JAN.15ReleaseGitHub Copilot bring your own key (BYOK) enhancementsCopilot
+Copilot
+JAN.14ReleaseCopilot SDK in technical previewCopilot
+Copilot
+JAN.14ImprovementGitHub Copilot CLI: Enhanced agents, context management, and new ways to install×Client AppsCopilot… +1
+×
+Client Apps
+Copilot
+… +1
+JAN.14ReleaseGPT-5.2-Codex is now generally available in GitHub CopilotCopilot
+Copilot
+JAN.13ImprovementOrganization custom properties now generally available×Enterprise Management ToolsPlatform Governance… +1
+×
+Enterprise Management Tools
+Platform Governance
+… +1
+JAN.13RetiredUpcoming deprecation of select GitHub Copilot models from Anthropic and OpenAICopilot
+Copilot
+JAN.13ReleaseNew fine-grained permission for artifact metadata is now generally available×ActionsApplication SecuritySupply Chain Security… +2
+×
+Actions
+Application Security
+Supply Chain Security
+… +2
+JAN.12ImprovementSelectively showing "act on your behalf" warning for GitHub Apps is in public previewEcosystem and Accessibility
+Ecosystem and Accessibility
+JAN.12ImprovementControlling who can request apps for your organization is now generally availableEnterprise Management Tools
+Enterprise Management Tools
+JAN.12RetiredDeprecation of user to organization account transformationAccount Management
+Account Management
+JAN.6ReleaseGemini 3 Flash is now available in Visual Studio, JetBrains IDEs, Xcode, and EclipseCopilot
+Copilot
+JAN.1ReleaseReduced pricing for GitHub-hosted runners usageActions
+Actions
+No changelog entries in 2026 match these filters.
+H2: Filters
+Account Management
+Actions
+Application Security
+Client Apps
+Collaboration Tools
+Community Engagement
+Copilot
+Ecosystem and Accessibility
+Enterprise Management Tools
+Platform Governance
+Projects and Issues
+Supply Chain Security
+Universe ‘26
+VS Code

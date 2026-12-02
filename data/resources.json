@@ -26197,7 +26197,7 @@
     },
     "224eb1f7cb30eac1ffe89ac9896dd0cbebb04bf3af19c1607a9c6de87c55811c": {
       "version": 6,
-      "checkedAt": "2026-11-01T18:29:05.174Z",
+      "checkedAt": "2026-12-02T00:04:02.980Z",
       "inputUrl": "https://www.publickey1.jp/blog/26/githubcopilot_fusionaigithub_universe_2026.html",
       "inputTitle": "GitHub、「Copilot Fusion」正式リリース。タスクに応じて最適なAIモデル選択で高性能かつ低コストに。GitHub Universe 2026",
       "status": "verified",
@@ -26205,16 +26205,16 @@
         "url": "https://www.publickey1.jp/blog/26/githubcopilot_fusionaigithub_universe_2026.html",
         "status": "verified",
         "reason": "Fetched original article",
-        "checkedAt": "2026-11-01T18:29:05.787Z",
-        "contentHash": "8a1cf49aca0612b483c46ae5c390e7439de151106db9fab35599587e35e8bac0"
+        "checkedAt": "2026-12-02T00:04:03.897Z",
+        "contentHash": "942c17622600a9405e242a997837c419a9b24ff700950edf6d95957807b7dd17"
       },
       "documents": [
         {
           "url": "https://docs.github.com/ja/copilot/concepts/models/copilot-fusion",
-          "title": "About GitHub Copilot Fusion",
+          "title": "GitHub Copilot Fusion の概要",
           "language": "ja",
-          "checkedAt": "2026-10-28T18:59:16.629Z",
-          "contentHash": "f6479b54a2b59044b73b9f11fbdb26b644453f97c251589b47a82d6edafb2286",
+          "checkedAt": "2026-11-27T22:14:00.482Z",
+          "contentHash": "324352c22ef97817ce55f230cf94f0f301e1071376982324285ce479177eb4cc",
           "discoveryUrl": "https://www.publickey1.jp/blog/26/githubcopilot_fusionaigithub_universe_2026.html",
           "basis": "Explicit link in original article/feature section",
           "localization": "japanese_body_verified",
@@ -30980,6 +30980,523 @@
         }
       ],
       "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "38a9cb0a0b4a82253bc8a8c45a6a3b04fa92955816632a6610b71c4298e14c1f": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:03.933Z",
+      "inputUrl": "https://github.com/features/copilot/whats-new",
+      "inputTitle": "GitHub Copilot What's New changed",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://github.com/features/copilot/whats-new",
+        "status": "fetch_failed",
+        "reason": "Unapproved redirect from https://github.blog/changelog/?label=copilot"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://github.com/features/copilot/whats-new",
+          "message": "Unapproved redirect from https://github.blog/changelog/?label=copilot"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "2d0821ab4ed9e4917af5da55ff90a59d9a0e8d8078aa988c6cbea8588e76a485": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:04.042Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+      "inputTitle": "Targeted organization model rules are closing down",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "16a567ac550aab9f840d0e385e16504d334db29f174cdb7328f80c7b1e78b27c": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:04.053Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+      "inputTitle": "Upcoming GitHub platform limits protect the customer experience",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "2a3e674e885411a440b1c3283b2174834cdcf9d9a4e0e58f0b4db7012035b902": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:04.063Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+      "inputTitle": "The GitHub command palette, rebuilt",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "cc85e7b88dd85e32b9625490a66b04242dd49ef2f0850cf6a68c4de4e3021b99": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:04.071Z",
+      "inputUrl": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+      "inputTitle": "Technical report on the unified GitHub Copilot inline suggestions model",
+      "status": "verified",
+      "source": {
+        "url": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+        "status": "verified",
+        "reason": "Fetched original article",
+        "checkedAt": "2026-12-02T00:04:05.122Z",
+        "contentHash": "96ee0eeee241b99ee6eca7e95f39969ed3cf35e4ef5cb3e848961176536f49c2"
+      },
+      "documents": [
+        {
+          "url": "https://code.visualstudio.com/docs/editing/ai-powered-suggestions#_next-edit-suggestions",
+          "title": "Inline suggestions from GitHub Copilot in VS Code",
+          "language": "en",
+          "checkedAt": "2026-11-26T03:40:30.999Z",
+          "contentHash": "7af223c9adf1ac3dfd90f2011182b5ea3aea1d2bfca6bd18b82e0d016842fc52",
+          "discoveryUrl": "https://code.visualstudio.com/blogs/2026/12/01/technical-report-building-unified-inline-code-editing-model",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "not_applicable",
+          "fragmentVerification": "verified",
+          "kind": "documentation",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        }
+      ],
+      "errors": [],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "d7330ad917629423c12d5ad8433d29b0a837f4e137a9a2c0a086db2e3bc2c7c6": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.150Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+      "inputTitle": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "fb6b32103a2d9b2b445fa0e9bfb20b64637aef591e7a4076565400445aed5a6e": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.160Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+      "inputTitle": "GitHub Code Quality enablement and disablement fixes",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "a5eafd5de7ed569537290cf9ef0b76850f0d82845bdb17372a41b2aaab01c046": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.171Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+      "inputTitle": "npm batch approval releases for staged packages",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "ac6fa45679c44b1950f500eeef65a3b4cb5bcb8a866eb2d566a71128d759ab4f": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.181Z",
+      "inputUrl": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "inputTitle": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+          "message": "Unsupported resource host: https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "571053d68099f3eaad99db4a0c7f940558ea5b470499803a470b080daf70d1cb": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.189Z",
+      "inputUrl": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "inputTitle": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+          "message": "Unsupported resource host: https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "eefe923f8b40f154b8dc0028b6adf853132f4af733b20515e22a2ff6af9a4563": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.199Z",
+      "inputUrl": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "inputTitle": "Art of play in the age of AI",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+          "message": "Unsupported resource host: https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "8b07acc0a855c3faf03cae07d1630e211dc502237fb4ca33d140d5a20bc96a2f": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.218Z",
+      "inputUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+      "inputTitle": "How to choose the next safe step in application modernization",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
+          "message": "Unsupported resource host: https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "296c10bcbebbb77f393fe073183407af9e0bf12a137a825998a1da3052008bf0": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.246Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+      "inputTitle": "More predictable notifications on GitHub.com",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "e0a27d1aef30e9a0e308fb9a005813bafb5dba72389a607595ccf2dd9ef6db17": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.256Z",
+      "inputUrl": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+      "inputTitle": "These are the gifts developers will actually want",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
+          "message": "Unsupported resource host: https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "176275be7253ea59bccb40b194ccbdad92f836e4285980324fff9e6ed6fa8da9": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.264Z",
+      "inputUrl": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+      "inputTitle": "The best things in open source are built together",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
+          "message": "Unsupported resource host: https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "162e11656fdc44349d7a18b87d531ed36c43b9ec7535de926c3a5268ff75d66d": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.274Z",
+      "inputUrl": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+      "inputTitle": "Maintainers don’t need more AI bug reports. They need fixes.",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
+          "message": "Unsupported resource host: https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "90942cf0433c9b34aa2403c94c541f45cf72a2c790893017179b0a2719a225e4": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.283Z",
+      "inputUrl": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+      "inputTitle": "Building the Agent Host Protocol for sessions that continue across devices",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
+          "message": "Unsupported resource host: https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "b5d5823f8bfe2a83c769054f3aadb0e488686615b66b8a1996aa11d90f13be82": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.294Z",
+      "inputUrl": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+      "inputTitle": "GitHub availability report: October 2026",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
+          "message": "Unsupported resource host: https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "7a03244f9dd25367956c7cec6ee28bf4f996830871acd8835f52926e7ba1a682": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:05.304Z",
+      "inputUrl": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+      "inputTitle": "Build once, run on any agent: A practical guide to agent skills",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
+          "message": "Unsupported resource host: https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "c8c5f0a881dc8269f270a944bb393404892bb0e12b7bd0336edd0fb9b1b1e026": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:06.861Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+      "inputTitle": "Copilot code review billing will default to the organization",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "1768f1f04c4a7519704d20fb9e7b9b8d6b54eec95374a7cb92e578cc9026eb87": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:06.878Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+      "inputTitle": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "acf54d739cab7e83100371d274fa3da00f4bdf94b7e0b67568d75c0bb2911e60": {
+      "version": 6,
+      "checkedAt": "2026-12-02T00:04:06.891Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+      "inputTitle": "Automation and more in GitHub Copilot for JetBrains",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/"
+        }
+      ],
       "research": [
         "Original article explicit links",
         "Feature-matched official documentation indexes"
