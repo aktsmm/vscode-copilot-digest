@@ -1,0 +1,107 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "330b81c62830500c",
+  "title": {
+    "ja": "pull_request_targetの既定ブロック、12月2日に適用開始",
+    "subtitleJa": "対象の公開リポジトリで、許可ポリシーがない pull_request_target ワークフローが既定でブロックされる",
+    "original": "pull_request_target enforcement begins December 2"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "フォークからのPRに反応するワークフローを持つ公開リポジトリの管理者・メンテナー",
+    "change": "2026年12月2日から、対象の公開リポジトリで pull_request_target ワークフローは明示的な許可ポリシーがない限りブロックされる",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "ポリシーのインサイトでブロックされた実行を確認し、pull_request への変更か許可ポリシーの設定を行う",
+    "deadline": "2026-12-02"
+  },
+  "timeline": [
+    {
+      "when": "2026-11-02",
+      "label": "変更を発表"
+    },
+    {
+      "when": "2026-12-02",
+      "label": "既定ポリシーの適用開始"
+    }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象は GitHub Free／Team／Enterprise Cloud の、影響を受ける公開リポジトリ",
+        "プライベート・内部リポジトリは対象外",
+        "設定済みの該当イベントポリシーは引き続き優先して適用される"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "対応方法",
+      "priority": "core",
+      "items": [
+        "ポリシーのインサイトでブロックされた実行を確認する",
+        "不要なら pull_request など安全なイベントへ変更する",
+        "必要なら該当イベントポリシーで許可する（特定のワークフローファイルに限定可）"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "シークレットや特権トークンを使う実行で、信頼できないPRのコードを動かさないと確認してから許可する"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "pull_request_target",
+      "type": "feature",
+      "oneLine": "ベースリポジトリのコンテキストで動き、そのシークレットにアクセスできるイベント"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのリポジトリが対象ですか。",
+      "a": "GitHub Free、Team、Enterprise Cloud の、影響を受ける公開リポジトリです。プライベートおよび内部リポジトリは対象外で、設定済みの該当イベントポリシーは引き続き適用されます。"
+    },
+    {
+      "q": "適用開始はいつですか。",
+      "a": "2026年12月2日（水）です。11月2日の発表から日付は変わっていません。"
+    },
+    {
+      "q": "ブロックされる影響を事前に確認できますか。",
+      "a": "ポリシーのインサイトで、ブロックされた実行を確認できます。既定ポリシーは適用前は評価モードで、適用後にブロックされる実行を特定できます。"
+    },
+    {
+      "q": "pull_request_target が必要な場合はどうしますか。",
+      "a": "該当するGitHub Actionsイベントポリシーを作成または更新し、明示的に許可します。特定のワークフローファイルに範囲を絞れます。許可前に、シークレットや特権トークンを持つ状態で信頼できないPRのコードを実行しないことを確認してください。"
+    },
+    {
+      "q": "代わりに何を使えばよいですか。",
+      "a": "シークレットが不要であれば、pull_request など安全なイベントへの変更が案内されています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "pull_request_target enforcement begins December 2 - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/"
+    },
+    "documents": [
+      {
+        "title": "Securely using pull_request_target - GitHub Docs",
+        "url": "https://docs.github.com/actions/reference/security/securely-using-pull_request_target"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+    "https://docs.github.com/actions/reference/security/securely-using-pull_request_target"
+  ]
+}
