@@ -1,0 +1,96 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "157dbb1651cd712b",
+  "title": {
+    "ja": "Copilot code review の課金、未設定なら組織へ請求が既定に",
+    "subtitleJa": "2026年12月30日から、未設定の組織・Enterprise はレビュー課金が組織に切り替わる",
+    "original": "Copilot code review billing will default to the organization"
+  },
+  "date": "2026-11-25",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot Business / Copilot Enterprise の組織・Enterprise の管理者",
+    "change": "課金方法を未選択の場合、2026年12月30日からライセンス保有メンバーのレビューが組織に課金される",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "従来どおりにするなら、12月30日までにポリシー設定で Member を選ぶ",
+    "deadline": "2026-12-30"
+  },
+  "beforeAfter": {
+    "before": "課金の選択が未保存だと、メンバー自身の Copilot 権限が使われる",
+    "after": "12月30日以降、リポジトリを所有する組織に課金される"
+  },
+  "timeline": [
+    { "when": "〜2026-12-29", "label": "未設定は Default (Member) と通知を表示" },
+    { "when": "2026-12-30", "label": "未設定の既定が組織課金に変わる" }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象は Copilot Business または Copilot Enterprise の組織と Enterprise",
+        "Copilot ライセンスのないメンバー向けの別設定は変わらない",
+        "すでに Member または Organization を選んでいれば、その選択が維持される"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Enterprise または組織の Copilot ポリシー設定で Member を選ぶ",
+        "Enterprise が設定を管理している場合は、Enterprise オーナーが選ぶ",
+        "選んだ内容は、既定が変わった後も維持される"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "組織課金には AI Credits の従量課金が必要で、組織の支出が増える可能性がある",
+        "AI Credits 従量課金が無効、課金ロック、課金対象なしのアカウントは Member になる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Member", "type": "term", "oneLine": "レビューをメンバー自身の Copilot 権限で処理する課金設定。" },
+    { "term": "Organization", "type": "term", "oneLine": "レビューをリポジトリを所有する組織に課金する設定。" }
+  ],
+  "qa": [
+    {
+      "q": "いつから課金先が変わりますか？",
+      "a": "2026年12月30日からです。課金方法を選択していない場合に、ライセンスを持つメンバーのレビューが組織に課金されます。"
+    },
+    {
+      "q": "従来どおりメンバーの権限で使うには？",
+      "a": "12月30日までに、Enterprise または組織の Copilot ポリシー設定で Member を選びます。Enterprise が管理している場合は Enterprise オーナーが選びます。"
+    },
+    {
+      "q": "すでに設定を選んでいる場合は？",
+      "a": "Member または Organization をすでに選んでいれば、その選択がそのまま維持されます。"
+    },
+    {
+      "q": "組織課金にする場合の前提は？",
+      "a": "AI Credits の従量課金が必要で、組織の支出が増える可能性があります。有効でない、課金ロックがある、課金対象がないアカウントは Member になります。"
+    },
+    {
+      "q": "ライセンスのないメンバーの設定は？",
+      "a": "Copilot ライセンスを持たないメンバー向けの別設定は変わりません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Copilot code review billing will default to the organization - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/"
+  ]
+}
