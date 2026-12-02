@@ -1,0 +1,77 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ec923355faac5d71",
+  "title": {
+    "ja": "課金使用状況レポート API、取得できる期間が過去 24 か月に",
+    "subtitleJa": "2027-01-01 から Get billing usage report は過去 24 か月分のみ返す",
+    "original": "Billing usage report API limited to the past 24 months"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "課金使用状況レポート API を使う全プランのユーザー・組織と、Enterprise Cloud の Enterprise",
+    "change": "2027-01-01 以降、Get billing usage report の REST API は過去 24 か月のデータだけを返す",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "24 か月より古い使用状況データが必要なら、2027-01-01 までにエクスポートする",
+    "deadline": "2027-01-01"
+  },
+  "timeline": [
+    { "when": "2026-12-02", "label": "変更の告知" },
+    { "when": "2027-01-01", "label": "過去 24 か月分のみ返却に" }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象: すべてのプランのユーザーと組織",
+        "GitHub Enterprise Cloud の Enterprise も対象（データ所在地指定を含む）"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "対応のしかた",
+      "priority": "core",
+      "items": [
+        "2027-01-01 より前に、Get billing usage report のエンドポイントからエクスポートする",
+        "AI クレジットやプレミアム リクエストの使用状況レポートと、保持期間（24 か月）がそろう"
+      ]
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Billing usage report API limited to the past 24 months - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/"
+    },
+    "documents": [
+      { "title": "Billing usage - GitHub Docs", "url": "https://docs.github.com/rest/billing/usage" }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+    "https://docs.github.com/rest/billing/usage"
+  ],
+  "qa": [
+    {
+      "q": "いつから、どのデータが取得できなくなりますか。",
+      "a": "2027-01-01 から、Get billing usage report の REST API エンドポイントは過去 24 か月のデータだけを返します。それより古いデータは取得できなくなります。"
+    },
+    {
+      "q": "どのプランが対象ですか。",
+      "a": "すべてのプランのユーザーと組織、および GitHub Enterprise Cloud の Enterprise（データ所在地指定を含む）が対象です。"
+    },
+    {
+      "q": "古いデータが必要な場合はどうすればよいですか。",
+      "a": "2027-01-01 より前に、これらのエンドポイントからデータをエクスポートしてください。"
+    },
+    {
+      "q": "なぜこの変更が行われますか。",
+      "a": "AI クレジットやプレミアム リクエストの使用状況レポートなど、他の課金使用状況レポートのエンドポイントの保持期間に合わせるためです。"
+    }
+  ]
+}
