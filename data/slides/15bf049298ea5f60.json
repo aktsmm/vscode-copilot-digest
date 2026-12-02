@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "15bf049298ea5f60",
+  "title": {
+    "ja": "npm のステージング公開で、複数パッケージを一括承認してリリース",
+    "subtitleJa": "Publishing Plans で複数バージョンを 1 回の 2FA 承認でまとめて公開できる",
+    "original": "npm batch approval releases for staged packages"
+  },
+  "date": "2026-11-30",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "npm のステージング公開で、モノレポの複数パッケージをリリースするメンテナー",
+    "change": "パッケージごとの 2FA 承認が不要になり、バッチ全体を 1 回の承認で公開できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "モノレポを一括公開するなら、Publishing Plans でバッチにまとめる運用を検討する"
+  },
+  "beforeAfter": {
+    "before": "リリースごとに 2FA チャレンジが発生し、パッケージとバージョンの数だけ承認が必要だった",
+    "after": "複数のステージ済みバージョンを 1 つのバッチにして、1 回の 2FA 承認で公開できる"
+  },
+  "panels": [
+    {
+      "id": "how-it-works",
+      "heading": "できること",
+      "priority": "core",
+      "items": [
+        "Staged Publishing Plans で、ステージ済みの複数バージョンを 1 つのバッチにまとめる",
+        "バッチには、パッケージごとに最大 1 バージョンを含められる",
+        "承認は、承認時に表示された正確なパッケージとバージョンの組に紐づく"
+      ]
+    },
+    {
+      "id": "background",
+      "heading": "解消される問題",
+      "priority": "core",
+      "items": [
+        "従来は、パッケージとバージョンごとに 2FA チャレンジが必要だった",
+        "一部だけ公開され依存する兄弟パッケージが未公開の間、インストールが壊れる場合があった",
+        "バッチ全体を 1 回のリリースとして調整できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "バイパス 2FA の権限付きトークンを使うモノレポ公開で、ステージング公開を必須のフォールバックにする方向への一歩"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Staged Publishing Plans", "type": "feature", "oneLine": "ステージ済みの複数バージョンを 1 つのバッチにまとめて公開を調整する npm の機能。" },
+    { "term": "2FA", "type": "term", "oneLine": "二要素認証。バッチ公開では 1 回の承認で足りる。" }
+  ],
+  "qa": [
+    {
+      "q": "何が変わったのですか。",
+      "a": "ステージ済みの複数バージョン（1 パッケージにつき最大 1 バージョン）を 1 つのバッチにまとめ、1 回の 2FA 承認で一緒に公開できるようになりました。"
+    },
+    {
+      "q": "従来はどうだったのですか。",
+      "a": "リリースごとに 2FA チャレンジが発行され、多数を同時に公開するとパッケージとバージョンごとに承認が必要でした。"
+    },
+    {
+      "q": "一括承認の利点は何ですか。",
+      "a": "一部だけ公開され依存する兄弟パッケージが未公開、という期間を避けられ、インストールが壊れる事態を減らせます。承認は表示された正確な組に紐づきます。"
+    },
+    {
+      "q": "今後の方向性は。",
+      "a": "バイパス 2FA の権限付きトークンを使うモノレポの公開元にとって、ステージング公開を必須のフォールバックとして使える形に近づく一歩とされています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "npm batch approval releases for staged packages - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/"
+  ]
+}
