@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "2ff48d0f53171e98",
+  "title": {
+    "ja": "使用状況レポートに user_id 列が追加",
+    "subtitleJa": "username の隣に user_id が入り、以降の列が 1 つ右へずれる。列位置での読み取りは要修正",
+    "original": "Usage reports now include a user ID column"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "使用状況レポートを集計・自動処理している Enterprise Cloud / GitHub Team の管理者",
+    "change": "username 列の隣に user_id 列が加わり、username より後ろの列が 1 つ右へ移動した",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "列位置で読むスクリプトやツールは、ヘッダー名で列を読むよう更新する"
+  },
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象は詳細な使用状況レポート、AI 使用状況レポート、プレミアム リクエスト使用状況レポート",
+        "GitHub REST API で作成するエクスポートも対象。概要の使用状況レポートは変更なし",
+        "GitHub Enterprise Cloud の全アカウント種別と、GitHub Team の単独 organization が対象"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "user_id 列の使いどころ",
+      "priority": "core",
+      "items": [
+        "ボットを含め、使用を生成したアカウントの ID が入る。アカウントに紐づかない使用は空",
+        "削除済みアカウント（username が空）の使用を識別できる",
+        "ユーザー名を変更した後も使用を追跡でき、監査ログのイベントと照合できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "username より後ろの列はすべて 1 つ右へ移動。列位置で読むツールは更新が必要",
+        "削除済みアカウントの使用は別々の行になり、行ごとに丸めるため合計の末尾桁がわずかにずれる場合がある"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "user_id", "type": "term", "oneLine": "使用を生成したアカウントの ID。ボットも含み、アカウントに紐づかない使用では空。" }
+  ],
+  "qa": [
+    {
+      "q": "どのレポートが対象ですか？",
+      "a": "詳細な使用状況レポート、AI 使用状況レポート、プレミアム リクエスト使用状況レポートです。GitHub REST API で作成するエクスポートも含みます。概要の使用状況レポートは変わりません。"
+    },
+    {
+      "q": "既存のスクリプトへの影響は？",
+      "a": "username より後ろの列がすべて 1 つ右へ移動しました。列位置で読むスクリプトやツールは、ヘッダー名で列を読むように更新してください。"
+    },
+    {
+      "q": "削除済みアカウントの扱いはどう変わりますか？",
+      "a": "異なる削除済みアカウントの使用が、username が空の 1 行にまとめられず、別々の行に表示されます。金額の計算方法は同じですが、行ごとに丸めるため合計が末尾の桁でわずかに異なる場合があります。"
+    },
+    {
+      "q": "user_id 列は何に使えますか？",
+      "a": "削除済みアカウントの使用の識別、ユーザー名変更後の使用の追跡、レポートの行と監査ログのイベントの照合に使えます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Usage reports now include a user ID column - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/"
+    },
+    "documents": [
+      { "title": "課金レポート リファレンス - GitHubドキュメント", "url": "https://docs.github.com/ja/billing/reference/billing-reports" }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
+    "https://docs.github.com/ja/billing/reference/billing-reports"
+  ]
+}
