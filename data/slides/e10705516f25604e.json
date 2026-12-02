@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "e10705516f25604e",
+  "title": {
+    "ja": "OAuth / GitHub Apps のリダイレクト URI のフラグメントを非推奨に",
+    "subtitleJa": "2027年2月1日から、フラグメント付きリダイレクト URI の認可リクエストを拒否",
+    "original": "Deprecating redirect URI fragments for OAuth and GitHub Apps"
+  },
+  "date": "2026-11-30",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "コールバック URL に # フラグメントを含む OAuth app / GitHub App の開発者",
+    "change": "2027年2月1日以降、フラグメント付きリダイレクト URI は登録も利用もできなくなる",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "コールバック URL からフラグメントを今のうちに削除する",
+    "deadline": "2027-02-01"
+  },
+  "timeline": [
+    { "when": "現在", "label": "設定画面に警告、サインイン時に注意表示" },
+    { "when": "2027-02-01", "label": "フラグメント付きの認可リクエストを拒否" }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.com の Free、Team、Enterprise Cloud プランが対象",
+        "GitHub Enterprise Server は対象外"
+      ]
+    },
+    {
+      "id": "what-to-do",
+      "heading": "対応内容",
+      "priority": "core",
+      "items": [
+        "GitHub App / OAuth app に登録したコールバック URL に # フラグメントがあれば影響を受ける",
+        "フラグメントを削除する。それまで設定に警告、ユーザーのサインイン時に注意が表示される"
+      ]
+    },
+    {
+      "id": "risks",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "フラグメントは OAuth 2.0 仕様（RFC 6749 3.1.2.3）に含まれない",
+        "フラグメントで認可コードやトークンを傍受されるリスクがある"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "リダイレクト URI", "type": "term", "oneLine": "認可後に、アプリのコールバック URL へユーザーを戻す宛先。" },
+    { "term": "URL フラグメント", "type": "term", "oneLine": "URL 内の # 以降の部分。" }
+  ],
+  "qa": [
+    {
+      "q": "いつから拒否されますか。",
+      "a": "2027年2月1日から、GitHub はフラグメントを含むリダイレクト URI の OAuth 認可リクエストを拒否します。それ以降は、そのような URI の登録も利用もできません。"
+    },
+    {
+      "q": "どのプランが対象ですか。",
+      "a": "github.com の Free、Team、Enterprise Cloud プランが対象です。GitHub Enterprise Server には適用されません。"
+    },
+    {
+      "q": "自分のアプリが影響を受けるか、どう分かりますか。",
+      "a": "GitHub App または OAuth app に登録したコールバック URL に # フラグメントがあれば影響を受けます。アプリの設定には警告が表示され、サインインするユーザーにも注意が表示されます。"
+    },
+    {
+      "q": "なぜ非推奨になるのですか。",
+      "a": "フラグメント付きのリダイレクト URI は OAuth 2.0 仕様（RFC 6749 3.1.2.3）に含まれず、認可コードやトークンを傍受される危険があるためです。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Deprecating redirect URI fragments for OAuth and GitHub Apps - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
+  ]
+}
