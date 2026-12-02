@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "52d4e662171d57b4",
+  "title": {
+    "ja": "AI の脆弱性レポートより修正を: Codename MDASH パイロットの結果",
+    "subtitleJa": "検証済みの非公開レポート 99 件と修正案を 6 つの OSS に送り、55 件が修正済み",
+    "original": "Maintainers don’t need more AI bug reports. They need fixes."
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "OSS のメンテナーと、AI で OSS の脆弱性を探して報告する人",
+    "change": "スキャン結果を生で送らず、検証済みで修正案付きの非公開レポートを送る方式を GitHub と Microsoft が試行した",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "メンテナーは private vulnerability reporting を有効にし、AI で報告する側は検証と修正案を付けてから送る"
+  },
+  "panels": [
+    {
+      "id": "process",
+      "heading": "パイロットの流れ",
+      "priority": "core",
+      "items": [
+        "Find: Microsoft の Codename MDASH が MAI Cyber モデルでスキャンし、修正案を提案",
+        "Filter: GitHub Security Lab の AI トリアージ エージェントが重複除去と妥当性確認を実施",
+        "Verify: Microsoft FORGE Lab の研究者が残りを手作業で確認",
+        "Report: private vulnerability reporting で、PoC と修正案付きで非公開に送付"
+      ]
+    },
+    {
+      "id": "results",
+      "heading": "結果",
+      "priority": "core",
+      "items": [
+        "対象は AutoGPT、Caddy、Express、FastMCP、ImageMagick、Netty の 6 プロジェクト",
+        "数千件の候補から、メンテナーに届いたレポートは 99 件。55 件が修正され、うち 14 件はリリース済み",
+        "Caddy は受け取った 22 件すべてを 1 週間以内に修正"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "6 プロジェクトは小さな標本で、得られた知見は初期の学びとして位置づけられている",
+        "研究者 7 名が 1 プロジェクトあたり約 2 日かけて手作業で確認しており、まだ規模を拡大できない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Codename MDASH", "type": "product", "oneLine": "Microsoft の multi-model agentic scanning harness。OSS の脆弱性の発見と修正に使う。" },
+    { "term": "private vulnerability reporting", "type": "feature", "oneLine": "脆弱性を公開せずにメンテナーへ報告できる GitHub の機能。" }
+  ],
+  "suggestions": [
+    "OSS を保守しているなら、private vulnerability reporting を有効にする",
+    "OSS に依存しているなら、Dependabot alerts を有効にする"
+  ],
+  "qa": [
+    {
+      "q": "メンテナーは今日何をすればよいですか。",
+      "a": "private vulnerability reporting を有効にすると、研究者が非公開で報告できます。GitHub 上のプロジェクトは gh-secure で主要なセキュリティ機能を約 2 分で有効にできます。"
+    },
+    {
+      "q": "AI で脆弱性を見つけた人は何を守るべきですか。",
+      "a": "送る前に、プロジェクトの既知の問題、脅威モデル、セキュリティ ポリシーに照らして全件を検証し、非公開で報告し、修正案を付けて、修正のペースはメンテナーに任せるという基準が示されています。"
+    },
+    {
+      "q": "修正の効果はどの程度でしたか。",
+      "a": "メンテナーに届いた 99 件のうち 55 件が修正され、14 件はリリース済みです。ImageMagick のメンテナーは、通常は助言の理解と修正に 30 分から 1 時間かかるところ、ある報告は 15 分で修正できたと述べています。"
+    },
+    {
+      "q": "今後 GitHub は何をしますか。",
+      "a": "この知見を private vulnerability reporting とセキュリティ アドバイザリに取り込みます。また Secure Open Source Fund の卒業プロジェクトには、検証済みの AI セキュリティ スキャンを提供します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Maintainers don’t need more AI bug reports. They need fixes. - The GitHub Blog",
+      "url": "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/"
+  ]
+}
