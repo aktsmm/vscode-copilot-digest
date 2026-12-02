@@ -1,0 +1,81 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "b19d6a9ed01eeeb1",
+  "title": {
+    "ja": "Agents ウィンドウで、複数セッションをキーボードで並べ替え",
+    "subtitleJa": "エディター グループと同じ Ctrl+K 系ショートカットで、セッションの入れ替え・移動・均等化ができる",
+    "original": "Arrange sessions with the keyboard"
+  },
+  "date": "2026-12-02",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "Agents ウィンドウで複数のセッションを並べて使う開発者",
+    "change": "セッションの入れ替え、移動、サイズ均等化、最大化をキーボードで操作できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "常に均等に並べたい場合は sessions.splitSizing を distribute にする"
+  },
+  "panels": [
+    {
+      "id": "shortcuts",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Ctrl+K の後に矢印キー: 隣のセッションと入れ替える",
+        "Ctrl+K の後に Shift と矢印キー: 隣へ移動し、レイアウトを変える",
+        "Ctrl+K の後に =: 全セッションを同じ大きさにする（エディター グループでも有効）",
+        "Ctrl+K Ctrl+M: 1 つのセッションが全体を使う。もう一度押すと戻る"
+      ]
+    },
+    {
+      "id": "environment",
+      "heading": "前提と設定",
+      "priority": "core",
+      "items": [
+        "エディター グループと同じショートカット。macOS では Ctrl の代わりに Cmd",
+        "sessions.splitSizing を distribute にすると、開閉しても同じ大きさを保つ"
+      ]
+    },
+    {
+      "id": "other",
+      "heading": "ほかの操作",
+      "priority": "detail",
+      "items": [
+        "セッションのタイトルを別のセッションへドラッグしても入れ替えられる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Agents ウィンドウ", "type": "feature", "oneLine": "複数のセッションを並べて扱える VS Code の画面。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.149",
+      "url": "https://code.visualstudio.com/updates/v1_149#_arrange-sessions-with-the-keyboard"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_149"
+  ],
+  "qa": [
+    {
+      "q": "どのショートカットでセッションを入れ替えますか？",
+      "a": "Ctrl+K の後に矢印キーで、隣のセッションと入れ替えます。Shift と矢印キーなら隣へ移動してレイアウトが変わります。macOS では Ctrl の代わりに Cmd を使います。"
+    },
+    {
+      "q": "全セッションを同じ大きさにするには？",
+      "a": "Ctrl+K の後に = を押します。エディター グループにも使えます。開閉しても常に均等にしたい場合は、sessions.splitSizing を distribute に設定します。"
+    },
+    {
+      "q": "1 つのセッションを大きく表示できますか？",
+      "a": "Ctrl+K Ctrl+M で、1 つのセッションが全体の領域を使います。もう一度押すと元に戻ります。"
+    },
+    {
+      "q": "マウスでも入れ替えられますか？",
+      "a": "はい。セッションのタイトルを別のセッションへドラッグすると入れ替わります。"
+    }
+  ]
+}
