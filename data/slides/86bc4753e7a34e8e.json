@@ -1,0 +1,99 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "86bc4753e7a34e8e",
+  "title": {
+    "ja": "VS Code 1.149: Dev Container でのエージェント セッションを改善",
+    "subtitleJa": "Git 資格情報の転送、チャットの引き継ぎ、WSL コンテナー(実験的)に対応",
+    "original": "Agents in Dev Containers"
+  },
+  "date": "2026-12-02",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "Agents ウィンドウで Dev Container 上のエージェント セッションを使う開発者",
+    "change": "Git 資格情報が自動で渡され、エディターのチャットを Agents ウィンドウで続けられる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "必要に応じて、資格情報の転送や WSL コンテナーの設定を確認する"
+  },
+  "panels": [
+    {
+      "id": "git-credentials",
+      "heading": "Git 資格情報の利用",
+      "priority": "core",
+      "items": [
+        "chat.agentHost.devContainer.credentialForwarding.enabled で制御（既定でオン）",
+        "Git 設定、資格情報、SSH と GPG エージェントが渡り、push や署名付きコミットが再サインインなしで動く",
+        "ターミナル サンドボックス有効のセッションは、Git のユーザー名とメールのみ受け取る"
+      ]
+    },
+    {
+      "id": "continue-chat",
+      "heading": "チャットの引き継ぎ",
+      "priority": "core",
+      "items": [
+        "Dev Container のエディター ウィンドウで、Chat ビューの ... メニューから「Open in Agents Window」を選ぶ",
+        "実験的な chat.agentHost.devContainer.discovery.enabled を有効にすると、Agents ウィンドウの一覧にも表示される"
+      ]
+    },
+    {
+      "id": "wslc",
+      "heading": "WSL コンテナー（実験的）",
+      "priority": "core",
+      "items": [
+        "Windows で、Docker の代わりに wslc（WSL 2.9.3 以降）で Dev Container を実行できる",
+        "chat.agentHost.devContainer.containerEngine を wslc、または両方使えるとき選ぶ ask に設定",
+        "Docker がなければ WSL コンテナーが自動で使われる"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "WSL コンテナーではターミナル サンドボックスは使えない。必要なら Docker を使う",
+        "サンドボックスを有効にしたセッションが 1 つでもあると、そのコンテナーの全セッションで資格情報の転送が止まる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Dev Container", "type": "term", "oneLine": "コンテナー内でツールと依存関係を持ち、エージェントを実行する開発環境。" },
+    { "term": "wslc", "type": "feature", "oneLine": "Docker Desktop なしで Linux コンテナーを実行する、WSL コンテナーの CLI。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.149",
+      "url": "https://code.visualstudio.com/updates/v1_149#_agents-in-dev-containers"
+    },
+    "documents": [
+      {
+        "title": "Work with agents in Dev Containers",
+        "url": "https://code.visualstudio.com/docs/agents/run/dev-containers"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_149",
+    "https://code.visualstudio.com/docs/agents/run/dev-containers"
+  ],
+  "qa": [
+    {
+      "q": "Git 資格情報の転送を止めるには？",
+      "a": "chat.agentHost.devContainer.credentialForwarding.enabled をオフにします（実験的、既定でオン）。オフの間は Git の user.name と user.email のみ渡されます。オフにすると転送中の接続は直ちに閉じ、再度オンにすると次回の接続から有効になります。"
+    },
+    {
+      "q": "エディターで始めたチャットを続けるには？",
+      "a": "Dev Containers: Reopen in Container で開いたウィンドウの Chat ビュー ... メニューから Open in Agents Window を選びます。ソース フォルダーのない Dev Container は対象外です。"
+    },
+    {
+      "q": "WSL コンテナーは使うのに何が必要？",
+      "a": "Windows で WSL 2.9.3 以降（wslc を含む）が必要です。chat.agentHost.devContainer.containerEngine を wslc か ask にします。実験的機能で、ターミナル サンドボックスは使えません。"
+    },
+    {
+      "q": "サンドボックスと資格情報転送の関係は？",
+      "a": "サンドボックス有効のセッションは Git のユーザー名とメールのみ受け取ります。コンテナー内の全セッションが同じ Agent Host 環境を共有するため、1 つでも有効にすると全セッションで資格情報の転送が止まります。"
+    }
+  ]
+}
