@@ -1,0 +1,71 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "6aaa613557eaba64",
+  "title": {
+    "ja": "VS Code 1.149: セキュリティレビューでシークレット検出",
+    "subtitleJa": "/security-review でパスワードなど形式が不定の認証情報も検出できるオプトイン設定が追加",
+    "original": "Detect secrets with security review (Preview)"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "Detect secrets with security review (Preview)",
+  "audience": {
+    "who": "Copilot harness セッションで /security-review を使う開発者と組織管理者",
+    "change": "パスワードなど決まった形式のないシークレットも、GitHub の専用モデルで検出できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "必要なら設定を有効化する。有効化すると AI クレジットを消費する"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Copilot harness セッションで /security-review を実行するエージェント型レビューが対象",
+        "設定 `chat.copilot.securityReview.secretDetection.enabled` でオプトイン",
+        "新規セッションと再開したセッションに適用される"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "組織でプレビュー機能が許可されている必要がある",
+        "既定ではオフ",
+        "スキャンは Secret Protection AI Credit SKU の AI クレジットを消費する"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "どの形式のシークレットが検出対象になりますか？",
+      "a": "トークンのように認識できる形式を持たない、パスワードなどの認証情報です。GitHub の専用のシークレット検出モデルを使います。"
+    },
+    {
+      "q": "既定で有効ですか？",
+      "a": "いいえ。既定ではオフで、設定 chat.copilot.securityReview.secretDetection.enabled でオプトインします。"
+    },
+    {
+      "q": "コストはかかりますか？",
+      "a": "スキャンは Secret Protection AI Credit SKU の AI クレジットを消費します。"
+    },
+    {
+      "q": "組織での利用に条件はありますか？",
+      "a": "組織でプレビュー機能が許可されている必要があります。設定は新規セッションと再開したセッションに適用されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.149",
+      "url": "https://code.visualstudio.com/updates/v1_149#_detect-secrets-with-security-review-preview"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_149"
+  ]
+}
