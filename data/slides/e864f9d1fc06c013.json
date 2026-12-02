@@ -1,0 +1,109 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "e864f9d1fc06c013",
+  "title": {
+    "ja": "組織単位のモデルルール（プレビュー）、2027年1月12日に終了",
+    "subtitleJa": "Copilot Business／Enterpriseのモデルルールは1月12日に自動移行のうえ廃止",
+    "original": "Targeted organization model rules are closing down"
+  },
+  "date": "2026-12-01",
+  "topic": "GitHub Copilot",
+  "status": "retirement",
+  "statusEvidence": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com.",
+  "audience": {
+    "who": "Copilot Business／Enterprise でモデルルールを使っているEnterprise管理者",
+    "change": "2027年1月12日にルールが各組織のモデル設定へ移行され、機能は削除される",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "自動移行を待たず自分で移行する場合は、2027-01-12までに組織のモデル設定を変更してルールを削除する",
+    "deadline": "2027-01-12"
+  },
+  "timeline": [
+    {
+      "when": "2026-12-01",
+      "label": "未使用のEnterpriseは利用開始不可"
+    },
+    {
+      "when": "2027-01-12",
+      "label": "残るルールを移行し機能を削除"
+    }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象は github.com と GHE.com の Copilot Business／Copilot Enterprise",
+        "2026-12-01 以降、モデルルール未使用のEnterpriseは新たに使い始められない"
+      ]
+    },
+    {
+      "id": "migration",
+      "heading": "1月12日にGitHubが行う移行",
+      "priority": "core",
+      "items": [
+        "モデルを有効にするルールごとに、指定された各組織でそのモデルを Enabled に設定",
+        "Enterpriseでそのモデルが無効なら、Enterprise設定を「Let organizations decide」にし、他の組織では Disabled に設定",
+        "その後、モデルを任意にするルールを含む全ルールを削除"
+      ]
+    },
+    {
+      "id": "self-migrate",
+      "heading": "自分で移行する場合",
+      "priority": "core",
+      "items": [
+        "各組織のモデル設定、またはEnterpriseのモデル設定を変更してからルールを削除"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "enterprise teams mode（プレビュー）利用中はルールが現在も無効で、対応不要",
+        "同モードを2027-01-12より前にオフにした場合のみ、既存ルールを自分で移行可能"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Targeted model rules",
+      "type": "feature",
+      "oneLine": "Copilot Business／Enterprise向けの、組織を指定してモデルを有効化するプレビュー機能"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランが対象ですか",
+      "a": "github.com と GHE.com の Copilot Business と Copilot Enterprise で提供されていた、組織単位のモデルルール（プレビュー）が対象です。"
+    },
+    {
+      "q": "何もしないとどうなりますか",
+      "a": "2027年1月12日に、利用者が同じモデルを引き続き使えるようGitHubがルールを移行します。有効化ルールは指定組織でモデルを Enabled に設定し、その後すべてのルールを削除します。"
+    },
+    {
+      "q": "Enterpriseでモデルを無効にしている場合は",
+      "a": "そのモデルについて、Enterprise設定を「Let organizations decide」にし、他の組織ではモデルを Disabled に設定します。"
+    },
+    {
+      "q": "自分で先に移行するには",
+      "a": "各組織のモデル設定、またはEnterpriseのモデル設定でモデルを設定し、そのあとルールを削除します。期限は2027年1月12日です。"
+    },
+    {
+      "q": "enterprise teams mode を使っている場合は",
+      "a": "ルールは現在効いていないため対応不要です。2027年1月12日より前に同モードをオフにすると既存ルールを自分で移行できます。日付以降にオフにした場合、GitHubはモデルアクセスをできる範囲で復元します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Targeted organization model rules are closing down - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/"
+  ]
+}
