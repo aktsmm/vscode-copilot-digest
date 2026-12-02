@@ -1,0 +1,100 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "b972b6e5c46914ab",
+  "title": {
+    "ja": "Copilot コード レビューの仕組み: 複数の独立レビュアーで見落としを減らす",
+    "subtitleJa": "Lite・Balanced を作り直し、Max を追加。投票とエージェント集約で 1 件のレビューに統合",
+    "original": "More agents, fewer blind spots: Inside GitHub Copilot code review"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot コード レビューを使う開発者と、レビュー運用を決めるチーム",
+    "change": "Lite・Balanced・Max の 3 段階で、複数レビュアーの指摘を 1 つのレビューにまとめて返す",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "反復中は Lite、仕上げは Balanced や Max と使い分ける。重要な PR には Max を試す"
+  },
+  "panels": [
+    {
+      "id": "tiers",
+      "heading": "3 つのティア構成",
+      "priority": "core",
+      "items": [
+        "Lite: GPT-5.6 Luna 4 体のレビュアーを、投票で統合",
+        "Balanced: GPT-6.1 Sol 3 体を、GPT-6 Astra のエージェント集約で統合",
+        "Max: GPT-6.1 Sol 4 体、Claude Opus 5.5 2 体、GPT-6 Astra 2 体を、GPT-6.1 Sol が集約"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い分けの目安",
+      "priority": "core",
+      "items": [
+        "Lite は反復中の頻繁なレビュー向き。Lite と Balanced は通常約 4 分で完了",
+        "Max は高リスクな PR の最終確認向き。所要は中央値で約 12 分、90 パーセンタイルで 20 分",
+        "目標コストは、ティアが上がるごとにおよそ 6 倍"
+      ]
+    },
+    {
+      "id": "merge-methods",
+      "heading": "統合の方法",
+      "priority": "detail",
+      "items": [
+        "投票: 重複を除き、票数が閾値未満の指摘を抑制する。速くて安価",
+        "エージェント集約: 指摘の矛盾解消と再確認をする。時間とコストは増えるが、実験では指摘の質が高かった"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Max は 1 レビューあたりの指摘が約 2 件で、Lite・Balanced の約 1.1〜1.2 件より多い",
+        "ティア構成は現時点のもので、新しいモデルに合わせて更新される"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "投票", "type": "term", "oneLine": "各指摘を挙げたレビュアーの数を数え、閾値に満たないものを抑制する方式。" },
+    { "term": "エージェント集約", "type": "term", "oneLine": "エージェントが全レビュアーの指摘を整理し、1 つのレビューにまとめる方式。" },
+    { "term": "ReviewBench", "type": "product", "oneLine": "実際の GitHub の PR をもとにしたコード レビュー エージェント用のベンチマーク。" }
+  ],
+  "suggestions": [
+    "実装中は Lite で回し、マージ前の最終確認に Max を使う"
+  ],
+  "qa": [
+    {
+      "q": "なぜ複数のレビュアーを使うと見落としが減るのですか。",
+      "a": "1 回で特定のバグを見つける確率が 60% のレビュアーを独立に 2 回走らせると、少なくとも 1 回見つける確率は 84%、3 回では 94% になります。ただし 3 回目以降は効果が逓減し、モデルごとの苦手も残るため、異なるモデルを組み合わせます。"
+    },
+    {
+      "q": "Lite、Balanced、Max はどう違いますか。",
+      "a": "Lite は GPT-5.6 Luna 4 体を投票で統合します。Balanced は GPT-6.1 Sol 3 体を GPT-6 Astra が集約します。Max は GPT-6.1 Sol 4 体、Claude Opus 5.5 2 体、GPT-6 Astra 2 体を GPT-6.1 Sol が集約します。"
+    },
+    {
+      "q": "どのティアをいつ使えばよいですか。",
+      "a": "Lite は反復中の頻繁なレビュー向きです。Max は見落としのコストが大きい高リスクな PR の最終確認向きです。Balanced はその中間です。開発者が対応する指摘は Lite から Max へ進むほど増えます。"
+    },
+    {
+      "q": "所要時間はどれくらいですか。",
+      "a": "Lite と Balanced は通常約 4 分で完了します。Max は中央値で約 12 分、90 パーセンタイルでは 20 分かかることがあるため、最終確認向きです。"
+    },
+    {
+      "q": "Max を使うと指摘は増えますか。",
+      "a": "はい。Max は 1 レビューあたり約 2 件の指摘が残り、Lite と Balanced は約 1.1〜1.2 件です。読む量が増えるため、見落としのコストがレビューより大きい場面での利用が適しています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+  ]
+}
