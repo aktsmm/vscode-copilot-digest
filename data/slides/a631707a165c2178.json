@@ -1,0 +1,91 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "a631707a165c2178",
+  "title": {
+    "ja": "AI が書くコードを、ローカルから PR・リポジトリ全体まで段階的に守る",
+    "subtitleJa": "/security-review、CodeQL と AI Scanning、Standard AI Scan、Deep Scan の使い分け",
+    "original": "How do you build securely when AI is writing more of the code?"
+  },
+  "date": "2026-12-03",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "エージェントや Copilot でコードを書き、セキュリティを担保したい開発者とチーム",
+    "change": "ローカル レビュー、PR のチェック、既存コードのスキャンを、同じ GitHub のワークフローで組み合わせる",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "次の変更から、PR を開く前に /security-review を実行してみる"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "PR 前: Copilot アプリ、Copilot CLI、VS Code の Copilot Chat で /security-review を実行する",
+        "PR 時: CodeQL に加え、AI Scanning が CodeQL の対象外の言語も含めて変更を検査する",
+        "既存コード: 書き込み権限があれば、既定ブランチで Standard AI Scan を実行できる"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "/security-review は手元の変更が対象で、リポジトリ全体の監査ではなく、コードも編集しない",
+        "Standard AI Scan は時間の範囲内で、検査するファイルや関数を選ぶ",
+        "Deep Scan は Microsoft の Codename MDASH を基盤とし、現在は private preview"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "AI Scan の結果は CodeQL アラートと同じバックログに並び、重複する指摘は抑制される",
+        "緑のチェック 1 つでコードベース全体を保証するものではない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "CodeQL", "type": "product", "oneLine": "コードのデータベースに対してクエリを実行し、問題を検出する解析。既定のクエリは高精度で誤検知が少ない。" },
+    { "term": "AI Scanning", "type": "feature", "oneLine": "エージェントがリポジトリを調べ、未知の攻撃パターンやビジネス ロジックの脆弱性も検討する解析。" },
+    { "term": "Deep Scan", "type": "feature", "oneLine": "リリース テストや監査向けの、より徹底したスキャン。" }
+  ],
+  "suggestions": [
+    "Copilot アプリでは GitHub security extension で、全アラートの確認と修正を 1 か所で進められる"
+  ],
+  "qa": [
+    {
+      "q": "/security-review はどこで使えますか？",
+      "a": "Copilot アプリ、Copilot CLI、VS Code の Copilot Chat で、作業中の変更に対して実行します。優先度付きの指摘と修正案が返ります。"
+    },
+    {
+      "q": "/security-review はコードを自動で書き換えますか？",
+      "a": "レビュー自体はコードを編集しません。指摘の説明や、作業コピーでの修正の試行は Copilot に依頼できます。"
+    },
+    {
+      "q": "CodeQL と AI Scanning は何が違いますか？",
+      "a": "CodeQL はコードのデータベースに対し、高精度な既定のクエリを実行します。AI Scanning はエージェントがコードを読み解き、未知の攻撃パターンや CodeQL の対象外の言語も調べます。"
+    },
+    {
+      "q": "Standard AI Scan は誰が実行できますか？",
+      "a": "リポジトリへの書き込み権限があれば、既定ブランチで実行できます。結果は code scanning のバックログに CodeQL アラートと並んで表示されます。"
+    },
+    {
+      "q": "Deep Scan は今すぐ使えますか？",
+      "a": "現在は private preview です。リリース テストや監査のような、より慎重さが求められる場面向けとされています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "How do you build securely when AI is writing more of the code? - The GitHub Blog",
+      "url": "https://github.blog/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+  ]
+}
