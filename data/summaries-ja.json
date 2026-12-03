@@ -4988,5 +4988,27 @@
       "データ所在地指定を含む Enterprise Cloud の enterprise も対象",
       "古いデータの取得期限は2027年1月1日"
     ]
+  },
+  "a631707a165c2178": {
+    "title": "エージェント任せのコードも、ローカルからPRまで段階的に安全点検",
+    "summary": "GitHubはAIがコードを書く時代の安全対策として、ローカルの /security-review、PRでのCodeQLとAI Scanning、既存コード向けのStandard AI Scan、最も徹底的なDeep Scan（プライベートプレビュー）を段階的に組み合わせる流れを紹介した。",
+    "why": "エージェントにコードを書かせる開発者やセキュリティ担当は、変更の段階ごとに使う検査を選ぶ必要がある。",
+    "points": [
+      "/security-reviewはCopilotアプリ、CLI、VS Codeで変更差分を事前レビュー",
+      "AI ScanningはCodeQL対象外のPHPなどの言語もPRで検査",
+      "Standard AI Scanは書き込み権限があればデフォルトブランチで実行可能",
+      "Deep ScanはMDASH搭載で、現在はプライベートプレビュー"
+    ]
+  },
+  "ce1a43a852ca2d4f": {
+    "title": "AI利用状況REST APIがモデル別のトークン数を返すように",
+    "summary": "AIクレジット利用状況のREST API（enterprise・organization・user）が、モデル別に6種類の生トークン数を返すようになった。入力、出力、画像入出力、キャッシュ読み取り・書き込みを、既存のフィルタ付きで取得できる。",
+    "why": "AI利用量を自前のダッシュボードで集計する管理者は、レポートをダウンロードせずAPIで内訳を取得できる。",
+    "points": [
+      "対象は /settings/billing/ai_credit/usage の3エンドポイント",
+      "tokenInput、tokenOutput、tokenCacheRead など6フィールド",
+      "集計は2026年12月1日の利用分から。それ以前は0を返す",
+      "Copilot BusinessとEnterpriseの管理者、個人プランの利用者が対象"
+    ]
   }
 }
