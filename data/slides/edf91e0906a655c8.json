@@ -1,0 +1,91 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "edf91e0906a655c8",
+  "title": {
+    "ja": "SHA-256 の Git リポジトリがパブリックプレビューに",
+    "subtitleJa": "新規リポジトリのハッシュアルゴリズムに SHA-1 か SHA-256 を選べるようになった",
+    "original": "SHA-256 Git repositories are now in public preview"
+  },
+  "date": "2026-12-03",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency",
+  "audience": {
+    "who": "github.com または GitHub Enterprise Cloud（データ所在地指定）で新規リポジトリを作る開発者・管理者",
+    "change": "新規リポジトリ作成時に、SHA-1 より安全な SHA-256 をハッシュアルゴリズムとして選べる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "SHA-256 を試す場合は、Git やツールが 64 文字のオブジェクト ID に対応しているか確認してから作成する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.com と GitHub Enterprise Cloud with data residency で利用可能",
+        "Web インターフェースまたは GitHub API で、作成時に SHA-1 か SHA-256 を選ぶ",
+        "クローン時は GitHub 上のリポジトリと同じアルゴリズムを Git が自動で使う"
+      ]
+    },
+    {
+      "id": "requirements",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "Git 2.30 以降が必要。libgit2 など他の Git 実装も SHA-256 対応を確認する",
+        "オブジェクト ID は SHA-256 で 64 桁、SHA-1 で 40 桁の 16 進文字",
+        "API 応答や webhook の ID を読むツールは 40 桁と 64 桁の両方に対応させる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "作成後にハッシュアルゴリズムは変更できない。既存リポジトリは SHA-1 のまま",
+        "リポジトリの方式は REST API のハッシュアルゴリズム取得エンドポイントで確認できる"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "SHA-256 リポジトリ",
+      "type": "feature",
+      "oneLine": "Git 2.30 から利用可能。Git 3.0 では新規リポジトリの既定になる"
+    }
+  ],
+  "qa": [
+    {
+      "q": "既存のリポジトリを SHA-256 に変更できますか。",
+      "a": "できません。作成後にハッシュアルゴリズムは変更できず、GitHub 上の既存リポジトリは引き続き SHA-1 を使います。"
+    },
+    {
+      "q": "どこで使えますか。",
+      "a": "github.com と、データ所在地指定の GitHub Enterprise Cloud でパブリックプレビューとして利用できます。"
+    },
+    {
+      "q": "どうやって SHA-256 リポジトリを作りますか。",
+      "a": "新規作成時に Web インターフェースまたは GitHub API で SHA-1 か SHA-256 を選びます。クローン時は Git が自動で同じアルゴリズムを使います。"
+    },
+    {
+      "q": "導入前に何を確認すべきですか。",
+      "a": "Git 2.30 以降か、libgit2 など他の実装が対応しているか、API 応答や webhook のオブジェクト ID を 40 桁と 64 桁の両方で扱えるかを確認します。"
+    },
+    {
+      "q": "準備ができていない場合はどうなりますか。",
+      "a": "引き続き SHA-1 リポジトリを作成できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "SHA-256 Git repositories are now in public preview - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/"
+  ]
+}
