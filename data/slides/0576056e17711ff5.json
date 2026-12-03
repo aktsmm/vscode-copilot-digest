@@ -1,0 +1,92 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "0576056e17711ff5",
+  "title": {
+    "ja": "Issue の会話と主要な更新に絞った新タイムライン",
+    "subtitleJa": "コメントと主要イベントを先頭に表示し、全履歴は Activity パネルで確認できるオプトイン版",
+    "original": "Focused issue timeline in public preview"
+  },
+  "date": "2026-12-03",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "We’re introducing a focused issue timeline as an opt-in public preview.",
+  "audience": {
+    "who": "GitHub.com で長い Issue の経緯を追う開発者・メンテナー",
+    "change": "コメントを多く読み込み、最新の動きから表示。関連する Issue・PR は Mentioned にまとまる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Issue 上部の「Try the new timeline」か Feature preview の New issue timeline で有効化する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub.com の全プランで利用可能なパブリックプレビュー",
+        "GitHub Enterprise Server では利用不可",
+        "Issue 会話上部の「Try the new timeline」か、Feature preview の「New issue timeline」で有効化"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "タイムラインの変更点",
+      "priority": "core",
+      "items": [
+        "コメントと、クローズ・再オープン、担当者・ラベル・マイルストーン変更などの主要イベントを並べて表示",
+        "既定でより多くのコメントを読み込み、最新の動きから表示。ラベル変更やメンションなど関連イベントはグループ化",
+        "長いコメントとコードブロックは既定でプレビュー表示し、展開で全文を確認。並び順は新旧どちらも選べる"
+      ]
+    },
+    {
+      "id": "related",
+      "heading": "関連作業と履歴",
+      "priority": "detail",
+      "items": [
+        "Issue 本文とサブ Issue の下の Mentioned に、参照元の Issue・PR を 1 つの一覧で表示",
+        "Activity パネルで全履歴を表示・絞り込み・並べ替え。親 Issue の変更やプロジェクト追加も確認できる"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Activity パネル",
+      "type": "feature",
+      "oneLine": "タイムラインに出ないイベントを含む Issue の全履歴を、表示・絞り込み・並べ替えできるパネル"
+    },
+    {
+      "term": "Mentioned",
+      "type": "feature",
+      "oneLine": "その Issue を参照する Issue と PR を 1 つの一覧にまとめるセクション"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "GitHub.com の全プランで利用できます。GitHub Enterprise Server では利用できません。"
+    },
+    {
+      "q": "どうやって有効にしますか？",
+      "a": "Issue の会話上部の「Try the new timeline」を選ぶか、Feature preview で「New issue timeline」を有効にします。"
+    },
+    {
+      "q": "元の表示に戻せますか？",
+      "a": "プレビュー中は同じメニューの「Turn off Issue timeline preview」、または Feature preview で無効にすると戻せます。"
+    },
+    {
+      "q": "タイムラインに出ない履歴はどこで見ますか？",
+      "a": "Activity パネルで全履歴を表示・絞り込み・並べ替えできます。親 Issue の変更やプロジェクトへの追加もここで確認できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Focused issue timeline in public preview - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview/"
+  ]
+}
