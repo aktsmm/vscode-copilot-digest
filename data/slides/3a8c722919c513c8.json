@@ -1,0 +1,96 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "3a8c722919c513c8",
+  "title": {
+    "ja": "Copilot に Azure DevOps・Trello・Cypress など 17 サービスを接続可能に",
+    "subtitleJa": "GitHub 検証済みの MCP サーバーであるコネクターに 17 サービスが加わり、パブリック プレビューで利用できる",
+    "original": "Connect Azure DevOps, Trello, Cypress, and more to Copilot"
+  },
+  "date": "2026-12-03",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "The new connectors are available in public preview",
+  "audience": {
+    "who": "Copilot から外部サービスのデータやツールを使いたい開発者と、Business / Enterprise の管理者",
+    "change": "Azure DevOps、Trello、Cypress など 17 サービスを、コネクターとして Copilot に接続できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "使いたいサービスを接続する。Business / Enterprise では管理者がポリシーと許可リストを設定する"
+  },
+  "panels": [
+    {
+      "id": "services",
+      "heading": "追加された主なサービス",
+      "priority": "core",
+      "items": [
+        "Azure DevOps: ワーク アイテム、ボード、リポジトリ、パイプラインにアクセス",
+        "Cypress: Cypress Cloud のテスト結果と失敗を確認。Trello: ボードとカードを読み取り・管理",
+        "Semgrep、Todoist、Sanity、ClickHouse、PlanetScale など計 17 サービス。既存の 30 以上と合わせて利用可"
+      ]
+    },
+    {
+      "id": "how-to-connect",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Copilot アプリ: Customize を開き、サービスの Connect を選ぶ",
+        "Copilot CLI: /mcp を実行し、Connectors タブで Connect を選ぶ",
+        "VS Code: Agents ウィンドウの Customizations から接続。github.com は Copilot customization ページから"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "すべての Copilot プランでパブリック プレビュー",
+        "Business / Enterprise は管理者が Editor preview features ポリシーを有効にする",
+        "MCP 許可リストでコネクターを個別指定している場合は、新コネクターの追加が必要"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Azure DevOps は Microsoft Entra ID アカウントが必要",
+        "Cypress は Cypress Cloud の管理者が Cloud MCP integration を有効にする必要がある"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "コネクター", "type": "feature", "oneLine": "Copilot に外部サービスを接続する、GitHub 検証済みの MCP サーバー。" }
+  ],
+  "suggestions": [
+    "Azure DevOps のワーク アイテムを実装させる、Cypress Cloud のテスト失敗の原因を調べて同じセッションで修正させる"
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "コネクターはすべての Copilot プランでパブリック プレビューです。Copilot Business と Copilot Enterprise では、管理者が Editor preview features ポリシーを有効にする必要があります。"
+    },
+    {
+      "q": "どうやって接続しますか。",
+      "a": "Copilot アプリは Customize で Connect を選びます。CLI は /mcp を実行して Connectors タブから、VS Code は Agents ウィンドウの Customizations から、github.com は Copilot customization ページから接続します。"
+    },
+    {
+      "q": "Enterprise で MCP 許可リストを使っている場合は。",
+      "a": "コネクターをワイルドカードではなく個別に許可リストへ載せている場合、管理者が新しいコネクターを追加する必要があります。"
+    },
+    {
+      "q": "サービスごとの追加条件はありますか。",
+      "a": "Azure DevOps は Microsoft Entra ID アカウントが必要です。Cypress は Cypress Cloud の管理者が Cloud MCP integration を有効にする必要があります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/"
+  ]
+}
