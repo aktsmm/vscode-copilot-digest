@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T05:21:00.397Z",
+  "latestRun": {
+    "generatedAt": "2026-12-03T05:21:00.397Z",
+    "newEventsCount": 5,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "github-copilot-blog:https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "vscode-feed:https://code.visualstudio.com/updates/v1_149",
+      "copilot-whats-new:634aa7602a5665a0a9640e0a415c0c6083a5d69d8a8d6b66c6e3d94afd838fb0"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:634aa7602a5665a0a9640e0a415c0c6083a5d69d8a8d6b66c6e3d94afd838fb0",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-03T05:20:56.191Z",
+      "publishedAt": "2026-12-03T05:20:56.187Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 8 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 8,
+        "headings": [],
+        "additions": [
+          "DEC.2ImprovementPer-model token breakdown in the AI usage REST API×CopilotAccount Management… +1",
+          "×",
+          "Copilot",
+          "Account Management",
+          "… +1",
+          "DEC.2AnnouncementBilling usage report API limited to the past 24 months×Account ManagementEnterprise Management Tools… +1",
+          "Enterprise Management Tools",
+          "DEC.2ImprovementUsage reports now include a user ID column×Account ManagementEnterprise Management Tools… +1"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-03T05:20:53.105Z",
+      "publishedAt": "2026-12-02T18:30:34.000Z",
+      "title": "How do you build securely when AI is writing more of the code?",
+      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
+      "summary": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work.\nThe post How do you build securely when AI is writing more of the code? appeared first on The GitHub Blog.",
+      "categories": [
+        "Security",
+        "Application security",
+        "application security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-03T05:20:53.012Z",
+      "publishedAt": "2026-12-02T18:22:05.000Z",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:\nThe post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-03T05:20:53.063Z",
+      "publishedAt": "2026-12-02T18:22:05.000Z",
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts:\nThe post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_149",
+      "sourceId": "vscode-feed",
+      "sourceName": "VS Code Feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-03T05:20:54.945Z",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "title": "Visual Studio Code 1.149",
+      "url": "https://code.visualstudio.com/updates/v1_149",
+      "summary": "Learn what's new in Visual Studio Code 1.149\n Read the full article",
+      "categories": [
+        "release"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    }
+  ],
+  "errors": []
+}
