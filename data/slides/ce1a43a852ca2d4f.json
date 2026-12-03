@@ -1,0 +1,99 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ce1a43a852ca2d4f",
+  "title": {
+    "ja": "AI 利用状況 REST API で、モデル別のトークン内訳を取得可能に",
+    "subtitleJa": "AI クレジット使用量のエンドポイントが 6 種類の生トークン数を返す",
+    "original": "Per-model token breakdown in the AI usage REST API"
+  },
+  "date": "2026-12-02",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "AI クレジットの使用量を REST API で集計・可視化する管理者と個人ユーザー",
+    "change": "使用量の各項目に、価格や割引を反映しない生のトークン数 6 種が含まれる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "既存のエンドポイントのレスポンスに新フィールドが追加される。ダッシュボードなどで必要なら利用する"
+  },
+  "panels": [
+    {
+      "id": "endpoints",
+      "heading": "対象エンドポイント",
+      "priority": "core",
+      "items": [
+        "Enterprise 向け: GET /enterprises/{enterprise}/settings/billing/ai_credit/usage",
+        "Organization 向け: GET /organizations/{org}/settings/billing/ai_credit/usage",
+        "User 向け: GET /users/{username}/settings/billing/ai_credit/usage"
+      ]
+    },
+    {
+      "id": "fields",
+      "heading": "追加されるトークン数",
+      "priority": "core",
+      "items": [
+        "tokenInput / tokenOutput: モデルへの入力 / モデルが生成した出力",
+        "tokenImageInput / tokenImageOutput: 画像の入力 / 出力",
+        "tokenCacheRead / tokenCacheWrite: キャッシュの読み取り / 書き込み（拡張キャッシュ作成を除く）"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "対象は Copilot Business と Copilot Enterprise の管理者、および Copilot for individuals の全員",
+        "既存のエンドポイントを使っていれば、権限の変更なしに新フィールドが応答に現れる",
+        "時間範囲・ユーザー・モデルなど既存のフィルターが適用される"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "トークン数は 2026 年 12 月 1 日の使用分から始まるのが一般的。取得開始前の期間は 0 を返す",
+        "それ以前の詳細は、課金設定の AI 使用状況ページからレポートをダウンロードして確認する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "AI クレジット", "type": "term", "oneLine": "トークン数の元になる使用量を集計する、課金上の単位。" }
+  ],
+  "suggestions": [
+    "取得したトークン数を自前のダッシュボードやツールに取り込み、モデル別の使用傾向を確認する"
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "トークン数は、Copilot Business と Copilot Enterprise の管理者、および Copilot for individuals の全員が利用できます。"
+    },
+    {
+      "q": "有効化や権限の変更は必要ですか。",
+      "a": "既に Enterprise・Organization・User のエンドポイントを使っていれば、権限の変更なしに新しいフィールドが応答に現れます。"
+    },
+    {
+      "q": "価格や割引は反映されますか。",
+      "a": "いいえ。6 つのトークン数は価格や割引の調整を含まない生の数値で、AI 使用状況レポートと同じ定義です。"
+    },
+    {
+      "q": "いつの分から取得できますか。",
+      "a": "一般に 2026 年 12 月 1 日の使用分からです。取得開始前の期間はトークンのフィールドが 0 を返します。"
+    },
+    {
+      "q": "それ以前の詳細を確認するには。",
+      "a": "課金設定の AI 使用状況ページから、AI 使用状況レポートをダウンロードして確認します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Per-model token breakdown in the AI usage REST API - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/"
+  ]
+}
