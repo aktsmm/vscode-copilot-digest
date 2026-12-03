@@ -5010,5 +5010,38 @@
       "集計は2026年12月1日の利用分から。それ以前は0を返す",
       "Copilot BusinessとEnterpriseの管理者、個人プランの利用者が対象"
     ]
+  },
+  "0576056e17711ff5": {
+    "title": "Issueの新タイムラインがオプトインで公開プレビュー",
+    "summary": "GitHub Issuesで、コメントと主要イベントを中心に表示する新しいタイムラインがオプトインの公開プレビューになった。より多くのコメントを最新から読み込み、関連イベントをまとめ、全履歴はActivityパネルで確認できる。",
+    "why": "長いIssueの経緯を追う人は、Feature previewで有効にして読みやすさを試せる。",
+    "points": [
+      "Try the new timelineか Feature preview の New issue timeline で有効化",
+      "長いコメントやコードブロックは既定でプレビュー表示",
+      "Mentioned セクションに参照元のIssueとPRを集約",
+      "GitHub.comの全プランが対象。Enterprise Serverは非対応"
+    ]
+  },
+  "edf91e0906a655c8": {
+    "title": "SHA-256のGitリポジトリが公開プレビューに",
+    "summary": "github.comとデータ所在地指定のGitHub Enterprise Cloudで、SHA-256を使うGitリポジトリが公開プレビューになった。新規作成時にWeb画面またはAPIでSHA-1かSHA-256を選べ、cloneは自動で同じ方式を使う。",
+    "why": "新規リポジトリでSHA-256を使う前に、Gitのバージョンと既存ツールの対応を点検する必要がある。",
+    "points": [
+      "作成後にハッシュ方式は変更できず、既存リポジトリはSHA-1のまま",
+      "オブジェクトIDは64桁の16進数（SHA-1は40桁）",
+      "Git 2.30以降が必要。libgit2など他実装の対応も確認",
+      "APIやWebhookのIDを扱うツールは40桁と64桁の両対応が必要"
+    ]
+  },
+  "3a8c722919c513c8": {
+    "title": "Azure DevOpsやTrelloなど17サービスをCopilotに接続可能に",
+    "summary": "GitHub認証済みMCPサーバーであるコネクターに、Azure DevOps、Trello、Cypress、Semgrepなど17サービスが公開プレビューで加わった。既存の30超（Slack、Figma、Sentryなど）と合わせ、Copilotから横断して使える。",
+    "why": "BusinessやEnterpriseの管理者は、プレビュー機能ポリシーとMCP許可リストを見直す必要がある。",
+    "points": [
+      "CLIでは /mcp のConnectorsタブから接続",
+      "Copilotアプリは Customize、VS Codeはエージェントウィンドウの Customizations から接続",
+      "BusinessとEnterpriseはEditor preview featuresポリシーの有効化が必要",
+      "Azure DevOpsはMicrosoft Entra IDアカウントが必要"
+    ]
   }
 }
