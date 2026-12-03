@@ -1,14 +1,129 @@
 {
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T15:59:59.081Z",
+  "generatedAt": "2026-12-03T21:02:32.872Z",
   "latestRun": {
-    "generatedAt": "2026-12-03T15:59:59.081Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-03T21:02:32.872Z",
+    "newEventsCount": 5,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+      "copilot-whats-new:1ee823cdceaee2162ac14e162e2dba7eed98863b0b5677f3c926db2c0a684176"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:1ee823cdceaee2162ac14e162e2dba7eed98863b0b5677f3c926db2c0a684176",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-03T21:02:22.149Z",
+      "publishedAt": "2026-12-03T21:02:22.146Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 6 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 6,
+        "headings": [],
+        "additions": [
+          "DEC.3ReleaseFocused issue timeline in public previewProjects and Issues",
+          "Projects and Issues",
+          "DEC.3ImprovementConnect Azure DevOps, Trello, Cypress, and more to CopilotCopilot",
+          "Copilot",
+          "DEC.3ReleaseSHA-256 Git repositories are now in public previewCollaboration Tools",
+          "Collaboration Tools"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-03-focused-issue-timeline-in-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-03T21:02:19.983Z",
+      "publishedAt": "2026-12-03T20:26:56.000Z",
+      "title": "Focused issue timeline in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
+      "summary": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation.\nThe post Focused issue timeline in public preview appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Projects and Issues"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-03T21:02:19.889Z",
+      "publishedAt": "2026-12-03T20:05:47.000Z",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c…\nThe post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-03T21:02:19.983Z",
+      "publishedAt": "2026-12-03T20:05:47.000Z",
+      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c…\nThe post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-03T21:02:19.983Z",
+      "publishedAt": "2026-12-03T17:11:20.000Z",
+      "title": "SHA-256 Git repositories are now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+      "summary": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r…\nThe post SHA-256 Git repositories are now in public preview appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Collaboration Tools"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
     {
       "eventId": "copilot-whats-new:634aa7602a5665a0a9640e0a415c0c6083a5d69d8a8d6b66c6e3d94afd838fb0",
       "sourceId": "copilot-whats-new",
