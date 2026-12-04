@@ -1,0 +1,83 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "b418b0fb19155fcc",
+  "title": {
+    "ja": "CodeQL 2.27.5/2.27.6 の公開と、同梱 JDK の更新",
+    "subtitleJa": "Rust の安全でないデシリアライズや MCP サーバーへの入力を検出し、同梱 JDK を更新",
+    "original": "CodeQL 2.27.5/6 improves precision and updates bundled JDK"
+  },
+  "date": "2026-12-04",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "GitHub code scanning と CodeQL を使い、Rust・JavaScript/TypeScript・Python・Java などを解析する開発者",
+    "change": "2.27.5 で検出が増え、2.27.6 で同梱 JDK が Temurin jdk-25.0.5.1+2 に更新された",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "github.com の code scanning は自動で新版になる。GHES の旧版は手動でアップグレードする"
+  },
+  "panels": [
+    {
+      "id": "where-and-plan",
+      "heading": "使える場所",
+      "priority": "core",
+      "items": [
+        "github.com の code scanning 利用者には、新しい CodeQL が自動でデプロイされる",
+        "GHES 3.24 以降のリリースに同じ機能が入る。旧版の GHES は CodeQL を手動でアップグレードできる"
+      ]
+    },
+    {
+      "id": "detection",
+      "heading": "検出の改善",
+      "priority": "core",
+      "items": [
+        "Rust: 新クエリ rust/unsafe-deserialization が、ユーザー制御データのデシリアライズを検出する",
+        "JS/TS・Python: ai 脅威モデルを有効にすると、MCP SDK と fastmcp のハンドラーへのモデル生成引数を追跡する",
+        "JS/TS: shell 有効の spawn / execFile に渡す信頼できない引数を、コマンド インジェクションとして検出する"
+      ]
+    },
+    {
+      "id": "jdk",
+      "heading": "同梱 JDK の更新",
+      "priority": "core",
+      "items": [
+        "2.27.6 で同梱 JDK を Temurin jdk-25.0.5.1+2 に更新し、Java4Shell（CVE-2026-114938）を緩和する",
+        "同梱 JDK 使用時、Java 抽出器は HotSpot の Base64 組み込み関数を無効にする"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "CodeQL", "type": "product", "oneLine": "GitHub code scanning の基盤となる静的解析エンジン。" },
+    { "term": "MCP", "type": "term", "oneLine": "Model Context Protocol。記事では MCP サーバーへの入力追跡が対象になっている。" }
+  ],
+  "qa": [
+    {
+      "q": "新しい CodeQL は自分で入れる必要がありますか？",
+      "a": "GitHub は新しい CodeQL を github.com の code scanning 利用者に自動でデプロイします。旧版の GHES を使う場合は、CodeQL を手動でアップグレードできます。"
+    },
+    {
+      "q": "GHES ではいつ使えますか？",
+      "a": "今後の GHES 3.24 リリースに同じ機能が含まれます。旧版の GHES では CodeQL のバージョンを手動でアップグレードできます。"
+    },
+    {
+      "q": "MCP サーバー関連の追跡はすぐ有効ですか？",
+      "a": "JavaScript/TypeScript と Python では、ai 脅威モデルを有効にした場合に、公式 MCP SDK と fastmcp のツール・リソース・プロンプト ハンドラーへのモデル生成引数を追跡します。"
+    },
+    {
+      "q": "2.27.6 の JDK 更新は何のためですか？",
+      "a": "同梱 JDK を Temurin jdk-25.0.5.1+2 に更新し、Java4Shell（CVE-2026-114938）を緩和するためです。あわせて同梱 JDK 使用時は HotSpot の Base64 組み込み関数を無効にします。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
+  ]
+}
