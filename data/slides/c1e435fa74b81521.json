@@ -1,0 +1,105 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c1e435fa74b81521",
+  "title": {
+    "ja": "GitHub Code Quality にリポジトリのコードカバレッジ表示",
+    "subtitleJa": "既定ブランチの行カバレッジと推移、目標との比較を確認できるビューがパブリックプレビューに",
+    "original": "Repository code coverage view is now in public preview"
+  },
+  "date": "2026-12-04",
+  "topic": "GitHub Platform",
+  "status": "preview",
+  "statusEvidence": "GitHub Code Quality now has a Code coverage view for each repository, in public preview.",
+  "audience": {
+    "who": "GitHub Code Quality を使う GitHub Team / Enterprise Cloud のリポジトリ管理者と開発者",
+    "change": "Code Quality に Code coverage ビューが加わり、既定ブランチの現在値・履歴・目標を確認できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Code Quality を有効にし、既定ブランチの Cobertura XML カバレッジレポートをアップロードする"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub Enterprise Cloud（データレジデンシー含む）と GitHub Team でパブリックプレビュー",
+        "GitHub Enterprise Server では利用不可"
+      ]
+    },
+    {
+      "id": "view",
+      "heading": "ビューの内容",
+      "priority": "core",
+      "items": [
+        "現在のカバレッジ: 既定ブランチの行カバレッジ率。複数レポートは統合し、重複行は 1 回と数える",
+        "履歴: 直近 30 日の折れ線グラフ（14 日・90 日も選択可）。更新は 1 日 1 回",
+        "目標: 管理者とメンテナーが設定でき、閲覧権限のある人が表示を見られる。表示専用でマージはブロックしない"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "リポジトリで GitHub Code Quality を有効にする",
+        "既定ブランチの Cobertura XML カバレッジレポートをアップロードする"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "プレビュー機能のため、仕様が変更される可能性がある"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "コードカバレッジ",
+      "type": "term",
+      "oneLine": "報告されたソースコード行のうち、テストが実行する行の割合"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "GitHub Enterprise Cloud（データレジデンシーを含む）と GitHub Team でパブリックプレビューとして使えます。GitHub Enterprise Server では利用できません。"
+    },
+    {
+      "q": "使うには何が必要ですか？",
+      "a": "リポジトリで GitHub Code Quality を有効にし、既定ブランチの Cobertura XML カバレッジレポートをアップロードします。"
+    },
+    {
+      "q": "カバレッジ目標を下回るとマージできなくなりますか？",
+      "a": "いいえ。目標は表示専用で、マージをブロックしません。設定できるのはリポジトリ管理者とメンテナーです。"
+    },
+    {
+      "q": "複数のレポートをアップロードするとどうなりますか？",
+      "a": "言語やテストスイートごとの複数レポートは統合され、複数のレポートでカバーされた行は 1 回だけ数えられます。"
+    },
+    {
+      "q": "履歴はどのくらい前まで見られますか？",
+      "a": "既定ブランチの行カバレッジを直近 30 日の折れ線グラフで表示し、14 日と 90 日にも切り替えられます。履歴は 1 日 1 回更新されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Repository code coverage view is now in public preview - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
+    },
+    "documents": [
+      {
+        "title": "Viewing code coverage for your repository - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/code-security/how-tos/maintain-quality-code/view-repository-coverage"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+    "https://docs.github.com/enterprise-cloud@latest/code-security/how-tos/maintain-quality-code/view-repository-coverage"
+  ]
+}
