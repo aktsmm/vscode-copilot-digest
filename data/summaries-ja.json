@@ -5054,5 +5054,27 @@
       "JavaのHotSpot Base64 intrinsicsは同梱JDK使用時に無効化される",
       "GHES 3.24で対応予定。旧版GHESは手動でCodeQLを更新する"
     ]
+  },
+  "c1e435fa74b81521": {
+    "title": "Code Qualityにリポジトリ単位のコードカバレッジ表示がパブリックプレビュー",
+    "summary": "GitHub Code Qualityに、リポジトリごとのCode coverageビューがパブリックプレビューで追加された。既定ブランチの現在の行カバレッジ、過去の推移、設定した目標値との比較をまとめて確認できる。",
+    "why": "テストカバレッジを継続的に見たいリポジトリ管理者や開発チームが、Cobertura XMLをアップロードして利用を始められる。",
+    "points": [
+      "現在値は既定ブランチの最新レポートに基づく行カバレッジで、複数レポートは統合され重複行は1回だけ数える",
+      "履歴は直近30日の折れ線で、14日・90日にも切替可能。更新は1日1回",
+      "目標値は管理者とメンテナーが設定でき、表示専用でマージはブロックしない",
+      "対象はEnterprise CloudとTeam。Enterprise Serverでは利用不可"
+    ]
+  },
+  "ed6a9f1f59f67f23": {
+    "title": "VS Code 11月版：Browser UseやInboxモードなどエージェント機能が拡充",
+    "summary": "VS Code v1.145〜v1.148で、エージェントが既定のChrome/Edgeを操作するBrowser Use(プレビュー)、リモートHTMLのプレビュー、セッションを整理するInboxモード、チャットの別ウィンドウ表示、Dev Container作成、サンドボックス権限の付与とパスワード入力対応が加わった。",
+    "why": "エージェントを並行利用する開発者は、各機能の設定を有効にして試し、ブラウザ操作や認証の扱いを把握しておくとよい。",
+    "points": [
+      "Browser Useはchat.agentHost.browserUse.enabledを有効化しNode.js 22以上とブラウザ拡張が必要",
+      "リモートHTMLはworkbench.browser.enableRemoteProxyを有効にし、右クリックのOpen in Integrated Browserで開く",
+      "Inboxはsessions.list.inboxEnabled、チャットウィンドウはsessions.chatWindows.enabledで有効化",
+      "sudo -Aやsshなどのパスワード入力はチャットで受け付け、可能な場合モデルには渡らない"
+    ]
   }
 }
