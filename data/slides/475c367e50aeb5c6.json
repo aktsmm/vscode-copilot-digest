@@ -1,0 +1,91 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "475c367e50aeb5c6",
+  "title": {
+    "ja": "プルリクエスト Overview ページのコメント・レビュー表示を改善",
+    "subtitleJa": "ブランチ更新やマージキュー解除、コメント・レビューの確認がOverviewページから行える",
+    "original": "Pull request Overview updates for comments and reviews"
+  },
+  "date": "2026-12-03",
+  "topic": "GitHub Platform",
+  "status": "preview",
+  "statusEvidence": "The Overview page is available in public preview.",
+  "audience": {
+    "who": "プルリクエストのレビュー・マージを行う開発者とメンテナー",
+    "change": "ヘッダーからのブランチ更新やキュー解除、コメント・レビューの把握がしやすくなった",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "ヘッダーの「Try the Overview page」ボタンでプレビューに参加し、フィードバックを送る"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "ヘッダーの ✨ Try the Overview page ボタンで参加。同じメニューから従来の Overview に戻せる",
+        "古くなったブランチはプルリクエストのヘッダーから更新できる",
+        "左上の Queued バッジをクリックし Remove from queue でマージキューから外す"
+      ]
+    },
+    {
+      "id": "comments-reviews",
+      "heading": "コメントとレビューの把握",
+      "priority": "core",
+      "items": [
+        "readiness summary のコメント欄にホバーすると返信やメンションをプレビュー",
+        "承認と変更要求を色付きの枠線で見分けやすく表示",
+        "Ctrl + Enter（Windows・Linux）/ Cmd + Enter（macOS）でコメント投稿"
+      ]
+    },
+    {
+      "id": "collaboration",
+      "heading": "関係者の管理",
+      "priority": "detail",
+      "items": [
+        "Reviewers の依頼チームにホバーするとチーム情報を表示。Assignees ピッカーが候補を提案",
+        "メンテナーはサイドバーからPR作成者のブロック・解除が可能"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "readiness summary",
+      "type": "feature",
+      "oneLine": "自分のチームへのレビュー依頼や、マージ権限だけが障害であることを示す概要"
+    }
+  ],
+  "qa": [
+    {
+      "q": "新しい Overview ページはどう有効にしますか。",
+      "a": "パブリックプレビューです。ヘッダーの「Try the Overview page」ボタンを選ぶと参加でき、同じメニューから従来の Overview ページへ戻せます。"
+    },
+    {
+      "q": "マージキューから PR を外すには？",
+      "a": "左上の Queued バッジをクリックし、Remove from queue を選びます。"
+    },
+    {
+      "q": "コメントの確認はどう変わりましたか。",
+      "a": "readiness summary のコメント欄にホバーすると返信やメンションをプレビューできます。承認と変更要求は色付きの枠線で見分けられます。"
+    },
+    {
+      "q": "Copilot などの自動レビューは確認できますか。",
+      "a": "Activity サイドパネルに、Copilot やその他の自動レビュアーがコメントを残したり変更を承認したりしたことが表示されます。"
+    },
+    {
+      "q": "不具合や要望はどこに送りますか。",
+      "a": "Overview preview のフィードバック用ディスカッションで共有できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Pull request Overview updates for comments and reviews - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
+  ]
+}
