@@ -5043,5 +5043,16 @@
       "BusinessとEnterpriseはEditor preview featuresポリシーの有効化が必要",
       "Azure DevOpsはMicrosoft Entra IDアカウントが必要"
     ]
+  },
+  "b418b0fb19155fcc": {
+    "title": "CodeQL 2.27.5/2.27.6でRust検出とMCP追跡を強化",
+    "summary": "CodeQL 2.27.5でRustの安全でないデシリアライズ検出が加わり、JavaScript・TypeScript・PythonでMCPサーバーへの入力を追跡するようになった。2.27.6は同梱JDKをTemurin jdk-25.0.5.1+2へ更新し、Java4Shell(CVE-2026-114938)を緩和する。",
+    "why": "code scanningをgithub.comで使う場合は自動で適用されるが、GHESで古い版を使う場合は手動アップグレードが必要。",
+    "points": [
+      "Rustに新クエリrust/unsafe-deserializationが追加された",
+      "aiスレットモデル有効時、公式MCP SDKとfastmcpのツール・リソース・プロンプト引数を追跡",
+      "JavaのHotSpot Base64 intrinsicsは同梱JDK使用時に無効化される",
+      "GHES 3.24で対応予定。旧版GHESは手動でCodeQLを更新する"
+    ]
   }
 }
