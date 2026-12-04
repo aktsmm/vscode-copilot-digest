@@ -1,0 +1,91 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ffd7ee15e29c5e61",
+  "title": {
+    "ja": "Copilot コードレビューに依存関係の脆弱性・ライセンススキャン",
+    "subtitleJa": "依存を追加・更新する PR で、脆弱性とライセンス違反をマージ前に指摘する",
+    "original": "Copilot code review: Dependency vulnerability and license compliance scans"
+  },
+  "date": "2026-12-03",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "Both scans are in public preview and subject to change.",
+  "audience": {
+    "who": "Copilot コードレビューを使い、依存パッケージのリスクを PR 段階で検出したいチームと管理者",
+    "change": "パッケージの追加・更新時に、既知の脆弱性と許可外ライセンスを Copilot がコメントする",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "既定はオフ。組織またはリポジトリの設定で、各スキャンを有効にする"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Copilot Pro、Pro+、Max、Business、Enterprise で利用可能（パブリックプレビュー）",
+        "レビューで使う AI クレジットに加算される"
+      ]
+    },
+    {
+      "id": "scans",
+      "heading": "スキャンの内容",
+      "priority": "core",
+      "items": [
+        "脆弱性: GitHub Advisory Database のレビュー済みアドバイザリと照合。重大度と修正済み最初のバージョンを提示",
+        "ライセンス: 追加・更新パッケージを、許可される一般的な OSS ライセンスの組み込みセットと照合"
+      ]
+    },
+    {
+      "id": "setup",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Settings の Copilot、Code review で「Dependency vulnerabilities」「License compliance」を有効化",
+        "リポジトリの設定が組織の既定より優先される"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "低重大度のアドバイザリと、ライセンス情報のないパッケージは指摘されない",
+        "エンタープライズのライセンスポリシーは使わない。適用にはオープンソースライセンスコンプライアンスを使う"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "Copilot Pro、Pro+、Max、Business、Enterprise で利用できます。パブリックプレビューで、仕様は変更される可能性があります。レビューで使う AI クレジットに加算されます。"
+    },
+    {
+      "q": "どうやって有効にしますか？",
+      "a": "組織またはリポジトリの Settings で Copilot、Code review を開き、Dependency vulnerabilities と License compliance のどちらか、または両方をオンにします。どちらも既定はオフです。"
+    },
+    {
+      "q": "組織の設定とリポジトリの設定が違う場合は？",
+      "a": "リポジトリの設定が組織の既定より優先されます。"
+    },
+    {
+      "q": "企業のライセンスポリシーは反映されますか？",
+      "a": "反映されません。このスキャンは組み込みの一般的な許可ライセンスのセットと照合します。ポリシーを強制するにはオープンソースライセンスコンプライアンスを使います。"
+    },
+    {
+      "q": "すべての脆弱性が報告されますか？",
+      "a": "いいえ。GitHub がレビュー済みのアドバイザリが対象で、低重大度のものは報告されません。コメントにはアドバイザリ、重大度、修正済み最初のバージョン（ある場合）が示されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans/"
+  ]
+}
