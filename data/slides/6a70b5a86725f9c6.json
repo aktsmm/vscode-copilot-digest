@@ -1,0 +1,103 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "6a70b5a86725f9c6",
+  "title": {
+    "ja": "Copilotのサーバー間認証、一般提供開始",
+    "subtitleJa": "Copilot SDK製サービスがGitHub Appのインストールトークンで組織名義の要求を実行",
+    "original": "GitHub Copilot server-to-server authentication is now generally available"
+  },
+  "date": "2026-12-03",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "Server-to-server authentication for GitHub Copilot is now generally available.",
+  "audience": {
+    "who": "Copilot SDKでサービスやエージェントを構築する開発者と、Copilotを管理する組織オーナー",
+    "change": "ユーザーのサインインなしで、有効期間の短いインストールトークンによりCopilot要求を行える",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "プレビューの利用者は設定変更不要。新規利用はSDKドキュメントの手順で導入する"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Copilot Requestsのorganization権限を読み取り専用にしたGitHub Appを作成し、対象組織にインストール",
+        "インストールアクセストークン(ghs_)をSDKのgitHubTokenオプションに渡し、useLoggedInUser: falseを指定",
+        "トークンは1時間で期限切れになるため、期限前に新しいトークンを作成してクライアントを再起動"
+      ]
+    },
+    {
+      "id": "billing",
+      "heading": "課金と管理",
+      "priority": "core",
+      "items": [
+        "利用はアプリをインストールした組織に帰属し課金。組織のモデルポリシー・予算・支出制御が適用",
+        "AI使用状況CSVレポートのapp_client_idでアプリ経由の使用量を識別できる",
+        "アプリの一時停止またはアンインストールでアクセスを停止できる"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "組織にインストールしたアプリが対象。個人アカウントとエンタープライズのインストールは不可",
+        "アプリ単位・インストール単位の予算は作成できない"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "インストールアクセストークン",
+      "type": "term",
+      "oneLine": "GitHub Appのインストールから生成する有効期間の短いトークン。1時間で期限切れになる"
+    }
+  ],
+  "qa": [
+    {
+      "q": "プレビューで使っている場合、何か変更は必要ですか",
+      "a": "不要です。記事に、パブリックプレビューを利用中の場合は既存の設定の変更は必要ないと書かれています。"
+    },
+    {
+      "q": "利用料金は誰に請求されますか",
+      "a": "アプリをインストールした組織に帰属し、請求されます。組織のモデルポリシー、予算、支出制御が引き続き適用されます。"
+    },
+    {
+      "q": "アプリごとに予算を設定できますか",
+      "a": "できません。個々のアプリやインストールの予算は作成できず、組織のCopilot予算に対してカウントされます。支出を止めるには「予算上限に達したら使用を停止」を有効にします。"
+    },
+    {
+      "q": "アプリ経由の使用量はどう確認しますか",
+      "a": "AI使用状況レポートをCSVでダウンロードし、organization列に組織がありapp_client_idに値がある行を探します。"
+    },
+    {
+      "q": "問題のあるアプリのアクセスを止めるには",
+      "a": "組織でそのアプリを一時停止するか、アンインストールします。これでインストールからの要求を停止できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Copilot server-to-server authentication is now generally available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/"
+    },
+    "documents": [
+      {
+        "title": "サーバー間認証 - GitHubドキュメント",
+        "url": "https://docs.github.com/ja/copilot/how-tos/copilot-sdk/auth/server-to-server-tokens"
+      },
+      {
+        "title": "組織で使用する Copilot 向けの GitHub Apps を管理する - GitHubドキュメント",
+        "url": "https://docs.github.com/ja/copilot/how-tos/administer-copilot/manage-for-organization/manage-app-copilot-access"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+    "https://docs.github.com/ja/copilot/how-tos/copilot-sdk/auth/server-to-server-tokens",
+    "https://docs.github.com/ja/copilot/how-tos/administer-copilot/manage-for-organization/manage-app-copilot-access"
+  ]
+}
