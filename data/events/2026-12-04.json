@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04T06:08:43.057Z",
+  "latestRun": {
+    "generatedAt": "2026-12-04T06:08:43.057Z",
+    "newEventsCount": 6,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "github-changelog:https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "copilot-whats-new:906b7b11b5fce91cdc92decf906fbe2551c9ebce025a1e8f74e5fe293d24a2f2"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:906b7b11b5fce91cdc92decf906fbe2551c9ebce025a1e8f74e5fe293d24a2f2",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-04T06:08:38.520Z",
+      "publishedAt": "2026-12-04T06:08:38.516Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 8 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 8,
+        "headings": [],
+        "additions": [
+          "DEC.4ImprovementGitHub Copilot server-to-server authentication is now generally availableCopilot",
+          "Copilot",
+          "DEC.4ImprovementPull request Overview updates for comments and reviewsCollaboration Tools",
+          "Collaboration Tools",
+          "DEC.3ReleaseCopilot code review: Dependency vulnerability and license compliance scans×CopilotSupply Chain Security… +1",
+          "×",
+          "Supply Chain Security",
+          "… +1"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T06:08:38.022Z",
+      "publishedAt": "2026-12-04T01:29:34.000Z",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l…\nThe post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T06:08:38.042Z",
+      "publishedAt": "2026-12-04T01:29:34.000Z",
+      "title": "GitHub Copilot server-to-server authentication is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l…\nThe post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T06:08:38.042Z",
+      "publishedAt": "2026-12-04T00:30:02.000Z",
+      "title": "Pull request Overview updates for comments and reviews",
+      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
+      "summary": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page.\nThe post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Collaboration Tools"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T06:08:38.022Z",
+      "publishedAt": "2026-12-03T23:47:58.000Z",
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.\nThe post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T06:08:38.042Z",
+      "publishedAt": "2026-12-03T23:47:58.000Z",
+      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
+      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
+      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change.\nThe post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    }
+  ],
+  "errors": []
+}
