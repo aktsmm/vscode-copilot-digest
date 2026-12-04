@@ -1,17 +1,110 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T10:43:23.924Z",
+  "generatedAt": "2026-12-04T21:33:52.939Z",
   "latestRun": {
-    "generatedAt": "2026-12-04T10:43:23.924Z",
-    "newEventsCount": 2,
+    "generatedAt": "2026-12-04T21:33:52.939Z",
+    "newEventsCount": 5,
     "newEventIds": [
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
-      "copilot-whats-new:532b110347ed660dfa3d6289860f04d2c3c51ac2912064c0588a1da20ae0580c"
+      "github-changelog:https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+      "copilot-whats-new:de3485f1fd7d3fd657660143c8bbc7fcf58483524aecf96d4527a4a37320bcb6",
+      "docs-github-copilot-reference:7fc1a5f5a5abc9edda203db3d34d9d9ed7e7bede0a57fe36c4e7f3aa7dab5933"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:de3485f1fd7d3fd657660143c8bbc7fcf58483524aecf96d4527a4a37320bcb6",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-04T21:33:46.906Z",
+      "publishedAt": "2026-12-04T21:33:46.903Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 4 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 4,
+        "headings": [],
+        "additions": [
+          "DEC.4ReleaseGitHub Copilot in VS Code, November 2026 releasesCopilot",
+          "Copilot",
+          "DEC.4ReleaseRepository code coverage view is now in public previewApplication Security",
+          "Application Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T21:33:45.970Z",
+      "publishedAt": "2026-12-04T20:53:47.000Z",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.\nThe post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T21:33:46.023Z",
+      "publishedAt": "2026-12-04T20:53:47.000Z",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026.\nThe post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T21:33:46.023Z",
+      "publishedAt": "2026-12-04T18:06:45.000Z",
+      "title": "Repository code coverage view is now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "summary": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor…\nThe post Repository code coverage view is now in public preview appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
     {
       "eventId": "copilot-whats-new:532b110347ed660dfa3d6289860f04d2c3c51ac2912064c0588a1da20ae0580c",
       "sourceId": "copilot-whats-new",
@@ -195,6 +288,35 @@
       ],
       "isFutureDated": false,
       "score": 5
+    },
+    {
+      "eventId": "docs-github-copilot-reference:7fc1a5f5a5abc9edda203db3d34d9d9ed7e7bede0a57fe36c4e7f3aa7dab5933",
+      "sourceId": "docs-github-copilot-reference",
+      "sourceName": "GitHub Docs / Copilot reference",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-04T21:33:48.428Z",
+      "publishedAt": "2026-12-04T21:33:48.428Z",
+      "title": "GitHub Docs / Copilot reference changed",
+      "url": "https://docs.github.com/en/copilot/reference",
+      "summary": "Detected 5 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 5,
+        "headings": [],
+        "additions": [
+          "Copilot dashboard metrics",
+          "Copilot AI adoption phases",
+          "Industry comparisons for Copilot usage metrics",
+          "Reconciling Copilot usage metrics across dashboards, APIs, and reports",
+          "Copilot usage metrics API and export fields"
+        ]
+      },
+      "headings": [
+        "Reference for GitHub Copilot"
+      ],
+      "score": 2
     }
   ],
   "errors": []

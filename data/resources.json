@@ -26231,7 +26231,7 @@
     },
     "f9fee1f7dd12b57d28a5ae75d8774812229b18e5cca26cae207ffca97ff79a8e": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.321Z",
+      "checkedAt": "2026-12-04T21:33:53.357Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "fetch_failed",
@@ -26254,7 +26254,7 @@
     },
     "61f68dfc38d7a1df5f53956e3eb7227d670ba5ba4b30fe104488711cfa768637": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.521Z",
+      "checkedAt": "2026-12-04T21:33:53.552Z",
       "inputUrl": "https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air",
       "inputTitle": "GitHub Copilot is now available in JetBrains Air",
       "status": "fetch_failed",
@@ -26297,7 +26297,7 @@
     },
     "2eb529fd24ba1631ff03763d1d55a77c2cc6b3af7828734f652d5d994b32bda9": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.551Z",
+      "checkedAt": "2026-12-04T21:33:53.800Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "fetch_failed",
@@ -26320,7 +26320,7 @@
     },
     "1061686f876284d4abf11f7ebb7dad5fe9c03530200886c61a4fb44f57fc9aec": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.560Z",
+      "checkedAt": "2026-12-04T21:33:53.808Z",
       "inputUrl": "https://github.blog/changelog/2026-11-03-byok-and-enterprise-custom-models-in-the-copilot-usage-api",
       "inputTitle": "BYOK and enterprise custom models in the Copilot usage API",
       "status": "fetch_failed",
@@ -26343,58 +26343,18 @@
     },
     "dc7b5812cfe2a9419b311f1f0922f3752bcc84a465079531ab52f6d9d068a6f0": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:46.215Z",
+      "checkedAt": "2026-12-04T21:33:53.982Z",
       "inputUrl": "https://code.visualstudio.com/updates/",
       "inputTitle": "VS Code Updates changed",
-      "status": "verified",
+      "status": "unconfirmed",
       "source": {
-        "url": "https://code.visualstudio.com/updates/v1_145#release-downloads-heading",
-        "status": "verified",
-        "reason": "Explicit release link for 1.145",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "url": "https://code.visualstudio.com/updates/",
+        "status": "unconfirmed",
+        "reason": "Historical release cannot be identified from explicit links",
+        "checkedAt": "2026-12-02T11:56:02.020Z",
+        "contentHash": "54a90b0ad544d765a5bdccd843c72911121b3569eedd1694d45ff9a444013326"
       },
-      "documents": [
-        {
-          "url": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions",
-          "title": "Run and manage remote agent sessions",
-          "language": "en",
-          "checkedAt": "2026-10-28T18:59:36.472Z",
-          "contentHash": "7d3bc6431e4fd97601c3ebf751ca93ee5832d81bef1b2a42406e2085cf1b5e79",
-          "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#release-downloads-heading",
-          "basis": "Explicit link in original article/feature section",
-          "localization": "not_applicable",
-          "fragmentVerification": "none",
-          "kind": "documentation",
-          "scope": "Current documentation; historical availability remains defined by the original announcement"
-        },
-        {
-          "url": "https://code.visualstudio.com/updates/v1_125#_browse-over-remote-connections-preview",
-          "title": "Visual Studio Code 1.125",
-          "language": "en",
-          "checkedAt": "2026-11-04T13:07:48.818Z",
-          "contentHash": "f4a28826795f31fba648e4bfaaf6738ed4b822e49753b12e55fe305d0c7f5b00",
-          "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#release-downloads-heading",
-          "basis": "Explicit link in original article/feature section",
-          "localization": "not_applicable",
-          "fragmentVerification": "verified",
-          "kind": "release_notes",
-          "scope": "Current documentation; historical availability remains defined by the original announcement"
-        },
-        {
-          "url": "https://code.visualstudio.com/docs/agents/run/canvases",
-          "title": "Use canvases with agents",
-          "language": "en",
-          "checkedAt": "2026-11-04T13:07:48.878Z",
-          "contentHash": "ca08a39f97381017ca6d812dd2036277da98fb35cdc718af97bffa9039963268",
-          "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#release-downloads-heading",
-          "basis": "Explicit link in original article/feature section",
-          "localization": "not_applicable",
-          "fragmentVerification": "none",
-          "kind": "documentation",
-          "scope": "Current documentation; historical availability remains defined by the original announcement"
-        }
-      ],
+      "documents": [],
       "errors": [],
       "research": [
         "Original article explicit links",
@@ -26403,7 +26363,7 @@
     },
     "a3a150e933f6e4029ef56e15db77003409675084a0ae93f6b256c915b16723e5": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:48.929Z",
+      "checkedAt": "2026-12-04T21:33:53.992Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145: Browse over remote agent host connections (Preview)",
       "status": "verified",
@@ -26411,16 +26371,16 @@
         "url": "https://code.visualstudio.com/updates/v1_145#_browse-over-remote-agent-host-connections-preview",
         "status": "verified",
         "reason": "Exact release heading: Browse over remote agent host connections (Preview)",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [
         {
           "url": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions",
           "title": "Run and manage remote agent sessions",
           "language": "en",
-          "checkedAt": "2026-10-28T18:59:36.472Z",
-          "contentHash": "7d3bc6431e4fd97601c3ebf751ca93ee5832d81bef1b2a42406e2085cf1b5e79",
+          "checkedAt": "2026-12-02T11:56:05.331Z",
+          "contentHash": "49b44e005efc888e43f0bdb894d597cc8c60d9380a4b4f864ae80dd490bb73fb",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_browse-over-remote-agent-host-connections-preview",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26432,7 +26392,7 @@
           "url": "https://code.visualstudio.com/updates/v1_125#_browse-over-remote-connections-preview",
           "title": "Visual Studio Code 1.125",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:48.818Z",
+          "checkedAt": "2026-11-27T22:14:23.021Z",
           "contentHash": "f4a28826795f31fba648e4bfaaf6738ed4b822e49753b12e55fe305d0c7f5b00",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_browse-over-remote-agent-host-connections-preview",
           "basis": "Explicit link in original article/feature section",
@@ -26450,7 +26410,7 @@
     },
     "ff57d190064f789995e7315da64c5897b25fe533283ca8e1c3b3b5ea12636dc9": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:48.944Z",
+      "checkedAt": "2026-12-04T21:33:54.003Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145: Remote canvases (Preview)",
       "status": "verified",
@@ -26458,16 +26418,16 @@
         "url": "https://code.visualstudio.com/updates/v1_145#_remote-canvases-preview",
         "status": "verified",
         "reason": "Exact release heading: Remote canvases (Preview)",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [
         {
           "url": "https://code.visualstudio.com/docs/agents/run/canvases",
           "title": "Use canvases with agents",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:48.878Z",
-          "contentHash": "ca08a39f97381017ca6d812dd2036277da98fb35cdc718af97bffa9039963268",
+          "checkedAt": "2026-11-27T22:14:23.230Z",
+          "contentHash": "48dbfac928a32939cd44d5ecd07d652dc310c69bc03c946af057ad170f7242b1",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_remote-canvases-preview",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26484,7 +26444,7 @@
     },
     "fcb21409a9b921b217971cbc826ea0304631892b362f5ae96212f01a476607f6": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:48.957Z",
+      "checkedAt": "2026-12-04T21:33:54.015Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145: Mix and match agent harnesses in one session (Preview)",
       "status": "verified",
@@ -26492,16 +26452,16 @@
         "url": "https://code.visualstudio.com/updates/v1_145#_mix-and-match-agent-harnesses-in-one-session-preview",
         "status": "verified",
         "reason": "Exact release heading: Mix and match agent harnesses in one session (Preview)",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [
         {
           "url": "https://code.visualstudio.com/docs/agents/run/sessions/manage-sessions#_run-multiple-chats-in-a-session",
           "title": "Manage agent sessions in VS Code",
           "language": "en",
-          "checkedAt": "2026-10-28T18:59:38.627Z",
-          "contentHash": "80fea9f00474c0f39fe89dd16c8946e993703d69d32e8fe0284f68c0385f000e",
+          "checkedAt": "2026-12-04T21:33:54.529Z",
+          "contentHash": "d0b5a688e1814874c395fd4334ab20eedaff202683eecd33243746bdc91bb0be",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_mix-and-match-agent-harnesses-in-one-session-preview",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26518,7 +26478,7 @@
     },
     "f6c7065d5844a3112335ac860b0919c0d40ed4f4ab6b2335a5220fbdcba867be": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:48.974Z",
+      "checkedAt": "2026-12-04T21:33:54.603Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145: Cron schedules and custom agents for local automations",
       "status": "verified",
@@ -26526,16 +26486,16 @@
         "url": "https://code.visualstudio.com/updates/v1_145#_cron-schedules-and-custom-agents-for-local-automations",
         "status": "verified",
         "reason": "Exact release heading: Cron schedules and custom agents for local automations",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [
         {
           "url": "https://code.visualstudio.com/docs/agents/run/automations",
           "title": "Create and manage agent automations",
           "language": "en",
-          "checkedAt": "2026-10-28T18:59:15.465Z",
-          "contentHash": "f11c5fc747dc14f14c120395c5fabed7df0c2054274880a76bfc3a8cbb920ac8",
+          "checkedAt": "2026-11-30T17:12:05.709Z",
+          "contentHash": "84fbf4ec7202206b11d7dec3e345889a081ab68675d23a88c37d38d067f4851a",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_cron-schedules-and-custom-agents-for-local-automations",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26552,7 +26512,7 @@
     },
     "cb86cde2ec10a3df0d96fadb2ce90d8c32fde0a9254bacf26be7925aa14faed0": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:48.990Z",
+      "checkedAt": "2026-12-04T21:33:54.617Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145: Pin canvases to sidebar (Experimental)",
       "status": "unconfirmed",
@@ -26560,8 +26520,8 @@
         "url": "https://code.visualstudio.com/updates/v1_145#_pin-canvases-to-sidebar-experimental",
         "status": "verified",
         "reason": "Exact release heading: Pin canvases to sidebar (Experimental)",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [],
       "errors": [],
@@ -26572,7 +26532,7 @@
     },
     "8531a9ce675af8fad18079ffca3fc0fcb4c22c7fcafc0e9d572041797a0a7982": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:49.003Z",
+      "checkedAt": "2026-12-04T21:33:54.630Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145: Copilot harness",
       "status": "verified",
@@ -26580,16 +26540,16 @@
         "url": "https://code.visualstudio.com/updates/v1_145#_copilot-harness",
         "status": "verified",
         "reason": "Exact release heading: Copilot harness",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [
         {
           "url": "https://code.visualstudio.com/docs/agents/run/move-to-copilot",
           "title": "Move from the Local to the Copilot harness",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:49.751Z",
-          "contentHash": "3156d94daa1ba4ffbd6131f96cde767b0912829af1491bac14cc00983d71c6fc",
+          "checkedAt": "2026-12-04T21:33:54.703Z",
+          "contentHash": "4c4c07915878f32a7193f11944fdee629c7786946cdce64ba4ad1a5f375b0029",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_copilot-harness",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26601,8 +26561,8 @@
           "url": "https://code.visualstudio.com/docs/agents/run/agent-harnesses",
           "title": "Choose an agent harness",
           "language": "en",
-          "checkedAt": "2026-10-28T18:59:15.688Z",
-          "contentHash": "938c58f9cb5b9778b2c360c63c26d7775623b93913d66cdbdc6f46279a160a62",
+          "checkedAt": "2026-11-27T22:13:59.304Z",
+          "contentHash": "3e4f0375036574323713fed7cc17b20137dc8eed2c32df966d0012ad87ea7cfb",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_copilot-harness",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26614,8 +26574,8 @@
           "url": "https://code.visualstudio.com/docs/agents/concepts/agent-host",
           "title": "Agent Host architecture",
           "language": "en",
-          "checkedAt": "2026-10-28T18:59:15.280Z",
-          "contentHash": "a983ab47f425fd21bf47a85fb0c21c49f93490cceaf5fc4735394ff6ad1b3e62",
+          "checkedAt": "2026-11-27T22:13:57.967Z",
+          "contentHash": "97f1cb11fe741e120c0d4d049e7bc4bb806f59e462bf35383296641e8011f9a0",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_copilot-harness",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26632,7 +26592,7 @@
     },
     "399a3e830019325da390b54077b1faefcc32945cd575a6bdf3ff0855dbd40380": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:49.802Z",
+      "checkedAt": "2026-12-04T21:33:54.752Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145: Working set improvements (Experimental)",
       "status": "verified",
@@ -26640,16 +26600,16 @@
         "url": "https://code.visualstudio.com/updates/v1_145#_working-set-improvements-experimental",
         "status": "verified",
         "reason": "Exact release heading: Working set improvements (Experimental)",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [
         {
           "url": "https://code.visualstudio.com/docs/agents/run/review-code-edits#_review-pending-edits-with-the-working-set",
           "title": "Review and revert agent changes",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:50.058Z",
-          "contentHash": "ba2b5c51fd95cc2d2154ca48761e6c7bfd69cb6d30b7aaa62def8ef6746145d2",
+          "checkedAt": "2026-12-02T11:56:02.609Z",
+          "contentHash": "c1aa10c7bc4a9fadee1ef5116c2098a70abc813243796fc08586dd2881eddce6",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_working-set-improvements-experimental",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26666,7 +26626,7 @@
     },
     "4374a42d6d24139da5d5fb08b9b015cf64d697ac1866e8a6bc34a2b937685a68": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:50.093Z",
+      "checkedAt": "2026-12-04T21:33:54.761Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145: Improved guidance when required sandboxing is unavailable",
       "status": "verified",
@@ -26674,16 +26634,16 @@
         "url": "https://code.visualstudio.com/updates/v1_145#_improved-guidance-when-required-sandboxing-is-unavailable",
         "status": "verified",
         "reason": "Exact release heading: Improved guidance when required sandboxing is unavailable",
-        "checkedAt": "2026-11-04T13:07:47.668Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [
         {
           "url": "https://code.visualstudio.com/docs/agents/run/agent-sandboxing",
           "title": "Sandbox Copilot agent sessions",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:50.355Z",
-          "contentHash": "19d2da166a5d79909ecb49d35ee72c25088777f71baf17aaaea2ad3ce5b76695",
+          "checkedAt": "2026-12-03T05:21:03.996Z",
+          "contentHash": "d3cf1109627d5d26e1911db5fe1bda605b63a94f1afaa59fa3bc70a1e30cab17",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_improved-guidance-when-required-sandboxing-is-unavailable",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26695,7 +26655,7 @@
           "url": "https://code.visualstudio.com/docs/agents/run/cloud-sandbox-sessions",
           "title": "Run agent sessions in the cloud",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:50.886Z",
+          "checkedAt": "2026-12-04T21:33:55.801Z",
           "contentHash": "de27ff8159f22a7a0c8cb9df083dec38b17f82b00a794d5d3088071278db3e09",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145#_improved-guidance-when-required-sandboxing-is-unavailable",
           "basis": "Explicit link in original article/feature section",
@@ -26713,7 +26673,7 @@
     },
     "eac4dd2230c35c97de4471bd18903fd82864fc466b54447edabd8bf502c3266c": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:07:50.911Z",
+      "checkedAt": "2026-12-04T21:33:57.305Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_109",
       "inputTitle": "VS Code Release Notes 1.109 changed",
       "status": "verified",
@@ -26721,20 +26681,20 @@
         "url": "https://code.visualstudio.com/updates/v1_109#_edit-mode-is-now-hidden-experimental",
         "status": "verified",
         "reason": "Observed changed heading(s): Edit mode is now hidden (Experimental); Agent session management; Agent customization; Agent extensibility; Agent optimizations; Agent security and trust",
-        "checkedAt": "2026-11-04T13:07:51.617Z",
-        "contentHash": "9175441fbd05b250660e4637869af16764337b35c900c52a780540bd677a07af"
+        "checkedAt": "2026-12-02T11:56:05.132Z",
+        "contentHash": "2210e43971d5611cc16552f32b8e7ac382156bb36bf712b7b7d6f04bbdb9c03a"
       },
       "documents": [
         {
-          "url": "https://code.visualstudio.com/docs/agents/overview",
-          "title": "Build with AI in VS Code",
+          "url": "https://code.visualstudio.com/docs/agents/concepts/agents#_agent-harnesses-and-execution-environments",
+          "title": "Understand AI agents",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:51.852Z",
-          "contentHash": "8c6257901ebcb895b9f85114f0610322f091ff57f578f761789fc82b0508685f",
+          "checkedAt": "2026-12-04T21:33:57.428Z",
+          "contentHash": "2c07a8d75ff5a3f00f328022d21d0ac7393476b97ecd27b6125454e89d541a58",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_109#_edit-mode-is-now-hidden-experimental",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
-          "fragmentVerification": "Original anchor no longer exists; verified document body used: #_types-of-agents",
+          "fragmentVerification": "verified",
           "kind": "documentation",
           "scope": "Current documentation; historical availability remains defined by the original announcement"
         },
@@ -26742,8 +26702,8 @@
           "url": "https://code.visualstudio.com/docs/agents/run/subagents",
           "title": "Use subagents in Visual Studio Code",
           "language": "en",
-          "checkedAt": "2026-11-04T13:08:01.309Z",
-          "contentHash": "98e68163cbddd03b70690cb69a7aec827ffdcb7939861f5b6cc9faaa837c72c1",
+          "checkedAt": "2026-12-04T21:33:57.648Z",
+          "contentHash": "51013cebf5cc04b0c0b14640b699623e3d076622e93df674cb49e2f7e83f1462",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_109#_edit-mode-is-now-hidden-experimental",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26755,8 +26715,8 @@
           "url": "https://code.visualstudio.com/docs/agents/run/agent-harnesses",
           "title": "Choose an agent harness",
           "language": "en",
-          "checkedAt": "2026-11-04T13:08:01.811Z",
-          "contentHash": "0192d2b375d1291712b613bd735d14440591d5ae6cc483839353c17c2981ca9c",
+          "checkedAt": "2026-12-04T21:33:57.917Z",
+          "contentHash": "3e4f0375036574323713fed7cc17b20137dc8eed2c32df966d0012ad87ea7cfb",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_109#_edit-mode-is-now-hidden-experimental",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26773,24 +26733,24 @@
     },
     "5dde4ad47ab0bde3aad7095ad207d7e6367b4dbb8b3d578c2c32b05270c5f91b": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:08:01.846Z",
+      "checkedAt": "2026-12-04T21:33:57.943Z",
       "inputUrl": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions",
       "inputTitle": "VS Code Docs / Remote agent sessions changed",
       "status": "verified",
       "source": {
         "url": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions#_run-a-session-in-a-remote-dev-container",
         "status": "verified",
-        "reason": "Observed changed heading(s): Run a session in a remote Dev Container; Run a session in a remote Dev Container; Preview a remote web app",
-        "checkedAt": "2026-11-04T13:08:03.025Z",
-        "contentHash": "6588a02c16be72c1cf206b7a0a0d55c2366c8d685dca9ced5bc2608b9318af64"
+        "reason": "Observed changed heading(s): Run a session in a remote Dev Container; Preview a remote web app",
+        "checkedAt": "2026-12-02T11:56:05.331Z",
+        "contentHash": "49b44e005efc888e43f0bdb894d597cc8c60d9380a4b4f864ae80dd490bb73fb"
       },
       "documents": [
         {
-          "url": "https://code.visualstudio.com/docs/debugtest/integrated-browser#_browse-through-a-remote-agent-host",
+          "url": "https://code.visualstudio.com/docs/debugtest/integrated-browser#_open-remote-html-files",
           "title": "Integrated browser",
           "language": "en",
-          "checkedAt": "2026-11-04T13:08:04.306Z",
-          "contentHash": "ac2632e27252dcf915bfb894080f74061b9b64165f3790ef860b8df016411335",
+          "checkedAt": "2026-12-04T21:33:58.061Z",
+          "contentHash": "171278a03ef8d91ed0cd97d9e0d86c988dcff4e4b79a51a1d2aaccdaabf2b54a",
           "discoveryUrl": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions#_run-a-session-in-a-remote-dev-container",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26799,24 +26759,11 @@
           "scope": "Current documentation; historical availability remains defined by the original announcement"
         },
         {
-          "url": "https://code.visualstudio.com/docs/devcontainers/create-dev-container",
-          "title": "Create a Dev Container",
+          "url": "https://code.visualstudio.com/docs/agents/run/dev-containers#_use-your-projects-dev-container",
+          "title": "Work with agents in Dev Containers",
           "language": "en",
-          "checkedAt": "2026-11-04T13:08:05.220Z",
-          "contentHash": "0c9a0ab22cef411331b2ad6aef194fbd03ce0bb113f7d6a2938304c53f373732",
-          "discoveryUrl": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions#_run-a-session-in-a-remote-dev-container",
-          "basis": "Explicit link in original article/feature section",
-          "localization": "not_applicable",
-          "fragmentVerification": "none",
-          "kind": "documentation",
-          "scope": "Current documentation; historical availability remains defined by the original announcement"
-        },
-        {
-          "url": "https://code.visualstudio.com/docs/agents/run/agents-window#_run-a-session-in-a-dev-container",
-          "title": "Use the Agents window",
-          "language": "en",
-          "checkedAt": "2026-10-28T18:59:38.930Z",
-          "contentHash": "d925f45c71d211ff2de6ac56d235e8555c7d60e197997e230539011f32e65b7c",
+          "checkedAt": "2026-12-02T11:56:02.542Z",
+          "contentHash": "f5058e0555d019fc90589635008973e6c806cd777a77c7786b33d35ca3a04fa9",
           "discoveryUrl": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions#_run-a-session-in-a-remote-dev-container",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26833,7 +26780,7 @@
     },
     "276e8472c466ec65a824112498e8174ad0129d68dd7ad01e3b49ac85ef241c69": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:08:05.252Z",
+      "checkedAt": "2026-12-04T21:33:58.109Z",
       "inputUrl": "https://code.visualstudio.com/docs/agents/run/automations",
       "inputTitle": "VS Code Docs / Agent automations changed",
       "status": "unconfirmed",
@@ -26841,8 +26788,8 @@
         "url": "https://code.visualstudio.com/docs/agents/run/automations#_use-a-cron-schedule",
         "status": "verified",
         "reason": "Observed changed heading(s): Use a cron schedule",
-        "checkedAt": "2026-11-04T13:08:05.296Z",
-        "contentHash": "9e4899b1079e946e4e26cb8edd6e7321337d73d9a803f81c0b4f8de6139f2adc"
+        "checkedAt": "2026-11-30T17:12:05.709Z",
+        "contentHash": "84fbf4ec7202206b11d7dec3e345889a081ab68675d23a88c37d38d067f4851a"
       },
       "documents": [],
       "errors": [],
@@ -26853,7 +26800,7 @@
     },
     "fcb17be92f808586baadca40e332ea1272d73c2848b74c1449f00005e71923b7": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:08:05.362Z",
+      "checkedAt": "2026-12-04T21:33:58.120Z",
       "inputUrl": "https://code.visualstudio.com/docs/agents/run/agents-window",
       "inputTitle": "VS Code Docs / Agents window changed",
       "status": "unconfirmed",
@@ -26861,8 +26808,8 @@
         "url": "https://code.visualstudio.com/docs/agents/run/agents-window",
         "status": "unconfirmed",
         "reason": "Historical changed feature not identifiable in current page",
-        "checkedAt": "2026-11-04T13:08:05.515Z",
-        "contentHash": "618ab14ab1854e6f8d1068a1e6f06cf1b6f8f43d6ac4efb5884a56c1c8fa85ee"
+        "checkedAt": "2026-12-02T11:56:06.532Z",
+        "contentHash": "a406ff9f6beba3e55019e98feb8a08354f6141d31788a8ea1417251e92421ce6"
       },
       "documents": [],
       "errors": [],
@@ -26873,18 +26820,58 @@
     },
     "6827f9935396f6438021f31e44d63cb5fdc835863728abc4f9fc1375bedd56bc": {
       "version": 6,
-      "checkedAt": "2026-11-04T13:08:08.073Z",
+      "checkedAt": "2026-12-04T21:33:55.825Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_146",
       "inputTitle": "Visual Studio Code 1.146 (Insiders)",
-      "status": "unconfirmed",
+      "status": "verified",
       "source": {
         "url": "https://code.visualstudio.com/updates/v1_146",
         "status": "verified",
         "reason": "Fetched original article",
-        "checkedAt": "2026-11-04T13:08:08.120Z",
-        "contentHash": "e7da16c12ae2d8d467a80200efe4548c791257c52d2ba13688dd5e3693ae17c0"
+        "checkedAt": "2026-12-04T21:33:56.047Z",
+        "contentHash": "d542901cd05a7016f88c8c71c9abf3801ac774a22da78765e80a0799f3d7815a"
       },
-      "documents": [],
+      "documents": [
+        {
+          "url": "https://code.visualstudio.com/updates/v1_143#_copilot-harness-as-the-default",
+          "title": "Visual Studio Code 1.143",
+          "language": "en",
+          "checkedAt": "2026-12-04T21:33:57.129Z",
+          "contentHash": "0057961d743fde4514b40956062f2825a159f2101eded33c24b27b0f64973025",
+          "discoveryUrl": "https://code.visualstudio.com/updates/v1_146",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "not_applicable",
+          "fragmentVerification": "verified",
+          "kind": "release_notes",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        },
+        {
+          "url": "https://code.visualstudio.com/docs/agents/concepts/agent-host",
+          "title": "Agent Host architecture",
+          "language": "en",
+          "checkedAt": "2026-11-27T22:13:57.967Z",
+          "contentHash": "97f1cb11fe741e120c0d4d049e7bc4bb806f59e462bf35383296641e8011f9a0",
+          "discoveryUrl": "https://code.visualstudio.com/updates/v1_146",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "not_applicable",
+          "fragmentVerification": "none",
+          "kind": "documentation",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        },
+        {
+          "url": "https://code.visualstudio.com/docs/enterprise/manage-ai-settings#_keep-local-harness-as-default",
+          "title": "Manage AI settings in enterprise environments",
+          "language": "en",
+          "checkedAt": "2026-12-04T21:33:57.240Z",
+          "contentHash": "e6caaada74719fac91ae8d6bf15ebb06fdc28dd63da03ea68550348658144fb5",
+          "discoveryUrl": "https://code.visualstudio.com/updates/v1_146",
+          "basis": "Explicit link in original article/feature section",
+          "localization": "not_applicable",
+          "fragmentVerification": "verified",
+          "kind": "documentation",
+          "scope": "Current documentation; historical availability remains defined by the original announcement"
+        }
+      ],
       "errors": [],
       "research": [
         "Original article explicit links",
@@ -26893,19 +26880,22 @@
     },
     "828f2064bf73b4b1c986b3137a09e8d2ddf1a2630b960b85f1e43ea64e954b15": {
       "version": 6,
-      "checkedAt": "2026-11-04T20:29:45.568Z",
+      "checkedAt": "2026-12-04T21:33:53.582Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
-      "status": "unconfirmed",
+      "status": "fetch_failed",
       "source": {
-        "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/",
-        "status": "verified",
-        "reason": "Snapshot observation, not a standalone feature: Nov.04 Release; explicit article: GitHub Copilot is now available in Xcode’s coding assistant",
-        "checkedAt": "2026-11-04T20:29:45.825Z",
-        "contentHash": "e8f3e4f7c15068aa873663695969685937e76cfe579c2d9fb2a0439afa838ea6"
+        "url": "https://github.com/features/copilot/whats-new",
+        "status": "fetch_failed",
+        "reason": "Unapproved redirect from https://github.blog/changelog/?label=copilot"
       },
       "documents": [],
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://github.com/features/copilot/whats-new",
+          "message": "Unapproved redirect from https://github.blog/changelog/?label=copilot"
+        }
+      ],
       "research": [
         "Original article explicit links",
         "Feature-matched official documentation indexes"
@@ -26913,19 +26903,22 @@
     },
     "9381d75adcba02b9c19b31136dd1402c6f0caff10af4189843477abb6e24abf4": {
       "version": 6,
-      "checkedAt": "2026-11-04T20:29:45.875Z",
+      "checkedAt": "2026-12-04T21:33:53.597Z",
       "inputUrl": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant",
       "inputTitle": "GitHub Copilot is now available in Xcode&#8217;s coding assistant",
-      "status": "unconfirmed",
+      "status": "fetch_failed",
       "source": {
-        "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/",
-        "status": "verified",
-        "reason": "Fetched original article",
-        "checkedAt": "2026-11-04T20:29:45.825Z",
-        "contentHash": "e8f3e4f7c15068aa873663695969685937e76cfe579c2d9fb2a0439afa838ea6"
+        "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant",
+        "status": "fetch_failed",
+        "reason": "Unapproved redirect from https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant"
       },
       "documents": [],
-      "errors": [],
+      "errors": [
+        {
+          "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant",
+          "message": "Unapproved redirect from https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant"
+        }
+      ],
       "research": [
         "Original article explicit links",
         "Feature-matched official documentation indexes"
@@ -26933,7 +26926,7 @@
     },
     "ae92ab3e7feeb961a2eecdcdcac869a3b0a33f33478dd87b8c322eeac43f42c0": {
       "version": 6,
-      "checkedAt": "2026-11-04T20:29:45.889Z",
+      "checkedAt": "2026-12-04T21:33:53.784Z",
       "inputUrl": "https://code.visualstudio.com/updates/v1_145",
       "inputTitle": "Visual Studio Code 1.145",
       "status": "verified",
@@ -26941,16 +26934,16 @@
         "url": "https://code.visualstudio.com/updates/v1_145",
         "status": "verified",
         "reason": "Fetched original article",
-        "checkedAt": "2026-11-04T20:29:46.020Z",
-        "contentHash": "6b713ec46816c847295e4f62b9493324ca551a39e480d81aacb63177969d8968"
+        "checkedAt": "2026-11-27T22:14:22.823Z",
+        "contentHash": "9dc4eb9720915f31b8be83ce6cdd01c6706852ada874e47f0018e56e76f25704"
       },
       "documents": [
         {
           "url": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions",
           "title": "Run and manage remote agent sessions",
           "language": "en",
-          "checkedAt": "2026-11-04T13:08:03.025Z",
-          "contentHash": "6588a02c16be72c1cf206b7a0a0d55c2366c8d685dca9ced5bc2608b9318af64",
+          "checkedAt": "2026-12-02T11:56:05.331Z",
+          "contentHash": "49b44e005efc888e43f0bdb894d597cc8c60d9380a4b4f864ae80dd490bb73fb",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -26962,7 +26955,7 @@
           "url": "https://code.visualstudio.com/updates/v1_125#_browse-over-remote-connections-preview",
           "title": "Visual Studio Code 1.125",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:48.818Z",
+          "checkedAt": "2026-11-27T22:14:23.021Z",
           "contentHash": "f4a28826795f31fba648e4bfaaf6738ed4b822e49753b12e55fe305d0c7f5b00",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145",
           "basis": "Explicit link in original article/feature section",
@@ -26975,8 +26968,8 @@
           "url": "https://code.visualstudio.com/docs/agents/run/canvases",
           "title": "Use canvases with agents",
           "language": "en",
-          "checkedAt": "2026-11-04T13:07:48.878Z",
-          "contentHash": "ca08a39f97381017ca6d812dd2036277da98fb35cdc718af97bffa9039963268",
+          "checkedAt": "2026-11-27T22:14:23.230Z",
+          "contentHash": "48dbfac928a32939cd44d5ecd07d652dc310c69bc03c946af057ad170f7242b1",
           "discoveryUrl": "https://code.visualstudio.com/updates/v1_145",
           "basis": "Explicit link in original article/feature section",
           "localization": "not_applicable",
@@ -30959,7 +30952,7 @@
     },
     "38a9cb0a0b4a82253bc8a8c45a6a3b04fa92955816632a6610b71c4298e14c1f": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.797Z",
+      "checkedAt": "2026-12-04T21:33:58.181Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "fetch_failed",
@@ -30982,7 +30975,7 @@
     },
     "2d0821ab4ed9e4917af5da55ff90a59d9a0e8d8078aa988c6cbea8588e76a485": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.804Z",
+      "checkedAt": "2026-12-04T21:33:58.189Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview/",
       "inputTitle": "Targeted organization model rules are closing down",
       "status": "fetch_failed",
@@ -31005,7 +30998,7 @@
     },
     "16a567ac550aab9f840d0e385e16504d334db29f174cdb7328f80c7b1e78b27c": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.812Z",
+      "checkedAt": "2026-12-04T21:33:58.197Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/",
       "inputTitle": "Upcoming GitHub platform limits protect the customer experience",
       "status": "fetch_failed",
@@ -31028,7 +31021,7 @@
     },
     "2a3e674e885411a440b1c3283b2174834cdcf9d9a4e0e58f0b4db7012035b902": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.819Z",
+      "checkedAt": "2026-12-04T21:33:58.215Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-01-a-rebuilt-command-palette-is-now-generally-available/",
       "inputTitle": "The GitHub command palette, rebuilt",
       "status": "fetch_failed",
@@ -31085,7 +31078,7 @@
     },
     "d7330ad917629423c12d5ad8433d29b0a837f4e137a9a2c0a086db2e3bc2c7c6": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.826Z",
+      "checkedAt": "2026-12-04T21:33:58.223Z",
       "inputUrl": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/",
       "inputTitle": "Deprecating redirect URI fragments for OAuth and GitHub Apps",
       "status": "fetch_failed",
@@ -31108,7 +31101,7 @@
     },
     "fb6b32103a2d9b2b445fa0e9bfb20b64637aef591e7a4076565400445aed5a6e": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.833Z",
+      "checkedAt": "2026-12-04T21:33:58.228Z",
       "inputUrl": "https://blog.github.com/changelog/2026-11-30-github-code-quality-enablement-and-disablement-fixes/",
       "inputTitle": "GitHub Code Quality enablement and disablement fixes",
       "status": "fetch_failed",
@@ -31131,7 +31124,7 @@
     },
     "a5eafd5de7ed569537290cf9ef0b76850f0d82845bdb17372a41b2aaab01c046": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.840Z",
+      "checkedAt": "2026-12-04T21:33:58.236Z",
       "inputUrl": "https://blog.github.com/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/",
       "inputTitle": "npm batch approval releases for staged packages",
       "status": "fetch_failed",
@@ -31154,7 +31147,7 @@
     },
     "ac6fa45679c44b1950f500eeef65a3b4cb5bcb8a866eb2d566a71128d759ab4f": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.848Z",
+      "checkedAt": "2026-12-04T21:33:58.244Z",
       "inputUrl": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "inputTitle": "More agents, fewer blind spots: Inside GitHub Copilot code review",
       "status": "fetch_failed",
@@ -31177,7 +31170,7 @@
     },
     "571053d68099f3eaad99db4a0c7f940558ea5b470499803a470b080daf70d1cb": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.855Z",
+      "checkedAt": "2026-12-04T21:33:58.250Z",
       "inputUrl": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "inputTitle": "Private vulnerability reporting is reshaping open source security on GitHub",
       "status": "fetch_failed",
@@ -31200,7 +31193,7 @@
     },
     "eefe923f8b40f154b8dc0028b6adf853132f4af733b20515e22a2ff6af9a4563": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.863Z",
+      "checkedAt": "2026-12-04T21:33:58.258Z",
       "inputUrl": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai/",
       "inputTitle": "Art of play in the age of AI",
       "status": "fetch_failed",
@@ -31223,7 +31216,7 @@
     },
     "8b07acc0a855c3faf03cae07d1630e211dc502237fb4ca33d140d5a20bc96a2f": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.870Z",
+      "checkedAt": "2026-12-04T21:33:58.266Z",
       "inputUrl": "https://blog.github.com/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
       "inputTitle": "How to choose the next safe step in application modernization",
       "status": "fetch_failed",
@@ -31246,7 +31239,7 @@
     },
     "296c10bcbebbb77f393fe073183407af9e0bf12a137a825998a1da3052008bf0": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.876Z",
+      "checkedAt": "2026-12-04T21:33:58.283Z",
       "inputUrl": "https://blog.github.com/changelog/2026-11-24-more-predictable-notifications-on-github-com/",
       "inputTitle": "More predictable notifications on GitHub.com",
       "status": "fetch_failed",
@@ -31269,7 +31262,7 @@
     },
     "e0a27d1aef30e9a0e308fb9a005813bafb5dba72389a607595ccf2dd9ef6db17": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.884Z",
+      "checkedAt": "2026-12-04T21:33:58.291Z",
       "inputUrl": "https://blog.github.com/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
       "inputTitle": "These are the gifts developers will actually want",
       "status": "fetch_failed",
@@ -31292,7 +31285,7 @@
     },
     "176275be7253ea59bccb40b194ccbdad92f836e4285980324fff9e6ed6fa8da9": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.891Z",
+      "checkedAt": "2026-12-04T21:33:58.298Z",
       "inputUrl": "https://blog.github.com/open-source/maintainers/the-best-things-in-open-source-are-built-together/",
       "inputTitle": "The best things in open source are built together",
       "status": "fetch_failed",
@@ -31315,7 +31308,7 @@
     },
     "162e11656fdc44349d7a18b87d531ed36c43b9ec7535de926c3a5268ff75d66d": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.899Z",
+      "checkedAt": "2026-12-04T21:33:58.306Z",
       "inputUrl": "https://blog.github.com/open-source/maintainers/maintainers-dont-need-more-ai-bug-reports-they-need-fixes/",
       "inputTitle": "Maintainers don’t need more AI bug reports. They need fixes.",
       "status": "fetch_failed",
@@ -31338,7 +31331,7 @@
     },
     "90942cf0433c9b34aa2403c94c541f45cf72a2c790893017179b0a2719a225e4": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.907Z",
+      "checkedAt": "2026-12-04T21:33:58.314Z",
       "inputUrl": "https://blog.github.com/engineering/engineering-principles/building-the-agent-host-protocol-for-sessions-that-continue-across-devices/",
       "inputTitle": "Building the Agent Host Protocol for sessions that continue across devices",
       "status": "fetch_failed",
@@ -31361,7 +31354,7 @@
     },
     "b5d5823f8bfe2a83c769054f3aadb0e488686615b66b8a1996aa11d90f13be82": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.913Z",
+      "checkedAt": "2026-12-04T21:33:58.322Z",
       "inputUrl": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2026/",
       "inputTitle": "GitHub availability report: October 2026",
       "status": "fetch_failed",
@@ -31384,7 +31377,7 @@
     },
     "7a03244f9dd25367956c7cec6ee28bf4f996830871acd8835f52926e7ba1a682": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.921Z",
+      "checkedAt": "2026-12-04T21:33:58.330Z",
       "inputUrl": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills/",
       "inputTitle": "Build once, run on any agent: A practical guide to agent skills",
       "status": "fetch_failed",
@@ -31407,7 +31400,7 @@
     },
     "c8c5f0a881dc8269f270a944bb393404892bb0e12b7bd0336edd0fb9b1b1e026": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.745Z",
+      "checkedAt": "2026-12-04T21:33:58.129Z",
       "inputUrl": "https://blog.github.com/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/",
       "inputTitle": "Copilot code review billing will default to the organization",
       "status": "fetch_failed",
@@ -31430,7 +31423,7 @@
     },
     "1768f1f04c4a7519704d20fb9e7b9b8d6b54eec95374a7cb92e578cc9026eb87": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.753Z",
+      "checkedAt": "2026-12-04T21:33:58.137Z",
       "inputUrl": "https://blog.github.com/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026/",
       "inputTitle": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
       "status": "fetch_failed",
@@ -31453,7 +31446,7 @@
     },
     "acf54d739cab7e83100371d274fa3da00f4bdf94b7e0b67568d75c0bb2911e60": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.760Z",
+      "checkedAt": "2026-12-04T21:33:58.143Z",
       "inputUrl": "https://blog.github.com/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains/",
       "inputTitle": "Automation and more in GitHub Copilot for JetBrains",
       "status": "fetch_failed",
@@ -31872,7 +31865,7 @@
     },
     "9243c0283dec31220d96bf11db30df1d3c2363c208fd564db4443b3c2d6c03dc": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.766Z",
+      "checkedAt": "2026-12-04T21:33:58.151Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "fetch_failed",
@@ -31895,7 +31888,7 @@
     },
     "3863d4dd4f93bc66663b0d9c239356828428182ff9b294ac39ad57a4c265c36a": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.774Z",
+      "checkedAt": "2026-12-04T21:33:58.159Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
       "inputTitle": "Billing usage report API limited to the past 24 months",
       "status": "fetch_failed",
@@ -31918,7 +31911,7 @@
     },
     "c882eae0499fa829acd94c234815562da1d840af804f63ba479419382c8a5e29": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.782Z",
+      "checkedAt": "2026-12-04T21:33:58.167Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-02-usage-reports-now-include-a-user-id-column/",
       "inputTitle": "Usage reports now include a user ID column",
       "status": "fetch_failed",
@@ -31941,7 +31934,7 @@
     },
     "df3efcd5a446e07fc39309b156aecf897b1ce039f4456470328c4f7fd768d0cd": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.790Z",
+      "checkedAt": "2026-12-04T21:33:58.175Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
       "inputTitle": "pull_request_target enforcement begins December 2",
       "status": "fetch_failed",
@@ -31964,7 +31957,7 @@
     },
     "0f59a442ff157f88125c48d5db7e6d312042487e2752123834691c282bb04121": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.965Z",
+      "checkedAt": "2026-12-04T21:33:58.371Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "fetch_failed",
@@ -31987,7 +31980,7 @@
     },
     "f6c9c135594e537facf8d680b9547e80e2d104a778a9c41d8b9bf774956b16a5": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.973Z",
+      "checkedAt": "2026-12-04T21:33:58.378Z",
       "inputUrl": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
       "inputTitle": "How do you build securely when AI is writing more of the code?",
       "status": "fetch_failed",
@@ -32010,7 +32003,7 @@
     },
     "ced2fab7932d7b6c5e4e4d2882ee0a88374d6122e4a55d5e19aa188c451714ec": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.987Z",
+      "checkedAt": "2026-12-04T21:33:58.387Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
       "inputTitle": "Per-model token breakdown in the AI usage REST API",
       "status": "fetch_failed",
@@ -32093,7 +32086,7 @@
     },
     "b63ffe8c33ede3d58435289149d174581add6c41567173860c86a9490929a35b": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.934Z",
+      "checkedAt": "2026-12-04T21:33:58.340Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "fetch_failed",
@@ -32116,7 +32109,7 @@
     },
     "161c8939d09166cf673fc5857bb0a7f28ce9404657d1bb128bba1d981882cfeb": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.943Z",
+      "checkedAt": "2026-12-04T21:33:58.348Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
       "inputTitle": "Focused issue timeline in public preview",
       "status": "fetch_failed",
@@ -32139,7 +32132,7 @@
     },
     "d39f1e4a93762d21627f5a7d77c13ee61eceee9127fceddf5d4c64482c9d4e76": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.952Z",
+      "checkedAt": "2026-12-04T21:33:58.355Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
       "inputTitle": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
       "status": "fetch_failed",
@@ -32162,7 +32155,7 @@
     },
     "9ba7372ca3b114d486700aab1b758700e5bbd2b21732d3f205b5809467f091ac": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.957Z",
+      "checkedAt": "2026-12-04T21:33:58.363Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
       "inputTitle": "SHA-256 Git repositories are now in public preview",
       "status": "fetch_failed",
@@ -32185,7 +32178,7 @@
     },
     "fa98c3fdff17fdf1e37d7d2f169a2fdf1137f668fd4d544eef73da6d61ac4e66": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:25.008Z",
+      "checkedAt": "2026-12-04T21:33:58.433Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "fetch_failed",
@@ -32208,7 +32201,7 @@
     },
     "0fd64b658bdab88a2eec2b3cdcb0ef6481a2c4a5a6473dbb430fb1879467469f": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:25.016Z",
+      "checkedAt": "2026-12-04T21:33:58.441Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
       "inputTitle": "GitHub Copilot server-to-server authentication is now generally available",
       "status": "fetch_failed",
@@ -32231,7 +32224,7 @@
     },
     "11dccb9db2402b0700e5097970b5c6731542504675d71f010715ad6a2162c8db": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:25.022Z",
+      "checkedAt": "2026-12-04T21:33:58.449Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
       "inputTitle": "Pull request Overview updates for comments and reviews",
       "status": "fetch_failed",
@@ -32254,7 +32247,7 @@
     },
     "15d4e55dd28ba557dc03b52331223d037421d0086a0088b333b4395b4557f661": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:25.030Z",
+      "checkedAt": "2026-12-04T21:33:58.455Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
       "inputTitle": "Copilot code review: Dependency vulnerability and license compliance scans",
       "status": "fetch_failed",
@@ -32277,7 +32270,7 @@
     },
     "4666eeb50f9fdc2140b0e6c9d8c1ef683b52dc99f22e1fa56ea119c1db0d8455": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:24.995Z",
+      "checkedAt": "2026-12-04T21:33:58.417Z",
       "inputUrl": "https://github.com/features/copilot/whats-new",
       "inputTitle": "GitHub Copilot What's New changed",
       "status": "fetch_failed",
@@ -32300,7 +32293,7 @@
     },
     "e4bcbf56655390136da6d6943d4ac3e70773390570d01bdf5b59bb2f4a2446a1": {
       "version": 6,
-      "checkedAt": "2026-12-04T10:43:25.000Z",
+      "checkedAt": "2026-12-04T21:33:58.425Z",
       "inputUrl": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
       "inputTitle": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
       "status": "fetch_failed",
@@ -32316,6 +32309,95 @@
           "message": "Unsupported resource host: https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/"
         }
       ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "126052d2c4ec158437197a2dfb3bca8757f8909c1e88a0910c163a8042f3acbc": {
+      "version": 6,
+      "checkedAt": "2026-12-04T21:33:58.395Z",
+      "inputUrl": "https://github.com/features/copilot/whats-new",
+      "inputTitle": "GitHub Copilot What's New changed",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://github.com/features/copilot/whats-new",
+        "status": "fetch_failed",
+        "reason": "Unapproved redirect from https://github.blog/changelog/?label=copilot"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://github.com/features/copilot/whats-new",
+          "message": "Unapproved redirect from https://github.blog/changelog/?label=copilot"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "12c483cb1639eb6056de802e336945c6dacb0d14024337ca3b90e7c9e3ff57a8": {
+      "version": 6,
+      "checkedAt": "2026-12-04T21:33:58.403Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "inputTitle": "GitHub Copilot in VS Code, November 2026 releases",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "7729d6905b664b0544817467f62a778ed4541c7017db57aa4221a6ad8c81ccef": {
+      "version": 6,
+      "checkedAt": "2026-12-04T21:33:58.411Z",
+      "inputUrl": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "inputTitle": "Repository code coverage view is now in public preview",
+      "status": "fetch_failed",
+      "source": {
+        "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+        "status": "fetch_failed",
+        "reason": "Unsupported resource host: https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
+      },
+      "documents": [],
+      "errors": [
+        {
+          "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+          "message": "Unsupported resource host: https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
+        }
+      ],
+      "research": [
+        "Original article explicit links",
+        "Feature-matched official documentation indexes"
+      ]
+    },
+    "560ec70e62f35d2e2a90a22fb804b2614f4b9caa126da050e09cbba6082230b5": {
+      "version": 6,
+      "checkedAt": "2026-12-04T21:33:58.463Z",
+      "inputUrl": "https://docs.github.com/en/copilot/reference",
+      "inputTitle": "GitHub Docs / Copilot reference changed",
+      "status": "unconfirmed",
+      "source": {
+        "url": "https://docs.github.com/en/copilot/reference",
+        "status": "unconfirmed",
+        "reason": "Historical changed feature not identifiable in current page",
+        "checkedAt": "2026-12-04T21:33:58.529Z",
+        "contentHash": "bbb9c009ee268dfe6056429471fc51463c7eadcb130111b5648c6d926a3638da"
+      },
+      "documents": [],
+      "errors": [],
       "research": [
         "Original article explicit links",
         "Feature-matched official documentation indexes"
