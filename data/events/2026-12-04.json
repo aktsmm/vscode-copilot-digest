@@ -1,21 +1,71 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T06:08:43.057Z",
+  "generatedAt": "2026-12-04T10:43:23.924Z",
   "latestRun": {
-    "generatedAt": "2026-12-04T06:08:43.057Z",
-    "newEventsCount": 6,
+    "generatedAt": "2026-12-04T10:43:23.924Z",
+    "newEventsCount": 2,
     "newEventIds": [
-      "github-changelog:https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "github-changelog:https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "copilot-whats-new:906b7b11b5fce91cdc92decf906fbe2551c9ebce025a1e8f74e5fe293d24a2f2"
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "copilot-whats-new:532b110347ed660dfa3d6289860f04d2c3c51ac2912064c0588a1da20ae0580c"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:532b110347ed660dfa3d6289860f04d2c3c51ac2912064c0588a1da20ae0580c",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-04T10:43:22.385Z",
+      "publishedAt": "2026-12-04T10:43:22.381Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.4ImprovementCodeQL 2.27.5/6 improves precision and updates bundled JDKApplication Security",
+          "Application Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-04T10:43:21.380Z",
+      "publishedAt": "2026-12-04T09:57:29.000Z",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "summary": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec…\nThe post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
     {
       "eventId": "copilot-whats-new:906b7b11b5fce91cdc92decf906fbe2551c9ebce025a1e8f74e5fe293d24a2f2",
       "sourceId": "copilot-whats-new",
