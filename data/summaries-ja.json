@@ -5076,5 +5076,38 @@
       "Inboxはsessions.list.inboxEnabled、チャットウィンドウはsessions.chatWindows.enabledで有効化",
       "sudo -Aやsshなどのパスワード入力はチャットで受け付け、可能な場合モデルには渡らない"
     ]
+  },
+  "7f08f357c5049ee7": {
+    "title": "Copilot利用状況APIにユーザー別のPR指標が追加",
+    "summary": "Copilot usage metrics APIのユーザー単位の1日・28日レポートに、pull_requestsオブジェクトが加わった。ユーザーごとに作成・レビュー・マージしたPR数と、そのうちCopilot cloud agentやCopilot code reviewが関与した数を取得できる。",
+    "why": "組織・Enterpriseの管理者は、ユーザーやチーム別にPRの処理量とCopilot活用度を1回のAPI取得で比較できる。",
+    "points": [
+      "total_created_by_copilotはCopilot cloud agentが作成したPR数",
+      "total_reviewed_by_copilotはCopilot code reviewのレビュー対象PR数",
+      "Copilotを使った日のユーザーのみ掲載され、合計は集計値より少ないことがある",
+      "利用にはCopilot usage metricsポリシーの有効化と閲覧権限が必要"
+    ]
+  },
+  "81b94c6f2c809c9e": {
+    "title": "請求先連絡先メールの検証機能が利用可能に",
+    "summary": "組織とEnterpriseアカウントで、請求先連絡先メールアドレスの検証ができるようになった。未検証の連絡先にはUnverifiedバッジが付くが、請求メールは検証状態にかかわらず届く。以前は他社のアドレスを請求先に登録でき、なりすましの懸念があった。",
+    "why": "組織・Enterpriseの管理者は、請求先連絡先ページで未検証の連絡先を確認し、検証メールを再送するとよい。",
+    "points": [
+      "所有者アカウントの検証済みメールと一致するアドレスは即座に検証される",
+      "未検証の連絡先があるとバナーが表示され、検証メールを再送できる",
+      "既存の連絡先はResend verificationを選んで検証する",
+      "GitHub.comとGitHub Enterprise Cloudで利用可能"
+    ]
+  },
+  "972fae2a7e40971f": {
+    "title": "新規GitHub App/OAuth Appは期限付きトークンのみに",
+    "summary": "2027年1月5日以降に新規登録するGitHub AppとOAuth Appでは、期限付きのユーザーアクセストークンしか使えなくなる。これまで可能だった期限切れオプトアウトの設定は表示されなくなる。それ以前に発行済みのトークンには影響しない。",
+    "why": "新規アプリを開発する人は、登録前にリフレッシュトークンの流れへ対応しているか確認する必要がある。",
+    "points": [
+      "新規アプリのユーザートークンは8時間で失効する",
+      "受け取ったリフレッシュトークンで再サインインなしに更新できる",
+      "GitHub.comとGHE.comで2027年1月5日から適用",
+      "既存アプリと発行済みトークンは対象外"
+    ]
   }
 }
