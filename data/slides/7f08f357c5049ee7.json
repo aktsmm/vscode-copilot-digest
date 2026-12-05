@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "7f08f357c5049ee7",
+  "title": {
+    "ja": "Copilot 使用状況メトリクス API、ユーザー別レポートにプル リクエスト活動を追加",
+    "subtitleJa": "ユーザー別 1 日・28 日レポートに pull_requests オブジェクトが加わり、作成・レビュー・マージ数を取得できる",
+    "original": "Copilot usage metrics API adds user pull request activity"
+  },
+  "date": "2026-12-04",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot 使用状況メトリクス API を使う企業・組織の管理者",
+    "change": "ユーザー別レポートの各行に、プル リクエストの作成・レビュー・マージ数と Copilot 関与分が入る",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "ユーザー単位でプル リクエストの処理量と Copilot 支援分を比べたい場合に、レポートの取得で利用する"
+  },
+  "panels": [
+    {
+      "id": "scope-access",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象は企業と組織のユーザー別 1 日・28 日レポート",
+        "企業オーナー、課金マネージャー、組織オーナー、メトリクス閲覧権限を持つカスタム ロール",
+        "Copilot 使用状況メトリクスのポリシーを有効にしておく必要がある"
+      ]
+    },
+    {
+      "id": "fields",
+      "heading": "追加された項目",
+      "priority": "core",
+      "items": [
+        "total_created / _by_copilot: 作成数と、Copilot cloud agent が作成した数",
+        "total_reviewed / _by_copilot: レビュー数（自分の分は除く）と Copilot code review の数",
+        "total_merged と、Copilot 作成分・Copilot レビュー分の各内訳"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Copilot を使った日のユーザーだけが載り、合計は集計値より少なくなりうる",
+        "レビュアー 2 人なら各人に数えるため、total_reviewed の合計が集計値を超えうる",
+        "マージまでの時間の中央値は、企業・組織・リポジトリのレポートのみ"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "pull_requests", "type": "term", "oneLine": "ユーザー別レポートの各行に入る、プル リクエスト活動を示すオブジェクト。" },
+    { "term": "total_created_by_copilot", "type": "term", "oneLine": "total_created のうち、Copilot cloud agent がそのユーザーのために作成した分。" }
+  ],
+  "qa": [
+    {
+      "q": "誰がこのデータを取得できますか？",
+      "a": "企業オーナーと課金マネージャー、組織オーナー、および \"View Organization Copilot Metrics\" か \"View Enterprise Copilot Metrics\" 権限を付与したカスタム ロールを持つ人です。Copilot 使用状況メトリクスのポリシーが有効である必要があります。"
+    },
+    {
+      "q": "どのレポートに追加されましたか？",
+      "a": "企業・組織のユーザー別 1 日レポートと 28 日レポートです。項目名は、集計レポートにある既存の pull_requests セクションと同じです。"
+    },
+    {
+      "q": "Copilot cloud agent が作ったプル リクエストは誰の数になりますか？",
+      "a": "エージェントを起動したユーザーの total_created に数えられます。そのうち Copilot cloud agent が作成した分は total_created_by_copilot で分かります。"
+    },
+    {
+      "q": "ユーザー別の合計が集計値と合わないのはなぜですか？",
+      "a": "ユーザーは Copilot を使った日にのみ載り、Copilot cloud agent 以外のボット アカウントのプル リクエストはユーザーに紐付けないためです。また、レビュアーが複数のプル リクエストは各人に数えます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Copilot usage metrics API adds user pull request activity - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/"
+    },
+    "documents": [
+      { "title": "Copilot使用状況メトリックの REST API エンドポイント - GitHubドキュメント", "url": "https://docs.github.com/ja/rest/copilot/copilot-usage-metrics" }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+    "https://docs.github.com/ja/rest/copilot/copilot-usage-metrics"
+  ]
+}
