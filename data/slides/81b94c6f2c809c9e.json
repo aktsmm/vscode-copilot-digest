@@ -1,0 +1,104 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "81b94c6f2c809c9e",
+  "title": {
+    "ja": "請求連絡先メールアドレスの検証が可能に",
+    "subtitleJa": "組織・Enterprise の請求連絡先ごとに検証状態が分かり、未検証には Unverified バッジが付く",
+    "original": "Billing contact email verification is now available"
+  },
+  "date": "2026-12-04",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "組織または Enterprise アカウントの請求連絡先を管理する管理者",
+    "change": "請求連絡先のメールアドレスを検証でき、各連絡先の検証状態を確認できる",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "請求連絡先ページで未検証の連絡先を確認し、必要なら検証メールを再送する"
+  },
+  "beforeAfter": {
+    "before": "請求連絡先のメールアドレスは検証できなかった",
+    "after": "検証でき、検証状態が連絡先ごとに表示される"
+  },
+  "panels": [
+    {
+      "id": "where",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub.com と GitHub Enterprise Cloud で利用できる",
+        "Enterprise は {enterprise}/billing/contacts、組織は settings/billing/subscriptions で確認する"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "未検証の連絡先があると、請求連絡先ページにバナーが出る",
+        "バナーのある同ページから検証メールを再送できる",
+        "以前に追加した連絡先は Resend verification を選ぶ"
+      ]
+    },
+    {
+      "id": "verified-rules",
+      "heading": "検証の扱い",
+      "priority": "core",
+      "items": [
+        "オーナーの検証済みメールと一致するアドレスは、追加時または再送時に即時検証される",
+        "一致しない場合は、メール内のリンクで検証する"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "ap@company.com のような共有エイリアスも未検証なら Unverified と表示される",
+        "検証状態にかかわらず、請求メールは引き続き届く"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Unverified", "type": "label", "oneLine": "検証されていない請求連絡先に表示されるバッジ。請求メールは引き続き受信する。" }
+  ],
+  "qa": [
+    {
+      "q": "未検証の連絡先には請求メールが届かなくなりますか。",
+      "a": "いいえ。請求メールは検証状態にかかわらず引き続き配信されます。未検証の連絡先には Unverified バッジが表示されます。"
+    },
+    {
+      "q": "どこで検証状態を確認できますか。",
+      "a": "Enterprise は {enterprise}/billing/contacts、組織は settings/billing/subscriptions の請求連絡先ページです。未検証の連絡先があるとバナーが表示され、そこから検証メールを再送できます。"
+    },
+    {
+      "q": "検証は自動で完了することがありますか。",
+      "a": "GitHub.com の個人メール、または EMU 管理者メールが、その組織・Enterprise のオーナーのアカウントにある検証済みメールと一致すれば、追加時に即時検証されます。追加の手順は不要です。"
+    },
+    {
+      "q": "以前に追加した請求連絡先はどうなりますか。",
+      "a": "Resend verification を選びます。オーナーの検証済みメールと一致すればメール送信なしで即時検証され、一致しなければ届いたメールのリンクで検証します。"
+    },
+    {
+      "q": "どのプランで使えますか。",
+      "a": "GitHub.com と GitHub Enterprise Cloud で利用できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Billing contact email verification is now available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification/"
+    },
+    "documents": [
+      {
+        "title": "Managing your payment and billing information - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/billing/how-tos/set-up-payment/manage-payment-info"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification/"
+  ]
+}
