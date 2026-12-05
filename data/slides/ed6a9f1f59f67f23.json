@@ -1,0 +1,93 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ed6a9f1f59f67f23",
+  "title": {
+    "ja": "VS Code 2026年11月の Copilot 更新（v1.145〜v1.148）",
+    "subtitleJa": "ブラウザー操作、Inbox モード、チャット ウィンドウ、サンドボックス権限が追加",
+    "original": "GitHub Copilot in VS Code, November 2026 releases"
+  },
+  "date": "2026-12-04",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "VS Code で Copilot のエージェント セッションを並列で使う開発者",
+    "change": "エージェントが Chrome/Edge を操作でき、セッションの優先度付けや別ウィンドウ表示、サンドボックス権限の付与が可能に",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試したい機能の設定を有効にして使う。多くは Preview または実験的機能"
+  },
+  "panels": [
+    {
+      "id": "browser",
+      "heading": "ブラウザー操作 (Preview)",
+      "priority": "core",
+      "items": [
+        "Browser Use: 既定の Chrome/Edge をエージェントが操作。サインイン済みセッションも利用可",
+        "Copilot ブラウザー拡張と Node.js 22 以降が必要。chat.agentHost.browserUse.enabled を有効にして再起動",
+        "リモートの HTML は workbench.browser.enableRemoteProxy で統合ブラウザーに表示（SSH、WSL、Dev Containers）"
+      ]
+    },
+    {
+      "id": "sessions",
+      "heading": "セッション管理",
+      "priority": "core",
+      "items": [
+        "Inbox モード（実験的）: sessions.list.inboxEnabled で有効化。要対応のセッションが上に並ぶ",
+        "Acknowledge、Put on Hold、Snooze で後回しにできる。エージェントは止まらず、アーカイブもされない",
+        "チャット ウィンドウ（Preview）: sessions.chatWindows.enabled を有効にし、Open in > New Window で別ウィンドウに"
+      ]
+    },
+    {
+      "id": "remote",
+      "heading": "リモート環境",
+      "priority": "core",
+      "items": [
+        "Manage Remote Environments で接続状態、最終アクティビティ、OS を確認。失敗時は Troubleshoot",
+        "Share as GitHub Environment で、別デバイスや対応クライアントからセッションにアクセス",
+        "Dev Container 作成（実験的）: chat.agentHost.devContainer.environments.enabled。Docker のある接続先で使う"
+      ]
+    },
+    {
+      "id": "cautions",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "サンドボックスでブロックされたコマンドは、権限を更新して再試行可能。付与範囲はセッション、ワークスペース、ユーザー",
+        "sudo -A、ssh、git のパスワード入力はチャットで回答でき、モデルには渡らない。中継セッションではキャンセルのみ"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Browser Use", "type": "feature", "oneLine": "Copilot が既定の Chrome または Edge を直接操作する機能。" },
+    { "term": "Inbox モード", "type": "feature", "oneLine": "エージェント セッションを受信トレイのように整理し、要対応のものを上に表示する。" }
+  ],
+  "qa": [
+    {
+      "q": "Browser Use を使うには何が必要ですか？",
+      "a": "Copilot ブラウザー拡張のインストール、Node.js 22 以降を PATH に置くこと、chat.agentHost.browserUse.enabled の有効化と VS Code の再起動が必要です。ローカルの Copilot harness セッションでは /plugin enable browser-use を実行します。"
+    },
+    {
+      "q": "Inbox モードはどう有効にしますか？",
+      "a": "実験的機能です。設定で sessions.list.inboxEnabled を有効にすると Inbox のトグルが現れるので、セッション一覧でオンにします。"
+    },
+    {
+      "q": "リモートの HTML ファイルはどう開きますか？",
+      "a": "workbench.browser.enableRemoteProxy を有効にし、エクスプローラーでリモートの HTML ファイルを右クリックして Open in Integrated Browser を選びます。SSH、WSL、Dev Containers で、ファイルをローカルにコピーせず表示できます。"
+    },
+    {
+      "q": "パスワード入力はモデルに見えますか？",
+      "a": "sudo -A、ssh、git が求めるパスワードや確認の回答は、非公開で送れる場合は要求元のプログラムだけに渡り、モデルには渡りません。中継されるセッションでは回答できず、キャンセルのみ可能です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Copilot in VS Code, November 2026 releases - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/"
+  ]
+}
