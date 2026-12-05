@@ -1,0 +1,102 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "972fae2a7e40971f",
+  "title": {
+    "ja": "新規 GitHub Apps と OAuth apps は、有効期限付きユーザー トークンが必須に",
+    "subtitleJa": "2027-01-05 以降の新規アプリは、期限切れにならないトークンを選べなくなる",
+    "original": "New GitHub Apps and OAuth apps require expiring user tokens"
+  },
+  "date": "2026-12-04",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "GitHub Apps / OAuth apps を新規に登録して開発する開発者",
+    "change": "2027-01-05 以降に登録するアプリでは、ユーザー トークンの期限切れを無効にする設定が使えない",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "新規アプリを登録する前に、アプリや認証 SDK がリフレッシュ トークンの流れに対応しているか確認する",
+    "deadline": "2027-01-05"
+  },
+  "beforeAfter": {
+    "before": "新規アプリでも登録時に無効化でき、失効しないユーザー トークンを発行できた",
+    "after": "新規アプリは有効期限付きのユーザー アクセス トークンだけに対応する"
+  },
+  "timeline": [
+    { "when": "2026-12-04", "label": "変更を発表" },
+    { "when": "2027-01-05", "label": "新規登録アプリで必須化" }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象は 2027-01-05 以降に新規登録する GitHub Apps と OAuth apps",
+        "GitHub.com と GHE.com に適用される",
+        "それ以前に発行したトークンは影響を受けない"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "新規アプリのユーザー アクセス トークンは 8 時間で期限切れになる",
+        "受け取ったリフレッシュ トークンで、再サインインなしに新しいアクセス トークンを取得する",
+        "登録時の「ユーザー トークンの期限切れを無効にする」オプトアウト設定は表示されなくなる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "失効しないトークンは取り消すまで有効で、漏えい時に無期限に悪用されうる",
+        "リフレッシュ トークンを使うと、そのトークンと古いアクセス トークンは使えなくなる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "リフレッシュ トークン", "type": "term", "oneLine": "再サインインなしに、新しいユーザー アクセス トークンを取得するためのトークン。" },
+    { "term": "offline_access", "type": "feature", "oneLine": "GitHub App で、期限付きのユーザー アクセス トークンを個別の認可で受け取るためのスコープ。" }
+  ],
+  "suggestions": [
+    "既存アプリで段階的に試すなら、offline_access スコープで期限付きトークンを先に検証できる"
+  ],
+  "qa": [
+    {
+      "q": "いつから、どのアプリが対象ですか。",
+      "a": "2027-01-05 以降に新規登録する GitHub Apps と OAuth apps が対象です。GitHub.com と GHE.com に適用されます。それ以前に発行したトークンは影響を受けません。"
+    },
+    {
+      "q": "トークンの有効期間はどのくらいですか。",
+      "a": "新規アプリのユーザー アクセス トークンは 8 時間で期限切れになります。アプリは受け取ったリフレッシュ トークンで、ユーザーに再サインインを求めず新しいアクセス トークンを取得できます。"
+    },
+    {
+      "q": "新規アプリを作る前に何を確認すべきですか。",
+      "a": "アプリまたは利用する認証 SDK が、リフレッシュ トークンの流れに対応しているかを登録前に確認してください。実装の詳細は、ユーザー アクセス トークンの更新に関するドキュメントにあります。"
+    },
+    {
+      "q": "なぜこの変更が行われるのですか。",
+      "a": "失効しないトークンは取り消すまで有効なため、漏えいすると無期限に悪用されうるからです。期限を必須にして、すべての新規アプリでこのリスクを抑えます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/"
+    },
+    "documents": [
+      {
+        "title": "Refreshing user access tokens - GitHub Docs",
+        "url": "https://docs.github.com/apps/creating-github-apps/authenticating-with-a-github-app/refreshing-user-access-tokens"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+    "https://docs.github.com/apps/creating-github-apps/authenticating-with-a-github-app/refreshing-user-access-tokens"
+  ]
+}
