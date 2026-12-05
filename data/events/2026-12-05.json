@@ -1,0 +1,140 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05T02:57:37.102Z",
+  "latestRun": {
+    "generatedAt": "2026-12-05T02:57:37.102Z",
+    "newEventsCount": 5,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "copilot-whats-new:53ce56411d0d284a0872b0662f3ee59ed49e9699f3176065e806737f328d2b9c"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:53ce56411d0d284a0872b0662f3ee59ed49e9699f3176065e806737f328d2b9c",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-05T02:57:33.269Z",
+      "publishedAt": "2026-12-05T02:57:33.265Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 11 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 11,
+        "headings": [],
+        "additions": [
+          "DEC.4ImprovementBilling contact email verification is now available×Account ManagementApplication Security… +1",
+          "×",
+          "Account Management",
+          "Application Security",
+          "… +1",
+          "DEC.4ImprovementNew GitHub Apps and OAuth apps require expiring user tokens×Application SecurityClient Apps… +1",
+          "Client Apps",
+          "DEC.4ImprovementCopilot usage metrics API adds user pull request activity×CopilotEnterprise Management ToolsAccount Management… +2",
+          "Copilot",
+          "Enterprise Management Tools",
+          "… +2"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-04-billing-contact-emails-need-verification",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-05T02:57:32.516Z",
+      "publishedAt": "2026-12-04T23:13:59.000Z",
+      "title": "Billing contact email verification is now available",
+      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "summary": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit…\nThe post Billing contact email verification is now available appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Account Management",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-05T02:57:32.516Z",
+      "publishedAt": "2026-12-04T22:59:55.000Z",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "summary": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected.\nThe post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security",
+        "Client Apps"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-05T02:57:32.431Z",
+      "publishedAt": "2026-12-04T22:38:42.000Z",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…\nThe post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Enterprise Management Tools",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-05T02:57:32.516Z",
+      "publishedAt": "2026-12-04T22:38:42.000Z",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how…\nThe post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Enterprise Management Tools",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    }
+  ],
+  "errors": []
+}
