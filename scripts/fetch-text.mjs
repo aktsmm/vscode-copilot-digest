@@ -16,6 +16,8 @@ try {
   console.error("usage: node scripts/fetch-text.mjs <https url>");
   process.exit(2);
 }
+// The old blog.github.com host now redirects to github.blog; read the current host so those sources stay fetchable.
+if (parsed.hostname === "blog.github.com") parsed.hostname = "github.blog";
 const hosts = new Set([...ALLOWED_HOSTS, "marketplace.visualstudio.com", "vscode.dev", "raw.githubusercontent.com", "aktsmm.github.io"]);
 if (parsed.protocol !== "https:" || !hosts.has(parsed.hostname)) {
   console.error(`host not allowed: ${parsed.hostname}`);
