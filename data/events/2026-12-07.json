@@ -1,13 +1,32 @@
 {
   "date": "2026-12-07",
-  "generatedAt": "2026-12-07T02:43:44.672Z",
+  "generatedAt": "2026-12-07T17:20:16.410Z",
   "latestRun": {
-    "generatedAt": "2026-12-07T02:43:44.672Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-07T17:20:16.410Z",
+    "newEventsCount": 1,
+    "newEventIds": [
+      "github-copilot-blog:https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
-  "events": [],
+  "events": [
+    {
+      "eventId": "github-copilot-blog:https://github.blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-07T17:20:08.143Z",
+      "publishedAt": "2026-12-07T16:54:29.000Z",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.\nThe post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    }
+  ],
   "errors": []
 }
