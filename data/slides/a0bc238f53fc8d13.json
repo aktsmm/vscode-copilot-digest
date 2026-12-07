@@ -1,0 +1,92 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "a0bc238f53fc8d13",
+  "title": {
+    "ja": "Copilot Fusion、全Copilotプランで一般提供。ターンごとにモデルと推論量を自動選択",
+    "subtitleJa": "Standard / High / Maxの3段階から選ぶと、各ターンのモデル・ワークフロー・推論量をCopilotが決定",
+    "original": "Copilot Fusion: #1 among coding agents, at one-third the cost"
+  },
+  "date": "2026-12-07",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "is now generally available on all Copilot plans",
+  "audience": {
+    "who": "Copilotのエージェント型コーディングを使う開発者と、利用モデルを管理する管理者",
+    "change": "モデルを1つ固定せず、ターンごとに最適なモデルとワークフローをCopilotが選ぶ",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "作業内容に合わせてStandard / High / Maxの努力レベルを選ぶ"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "研究プレビューだったProject HydraFusionから、全Copilotプランで一般提供",
+        "努力レベルはStandard / High / Maxから選択し、ターンごとの判断はCopilotが実行",
+        "管理者がFusionで使えるモデルを決め、すべてのプランはその一覧に従う"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Standard: 日常的な編集、質問、簡単な修正向け",
+        "High: 多くの機能開発とデバッグ向け",
+        "Max: 大規模リファクタリング、移行、難しいターミナル作業向け"
+      ]
+    },
+    {
+      "id": "workflows",
+      "heading": "ワークフロー",
+      "priority": "detail",
+      "items": [
+        "Single(1モデル)が大半。Cascadeは効率的モデルの結果を1〜5で採点し3未満なら強いモデルが修復",
+        "Critiqueは別系統の最大3つのcriticがレビューし、元のモデルが修正"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Cascade",
+      "type": "term",
+      "oneLine": "効率的なモデルが試み、読み取り専用の審査役が1〜5で採点。3以上で採用、未満なら強いモデルが修復"
+    },
+    {
+      "term": "Critique",
+      "type": "term",
+      "oneLine": "1モデルが下書きし、別系統の最大3つのcriticがレビューして元のモデルが修正"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Copilot Fusionはどのプランで使えますか?",
+      "a": "記事によると、研究プレビューのProject HydraFusionから発展し、すべてのCopilotプランで一般提供されています。"
+    },
+    {
+      "q": "どの努力レベルを選べばよいですか?",
+      "a": "Standardは日常の編集・質問・簡単な修正、Highは多くの機能開発とデバッグ、Maxは大規模リファクタリングや移行、難しいターミナル作業向けです。どのレベルでもターンごとに調整されます。"
+    },
+    {
+      "q": "管理者はモデルを制限できますか?",
+      "a": "できます。管理者がCopilot Fusionで使えるモデルを決め、すべてのプランがその一覧を尊重します。"
+    },
+    {
+      "q": "途中でモデルが切り替わるとコストが増えませんか?",
+      "a": "切り替えるとキャッシュの再課金が生じるため、1つのルートモデルが会話を持ち、タスクが大きく変わったときだけ再ルーティングする設計です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+  ]
+}
