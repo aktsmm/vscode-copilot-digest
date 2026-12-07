@@ -5109,5 +5109,16 @@
       "GitHub.comとGHE.comで2027年1月5日から適用",
       "既存アプリと発行済みトークンは対象外"
     ]
+  },
+  "a0bc238f53fc8d13": {
+    "title": "Copilot Fusionが全Copilotプランで一般提供に",
+    "summary": "Copilot Fusionは、エージェント型コーディングの各ターンで使うモデル、ワークフロー、推論の深さを自動で選ぶ機能で、全Copilotプランで一般提供となった。Artificial Analysisのコーディングエージェント指数でFusion Maxが17エージェント中1位となり、1タスクあたりのコストはClaude Code(Claude Opus 5.5 max)の約3分の1とされる。",
+    "why": "作業の重さに応じてFusionの効果レベルを選べば、日常作業は低コストに、難しい作業は高品質に使い分けられる。",
+    "points": [
+      "効果レベルはStandard、High、Maxから選ぶ",
+      "Standardは日常の編集や質問、Highは機能開発やデバッグ向け",
+      "Maxは大規模リファクタリングや移行など長い作業向け",
+      "管理者がFusionで使えるモデルを制限できる"
+    ]
   }
 }
