@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "43ebaa63b65241a3",
+  "title": {
+    "ja": "1年間活動のないリポジトリでDependabot alertsを自動停止",
+    "subtitleJa": "過去1年に活動がない大半のリポジトリでアラートをオフにし、既存アラートはアーカイブ",
+    "original": "Dependabot alerts now pause on inactive repositories"
+  },
+  "date": "2026-12-09",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "github.comおよびデータレジデンシー付きGitHub Enterprise CloudでDependabot alertsを使う開発者と管理者",
+    "change": "過去1年に活動のないリポジトリではDependabot alertsがオフになり、既存アラートはアーカイブされる",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "長期間動かさないリポジトリでアラートが必要なら、pushするか設定でDependabot alertsをオンに戻す"
+  },
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.comの全プランと、データレジデンシー付きGitHub Enterprise Cloudが対象",
+        "GitHub Enterprise Serverは対象外",
+        "データレジデンシーのアーカイブ済みアラートは、企業の他のデータと同じリージョンに保存"
+      ]
+    },
+    {
+      "id": "activity",
+      "heading": "活動の定義と再開",
+      "priority": "core",
+      "items": [
+        "活動は、任意のブランチ・タグへのpush、リポジトリ作成、Dependabot alertsのオン",
+        "いずれかのpushでDependabot alertsが自動でオンに戻る。リポジトリ設定からも可能",
+        "オンに戻すとアーカイブ済みアラートが復元され、1年のカウントが最初からやり直し"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "停止されない条件",
+      "priority": "detail",
+      "items": [
+        "Dependabot alertsを有効にする強制セキュリティ構成があるリポジトリは対象外",
+        "リポジトリ管理者による有効・無効化を許可しないDependabot alertsポリシーのEnterpriseも対象外"
+      ]
+    }
+  ],
+  "suggestions": [
+    "停止させたくない長期保守リポジトリは、セキュリティ構成でDependabot alertsを強制する"
+  ],
+  "qa": [
+    {
+      "q": "どのリポジトリでアラートが止まりますか？",
+      "a": "過去1年に活動がない大半のリポジトリです。活動はpush、リポジトリ作成、Dependabot alertsのオンです。強制セキュリティ構成で有効化されたリポジトリなどは対象外です。"
+    },
+    {
+      "q": "既存のアラートは消えますか？",
+      "a": "消えません。アーカイブされ、いつでも復元できます。"
+    },
+    {
+      "q": "どうすればアラートを再開できますか？",
+      "a": "任意のブランチやタグへpushすると自動でオンに戻ります。リポジトリ設定からオンにしても構いません。どちらでもアーカイブ済みアラートが復元され、1年のカウントが再スタートします。"
+    },
+    {
+      "q": "対象のプランや環境は？",
+      "a": "github.comの全プランと、データレジデンシー付きGitHub Enterprise Cloudです。GitHub Enterprise Serverには適用されません。"
+    },
+    {
+      "q": "Enterpriseで停止を避けるには？",
+      "a": "Dependabot alertsを有効にする強制セキュリティ構成を使うか、リポジトリ管理者による有効・無効化を許可しないDependabot alertsポリシーにします。これらは停止の対象外です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Dependabot alerts now pause on inactive repositories - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-08-dependabot-alerts-on-inactive-repos-on-github-com-move-to-cold-storage-ga/"
+  ]
+}
