@@ -1,0 +1,89 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "42439888b5dbe590",
+  "title": {
+    "ja": "VS Code 1.150: 返信待ちのセッションを自動で検出（Preview）",
+    "subtitleJa": "終了したセッションの最後のメッセージを判定し、返信が必要なものに入力待ちアイコンを表示",
+    "original": "Identify sessions that need follow-up (Preview)"
+  },
+  "date": "2026-12-09",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "Identify sessions that need follow-up (Preview)",
+  "audience": {
+    "who": "VS Code のエージェントセッションを使い、見落としなく返信したい開発者",
+    "change": "エージェントが文章で質問して終えたセッションを、Copilot の判定モデルが見つけて目立たせる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "sessions.list.needsYou.enabled を有効にして試す。管理者は ChatSessionsDecisionModels ポリシーで制御できる"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "設定 `sessions.list.needsYou.enabled` を有効にする（既定はオフ）",
+        "終了したセッションの最後のメッセージを判定し、返信が必要なものを検出",
+        "Inbox モードの有無にかかわらず、どの一覧グルーピングでも入力待ちと同じアイコンを表示",
+        "Inbox モードでは、検出したセッションが他の終了済みセッションより上に並ぶ"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "セッション名のホバーとスクリーンリーダーのラベルに、検出された理由が出る",
+        "セッションのタイトルと最後のエージェントメッセージが、Copilot アカウントで判定モデルに送られる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "管理者は ChatSessionsDecisionModels ポリシーで制御できる"
+      ]
+    }
+  ],
+  "suggestions": [
+    "Inbox モードと併用すると、返信待ちを一覧の上位で拾える"
+  ],
+  "qa": [
+    {
+      "q": "何を検出してくれる機能ですか。",
+      "a": "エージェントが質問ツールではなく文章で「テストも更新しますか」などと尋ねて終えたセッションです。完了したように見えて見落とされがちなものを、返信が必要なセッションとして目立たせます。"
+    },
+    {
+      "q": "どうやって有効にしますか。",
+      "a": "設定 sessions.list.needsYou.enabled を有効にします。既定ではオフです。Inbox モードを有効にしていなくても、セッション一覧のどのグルーピングでもアイコンが表示されます。"
+    },
+    {
+      "q": "Inbox モードではどう表示されますか。",
+      "a": "検出されたセッションは、他の終了済みセッションより上に表示されます。ホバーすると、返信が必要と判断された理由を確認できます。"
+    },
+    {
+      "q": "送信されるデータと管理者側の制御は。",
+      "a": "セッションのタイトルと最後のエージェントメッセージが、Copilot アカウントを使って判定モデルに送られます。管理者は ChatSessionsDecisionModels ポリシーで制御できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150#_identify-sessions-that-need-follow-up-preview"
+    },
+    "documents": [
+      {
+        "title": "Organize and triage agent sessions",
+        "url": "https://code.visualstudio.com/docs/agents/run/sessions/organize-sessions#_triage-sessions-with-inbox-mode"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150#_identify-sessions-that-need-follow-up-preview",
+    "https://code.visualstudio.com/docs/agents/run/sessions/organize-sessions"
+  ]
+}
