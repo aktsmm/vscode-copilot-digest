@@ -1,0 +1,81 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "cc17efe6155819b6",
+  "title": {
+    "ja": "VS Code 1.150: セッションを Web やスマートフォンで続行（試験的）",
+    "subtitleJa": "席を離れても、QR コードや Web の Agents ウィンドウでセッションの進捗確認と質問への回答ができる",
+    "original": "Continue sessions on the web or on your phone (Experimental)"
+  },
+  "date": "2026-12-09",
+  "topic": "VS Code",
+  "status": "unknown",
+  "audience": {
+    "who": "VS Code でエージェントのコード変更セッションを使い、外出先でも続けたい開発者",
+    "change": "セッションを GitHub Mobile または ブラウザーの Agents ウィンドウで続行できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すなら chat.agentHost.openOnWebAndMobile.enabled を有効にする"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "設定 chat.agentHost.openOnWebAndMobile.enabled で有効にする（試験的機能）",
+        "セッションのコンテキスト メニューか [その他の操作] から [Continue on] > [Web] または [Mobile] を選ぶ",
+        "最後の応答の下の [Continue on Web] / [Continue on Mobile] からも続行できる"
+      ]
+    },
+    {
+      "id": "scope",
+      "heading": "対象のセッション",
+      "priority": "core",
+      "items": [
+        "クラウド セッション、GitHub 環境として共有したコンピューターのセッション、ローカル セッションで使える",
+        "必要に応じて、VS Code がコンピューターを GitHub 環境として共有するか確認する",
+        "Mobile は QR コードを読み取り GitHub Mobile で続行、Web はブラウザーの Agents ウィンドウで開く"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "dev tunnels で共有したコンピューターのセッションは Web でのみ続行できる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "GitHub 環境", "type": "term", "oneLine": "コンピューターを共有してセッションを他の画面から続けられるようにする仕組み。" }
+  ],
+  "qa": [
+    {
+      "q": "どのセッションを Web やスマートフォンで続けられますか。",
+      "a": "クラウド セッション、GitHub 環境として共有したコンピューター上のセッション、ローカル セッションです。dev tunnels で共有したコンピューターのセッションは Web でのみ続行できます。"
+    },
+    {
+      "q": "どうやって有効にしますか。",
+      "a": "試験的機能で、設定 chat.agentHost.openOnWebAndMobile.enabled を使います。続行するにはセッションのメニューから [Continue on] > [Web] または [Mobile] を選びます。"
+    },
+    {
+      "q": "スマートフォンでは何ができますか。",
+      "a": "席を離れている間に、エージェントの進捗を確認したり、エージェントからの質問に答えたりできます。QR コードを読み取って GitHub Mobile で続行します。"
+    },
+    {
+      "q": "コンピューターの共有が必要ですか。",
+      "a": "必要な場合、VS Code がコンピューターを GitHub 環境として共有するか確認します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150#_continue-sessions-on-the-web-or-on-your-phone-experimental"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150"
+  ]
+}
