@@ -1,0 +1,81 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "0581e91b98c26d99",
+  "title": {
+    "ja": "シークレット スキャンに Lightfield 検出を追加、Google の誤検知を削減",
+    "subtitleJa": "lightfield_api_key を新たに検出し、google_api_key は公開済みの非シークレット キーを除外",
+    "original": "New Lightfield detector, fewer Google false positives"
+  },
+  "date": "2026-12-08",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "シークレット スキャンを使うリポジトリの管理者・開発者",
+    "change": "Lightfield のシークレットを自動検出し、Google API キーの誤検知が減る",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "no",
+    "summary": "対応は不要。新しい検出と誤検知の削減は自動で適用される"
+  },
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "パブリック リポジトリでは無料",
+        "組織所有のプライベート／内部リポジトリでは GitHub Secret Protection で利用できる"
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "変更内容",
+      "priority": "core",
+      "items": [
+        "新しい検出: Lightfield のシークレット タイプ lightfield_api_key",
+        "誤検知の削減: google_api_key で、Google Cloud SDK ツールに含まれて公開されている非シークレットの API キーを除外"
+      ]
+    },
+    {
+      "id": "alerts",
+      "heading": "通知の扱い",
+      "priority": "detail",
+      "items": [
+        "パートナー シークレットは、パブリック リポジトリで見つかると発行元に自動で報告される",
+        "ユーザー シークレットは、パブリック／プライベートで見つかるとアラートになる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "lightfield_api_key", "type": "label", "oneLine": "Lightfield のシークレット タイプ名。" },
+    { "term": "GitHub Secret Protection", "type": "product", "oneLine": "プライベート／内部リポジトリでシークレット スキャンを使うためのプラン。" }
+  ],
+  "qa": [
+    {
+      "q": "新しく検出されるシークレットは何ですか。",
+      "a": "Lightfield の lightfield_api_key です。リポジトリ内で見つかると自動で検出されます。"
+    },
+    {
+      "q": "どのリポジトリで使えますか。",
+      "a": "パブリック リポジトリでは無料です。組織所有のプライベート／内部リポジトリでは GitHub Secret Protection で利用できます。"
+    },
+    {
+      "q": "Google の誤検知はどう減りますか。",
+      "a": "google_api_key の検出で、Google Cloud SDK ツールに含まれて公開されている非シークレットの API キーを除外します。"
+    },
+    {
+      "q": "見つかった場合はどうなりますか。",
+      "a": "パートナー シークレットは、パブリック リポジトリで見つかると発行元に自動で報告されます。ユーザー シークレットはアラートになります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "New Lightfield detector, fewer Google false positives - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/"
+  ]
+}
