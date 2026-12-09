@@ -5184,5 +5184,137 @@
       "Actions Runner Controller の dind モードでは docker:dind イメージのバージョンを確認",
       "チャートの既定の未固定タグは、すでに要件を満たしている"
     ]
+  },
+  "1b92951f070fce50": {
+    "title": "Visual Studio の Copilot 11月更新、指示・スキル・MCP を管理可能に",
+    "summary": "GitHub Copilot in Visual Studio 2026 の11月更新で、新しい Copilot Chat が対象アカウントの既定になった。AI Customization で指示ファイル、スキル、MCP サーバーを管理でき、クラッシュダンプ解析、Git 競合の自動解決、PR レビュー用の Change Groups も加わった。",
+    "why": "Visual Studio で Copilot を使うチームは、指示・スキル・MCP ツールの有効化範囲を見直す好機になる。",
+    "points": [
+      "AI Customization でスキルを個別に有効化・無効化し、SKILL.md を編集できる",
+      "MCP サーバーのツールを個別に切り替え、保存済み認証を取り消せる",
+      "Git Changes やマージエディターから Auto Resolve で競合を解決できる",
+      "Copilot Free から Enterprise まで全プランが対象"
+    ]
+  },
+  "24e68e46a0266d09": {
+    "title": "VS Code 1.150: リモートホストでも手元のモデルルーターが使える",
+    "summary": "VS Code 1.150 では、SSH・dev tunnel・WSL で直接接続するリモート agent host に、手元のコンピューターのモデルルーターが共有されるようになった（実験的）。モデルピッカーの Routers タブに表示され、リモートセッションを離れずに作成・編集もできる。",
+    "why": "リモート環境で agent を動かす人は、ルーター設定を共有する際の公開範囲とホスト側のモデルを意識したい。",
+    "points": [
+      "設定は chat.copilot.modelRouter.enabled",
+      "ルーティングはリモートホスト上で行われ、使えるのはそのホストにあるモデルだけ",
+      "共有したルーター設定は、そのホストに接続する誰でも読める",
+      "GitHub 環境として共有したコンピューターには共有されない"
+    ]
+  },
+  "42439888b5dbe590": {
+    "title": "VS Code 1.150: 返答待ちのまま終わった agent セッションを検出",
+    "summary": "agent が「テストも更新しますか？」のような文章の質問で終えると、セッションが完了したように見えて見落とされやすい。1.150 では Copilot の判定モデルが終了済みセッションの最後のメッセージを調べ、応答が必要なものに入力待ちと同じアイコンを付ける（プレビュー）。",
+    "why": "複数の agent セッションを並行して回す人は、返答待ちの放置を減らすため設定を有効にするとよい。",
+    "points": [
+      "設定は sessions.list.needsYou.enabled",
+      "Inbox モードでは該当セッションが他の完了済みより上に並ぶ",
+      "セッション名と最後の agent メッセージが Copilot アカウントで判定モデルに送られる",
+      "管理者は ChatSessionsDecisionModels ポリシーで制御できる"
+    ]
+  },
+  "4f2ceef2c8c99dd3": {
+    "title": "VS Code 1.150: Agents ウィンドウで複数フォルダーを扱える",
+    "summary": "Agents ウィンドウの1つのセッションで、複数のローカルフォルダーや Git リポジトリをまたいで作業できるようになった（実験的）。プロンプト送信前や実行中にフォルダーを追加でき、名前付きの .code-workspace ワークスペースも保存できる。",
+    "why": "複数リポジトリにまたがる変更を agent に任せる人は、変更や worktree をリポジトリ単位で管理できる。",
+    "points": [
+      "フォルダー追加は Add Context > Folder（設定不要）",
+      "ワークスペース機能の設定は sessions.workspaces.enabled",
+      "New Worktree for All Folders でリポジトリごとの worktree を作成",
+      "ローカルセッション専用。AGENTS.md などは既定フォルダーからのみ読み込む"
+    ]
+  },
+  "59b80574ea4dc485": {
+    "title": "VS Code 1.150: Inbox のセッションに高優先度フラグを付けられる",
+    "summary": "Agents ウィンドウの Inbox で、セッションのコンテキストメニューから Mark as High Priority を選ぶと、固定や状態変更なしで目立たせられる（実験的）。フラグ付きは Inbox、Working、Acknowledged の各セクションで先頭に並ぶ。",
+    "why": "多数のセッションを抱える人は、重要な作業を見失わないようフラグで並び順を調整できる。",
+    "points": [
+      "設定は sessions.list.inboxHighPriority.enabled",
+      "Inbox モードでは既定で有効、設定で無効化できる",
+      "行のフラグを選ぶか Enter・Space で、開かずに解除できる",
+      "スクリーンリーダーが高優先度の状態を読み上げる"
+    ]
+  },
+  "a9258ab23a8c94ba": {
+    "title": "VS Code 1.150: 自前の API キーのモデルをリモートホストでも利用可能に",
+    "summary": "これまで BYOK で追加したモデルはリモート agent host のセッションで使えなかった。1.150 では設定を有効にすると BYOK プロバイダーグループがホストと共有され、ホストが各プロバイダーのエンドポイントを直接呼び出す（実験的）。",
+    "why": "SSH や WSL 先で agent を使う BYOK 利用者は、モデルのエンドポイントが到達可能かを確認して試したい。",
+    "points": [
+      "設定は chat.agentHost.byokModels.directEndpoints.enabled",
+      "キーは agent host のメモリ上にのみ保持される",
+      "リモートに渡るのは到達可能な公開 HTTPS のモデルのみ",
+      "localhost の Ollama などはローカルセッションでのみ使える"
+    ]
+  },
+  "cc17efe6155819b6": {
+    "title": "VS Code 1.150: セッションを Web やスマホで引き継げる",
+    "summary": "席を離れても agent の進捗確認や質問への回答を続けられるよう、セッションをブラウザーの Agents ウィンドウで開くか、QR コードで GitHub Mobile に引き継げるようになった（実験的）。クラウド、GitHub 環境として共有したコンピューター、ローカルの各セッションが対象。",
+    "why": "長時間の agent 作業を外出先から見守りたい人は、設定を有効にして引き継ぎ手順を試したい。",
+    "points": [
+      "設定は chat.agentHost.openOnWebAndMobile.enabled",
+      "コンテキストメニューの Continue on > Web または Mobile から開始",
+      "必要に応じてコンピューターを GitHub 環境として共有するよう案内される",
+      "dev tunnel 経由で共有したセッションは Web のみ"
+    ]
+  },
+  "dbeb3f9fd3ff860e": {
+    "title": "VS Code 1.150: Inbox が自分の優先事項に沿ってセッションを上位表示",
+    "summary": "Inbox モードで、Copilot の判定モデルが ~/.copilot/inbox.md に書いた優先事項に合うセッションを各セクションの先頭に上げるようになった（プレビュー）。見出しが優先事項、その下の文章が説明になる。",
+    "why": "セッションが多い人は、自分の基準で注目順を作れるため、優先事項ファイルを用意するとよい。",
+    "points": [
+      "設定は sessions.list.inboxPriorities.enabled と inboxPrioritiesHint.enabled",
+      "Edit Inbox Priorities コマンドで例入りのファイルを作成して開く",
+      "一致しても Inbox のカテゴリは変わらない",
+      "セッション名・最後のメッセージ・優先事項が判定モデルに送られる"
+    ]
+  },
+  "e86f38f92b4e2de2": {
+    "title": "VS Code 1.150: 再起動後に agent セッションが自動で再開",
+    "summary": "VS Code が更新などで再起動されると、実行中だったローカルの Copilot harness セッションが復帰後に自動で続行されるようになった。ツール確認や質問で入力待ちのセッションは自動再開されず、再起動前に警告が出る。",
+    "why": "agent の完了を待たずに VS Code を更新したい人は、設定値を確認して再開の挙動を選べる。",
+    "points": [
+      "設定は chat.agentHost.resumeSessionsAfterRestart",
+      "afterShutdown にすると VS Code を終了した後も再開する",
+      "off で自動再開を無効にできる",
+      "入力待ちのセッションは自動では続行されない"
+    ]
+  },
+  "ed8dc978060340f6": {
+    "title": "VS Code 1.151 Insiders: ワークスペース編集の警告とアイコン調整",
+    "summary": "12月8日の VS Code 1.151 Insiders では、Agents ウィンドウの実験的ワークスペースエディターが、同じフォルダーを使う別のワークスペースがあると警告する。未保存のまま閉じると確認が出て、Modern 系アイコンテーマも JavaScript や TypeScript のアイコンが統一された。",
+    "why": "Agents ウィンドウのワークスペース機能を試す Insiders 利用者は、重複作成や保存漏れが減る。",
+    "points": [
+      "New Workspace... で同じフォルダーの既存ワークスペースがあると警告",
+      "未保存で閉じると Save・Don't Save・Cancel を選べる",
+      "エディター内の Cancel ボタンは確認なしで破棄",
+      "Modern・Modern Color で JS・TS・TSConfig のアイコンが一貫"
+    ]
+  },
+  "8c408ba7c6bff167": {
+    "title": "GitHub Bug Bounty 12年目、2026年は報奨金約96.7万ドル",
+    "summary": "2026年1月から11月の報奨金は967,280ドルで、2025年の合計756,278ドルを超えた。応募は4,100件超と119%増え、過去最高の単一報奨金は100,000ドルだった。VIP 重視の再編と新しい報酬表、報告品質の基準引き上げも実施された。",
+    "why": "脆弱性報告を検討する研究者は、AI 支援報告でも検証済みで影響を示せる再現可能な報告が求められる点に注意したい。",
+    "points": [
+      "3月4日に Wiz が git push 処理の重大な RCE を報告（CVE-2026-3854）",
+      "GitHub は2時間未満で検証し、github.com に修正を展開",
+      "7月に VIP プログラム中心へ再編し、新しい報酬表を導入",
+      "bounty.github.com のスコープ記載も明確化"
+    ]
+  },
+  "ecd6b38b3c564e5b": {
+    "title": "GitHub Podcast: アルゴレイブから量子計算まで続く Char Stiles の学び方",
+    "summary": "GitHub Podcast の対談で、コンピューターアーティストの Char Stiles が、シェーダーやライブコーディングから量子計算への関心まで、複数の領域を行き来する学び方を語った。AI は定型作業に使い、作品のコードは自分で書く使い分けも紹介された。",
+    "why": "AI 時代の学び方やキャリアに迷う開発者が、専門家になる前に疑問から始める姿勢のヒントを得られる。",
+    "points": [
+      "ライブコーディングの音楽には Strudel、映像には Hydra を紹介",
+      "シェーダーを学ぶ資料として The Book of Shaders を推奨",
+      "MIDI とブラウザーの接続など定型作業には AI を使う",
+      "ブルックリンの Hex House は Char が共同運営するスタジオ"
+    ]
   }
 }
