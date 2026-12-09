@@ -1,0 +1,85 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "03c2db5bfcdf675f",
+  "title": {
+    "ja": "gh secure による、公開リポジトリの基本セキュリティ設定の一括有効化",
+    "subtitleJa": "GitHub CLI 拡張 gh secure が、5 つのセキュリティ設定をコマンド 1 回で有効にする",
+    "original": "Secure your repository in two minutes with gh secure"
+  },
+  "date": "2026-12-09",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "公開リポジトリの管理者権限を持つメンテナー",
+    "change": "設定画面を巡らず、gh secure で不足しているセキュリティ設定を確認して有効にできる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "公開リポジトリのセキュリティ設定が未整備なら、まず --dry-run で内容を確認する"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "gh extension install GitHubSecurityLab/gh-secure でインストールし、gh secure --yes を実行する",
+        "--dry-run を付けると、変更を適用せずに内容だけを確認できる",
+        "対象は 5 つ: ブランチ保護、非公開の脆弱性報告、プッシュ保護付きシークレット スキャン、Dependabot、CodeQL のコード スキャン"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "公開リポジトリの管理者アクセスが必要。GitHub Security Lab 提供の無料の拡張機能",
+        "変更するのはリポジトリ設定のみで、ソース コードは変更しない",
+        "既存のルールセットがあると、従来型のブランチ保護を有効にする前に警告する"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "コード スキャンの検出結果はアラートで、別途設定しない限りマージはブロックしない",
+        "漏えい済みの認証情報は、最新コミットから消すだけでなく失効またはローテーションする"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "gh secure", "type": "product", "oneLine": "GitHub Security Lab による、リポジトリのセキュリティ設定を構成する GitHub CLI 拡張機能。" },
+    { "term": "プッシュ保護", "type": "feature", "oneLine": "対応するシークレットを含むプッシュを、反映前にブロックする機能。" },
+    { "term": "非公開の脆弱性報告", "type": "feature", "oneLine": "報告者が公開 issue を作らずに、リポジトリへ機密の報告を送れる窓口。" }
+  ],
+  "qa": [
+    {
+      "q": "gh secure は何を変更しますか。",
+      "a": "リポジトリの設定のみです。ソース コードは変更しません。Dependabot、シークレット スキャン、コード スキャンは問題を通知しますが、承認なしにコードは変更されません。"
+    },
+    {
+      "q": "使うために必要な権限は。",
+      "a": "公開リポジトリの管理者アクセスが必要です。GitHub Security Lab が提供する無料の GitHub CLI 拡張機能です。"
+    },
+    {
+      "q": "適用前に変更内容を確認できますか。",
+      "a": "--dry-run を付けて実行すると、変更を適用せずにすべての変更内容を確認できます。"
+    },
+    {
+      "q": "既にルールセットがある場合はどうなりますか。",
+      "a": "有効なルールセットがあると、従来型のブランチ保護を有効にする前に警告し、確認を求めます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Secure your repository in two minutes with gh secure - The GitHub Blog",
+      "url": "https://github.blog/security/secure-your-repository-in-two-minutes-gh-secure/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/security/secure-your-repository-in-two-minutes-gh-secure/"
+  ]
+}
