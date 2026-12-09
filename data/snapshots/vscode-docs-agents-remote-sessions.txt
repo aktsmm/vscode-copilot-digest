@@ -22,14 +22,16 @@ Keep the host machine awake, online, and its Agent Host or owning application ru
 Make a host available for remote access, then connect to an existing session or start a new remote session. To edit and debug the remote project alongside chat, see Use remote sessions in the Chat view.
 H2: Choose how to connect
 Choose the workflow that matches what you want to do:
-Opening a remote project in the editor is a separate workflow, described under Use remote sessions in the Chat view. To sync or search past session transcripts across devices instead of connecting to a live host, see Save, sync, and query session history.
+Opening a remote project in the editor is a separate workflow, described under Use remote sessions in the Chat view. To sync or search past session transcripts across devices instead of connecting to a live host, see Save, sync, and query session history 
+ 
+ Session sync is experimental and might change or be removed.
+.
 H2: Make a host available for remote access
 Enable remote access to start or continue agent sessions from another device while the project, tools, and execution stay on the host machine. Remote clients can access its Agent Host-backed sessions, such as a Copilot session. Local harness sessions 
  
  The Local harness is deprecated and will be removed in February 2027. Move your workflows to the Copilot harness before then. Learn more about Local harness deprecation.
  and older extension-host sessions aren't shared this way.
 Run these steps on the host machine to make it available for remote access.
-In the Agents window, you can alternatively use the Experimental sharing setup form to compare connection methods before starting sharing.
 If you're already connected to an SSH host, WSL distribution, or dev tunnel, you can instead share that remote as a GitHub environment from the client machine.
 On the host machine, open the Agents window, or use an Agent Host-backed session in the Chat view in an editor window.
 On the host machine, open the Agents window, or use an Agent Host-backed session in the Chat view in an editor window.
@@ -71,6 +73,23 @@ Select the existing session from the sessions list in the Agents window to conti
 Select the existing session from the sessions list in the Agents window to continue the conversation.
 The session's files, tools, and execution remain on the host machine. If you don't see the task, check the selected host and session filters.
 For other supported Copilot clients, use that client's environment connection controls. Registration makes the machine discoverable; it doesn't guarantee that every client supports the same harnesses, sessions, or actions.
+GitHub Environments sharing works independently of session sync 
+ 
+ Session sync is experimental and might change or be removed.
+ (
+ 
+ 
+ chat.sessionSync.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ ), which uploads read-only history. When both are on, they share the same session identity and do not create duplicate entries. For a session listed as read-only through session sync, selecting GitHub Environments in Remote Connections on the same computer makes that existing session continuable remotely while VS Code stays open and the host stays online.
 H2: Start a remote session
 Start a new remote session to run a task in a project folder on another machine.
 Have the project folder and its required tools available on the host. For GitHub environments or dev tunnels, enable remote access with the antenna button first. You can also start a dev tunnel from the command line.
@@ -118,6 +137,23 @@ Start a new task: Start a new session, choose a folder on the host and an availa
 Choose what you want to do:
 Continue a task: Select its existing session from the sessions list, review the conversation, and send a follow-up.
 Start a new task: Start a new session, choose a folder on the host and an available agent, then enter your task. Check the selected host and folder before sending the prompt.
+To jump directly from an active session in VS Code to the browser or your phone, enable 
+ 
+ 
+ chat.agentHost.openOnWebAndMobile.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ and continue the session on the web or mobile 
+ 
+ Continue sessions on web and mobile is experimental and might change or be removed.
+. Continue on > Web opens a direct vscode.dev/agents/env/<environment-id>/<session-id> or vscode.dev/agents/tunnel/<tunnel>/<session-id> link (on insiders.vscode.dev in Insiders) that selects the host, connects, and opens the session automatically.
 H3: Set up a dev tunnel
 Skip this step if you use GitHub environments or already have a tunnel running.
 On the host machine, open a terminal and run:
@@ -190,20 +226,7 @@ In the installed Agents window, discovering a machine doesn't connect to it for 
 H3: Manage remote environments (Experimental)
 Use the Remote Environments editor in the installed Agents window to find and manage your remote machines in one place. This editor is optional; you don't need to open it to follow the connection steps above.
 You can also create and manage standalone Dev Containers here, on this computer or a connected host. Unlike a connection to an existing machine, each standalone container provides a new workspace with its files in a container volume. See the container engine requirements for Docker and WSL containers.
-The This Computer section manages how this computer is shared. It requires 
- 
- 
- sessions.chat.experimental.remoteEnvironmentsThisComputer
- 
- 
- 
- 
- 
- 
- Open in VS Code
- Open in VS Code Insiders
- 
- , which is on by default. With the default sharing controls, choose GitHub Environments (when available), Dev Tunnels, or Off, or select Rename Sharing Name to change the name other clients see. Alternatively, use the Experimental sharing setup form to choose a method before applying it. Local sessions continue to run on this computer whether sharing is on or off.
+The This computer section above Other environments manages how this computer is shared. Choose GitHub Environments (when available), Dev Tunnels, or Off to apply a sharing choice immediately, or select Rename Sharing Name to change the name other clients see. Local sessions continue to run on this computer whether sharing is on or off.
 The Other environments table lists known SSH hosts, dev tunnels, and WSL distributions on Windows. When support for GitHub environments is available and enabled, it also lists your registered machines, including offline ones. These are user-shared machines, not the managed environments used by cloud sessions.
 Remote environment management requires 
  
@@ -251,42 +274,6 @@ Create a new chat or session in the Agents window.
 Create a new chat or session in the Agents window.
 Open the Environment picker and select Manage.
 Open the Environment picker and select Manage.
-To compare connection methods before starting sharing, enable 
- 
- 
- sessions.chat.remoteEnvironments.sharingSetup
- 
- 
- 
- 
- 
- 
- Open in VS Code
- Open in VS Code Insiders
- 
- . This Experimental setting is off by default and requires the This Computer section to be enabled.
-On the host machine:
-Open remote environment management.
-In This Computer, select Share This Computer.
-Choose a connection method and review the sharing name. Selecting a method alone doesn't start sharing.
-Select Start Sharing and complete any sign-in or confirmation prompts.
-From the client machine, continue an existing session or start a remote session. Sharing enables access to the host's supported sessions, tools, and workspace resources. Review remote connection security before starting sharing.
-To switch methods, select Change Connection Type next to Stop Sharing, choose another method, then select Switch Method. Switching stops sharing with the current method before starting the new one.
-To end remote access, select Stop Sharing. This doesn't stop running agent tasks. If a sharing change fails, select Open Sharing Log in the error message for details.
-Turning off 
- 
- 
- sessions.chat.remoteEnvironments.sharingSetup
- 
- 
- 
- 
- 
- 
- Open in VS Code
- Open in VS Code Insiders
- 
- restores the previous Off, GitHub Environments, and Dev Tunnels controls.
 Share an SSH host, WSL distribution, or dev tunnel to continue its agent sessions through GitHub environments, including from another machine. Sharing requires GitHub environments to be enabled and available for your account, and a remote Agent Host that supports sharing.
 In Manage Remote Environments, connect to the remote.
 In Manage Remote Environments, connect to the remote.
@@ -335,6 +322,12 @@ On an SSH host or dev tunnel's row, select More Actions (...) > Configure Agent 
 Run in the Background: Agents can keep working after you close VS Code on the remote computer.
 Use Remote VS Code: Uses an open editor window on the remote computer when available. Agents stop when that window closes.
 Keep the remote computer awake and online with either choice. Selecting a choice doesn't apply it immediately. For a disconnected environment, Save applies the choice the next time you connect without connecting now. For a connected environment, Save and Reconnect applies the choice and reconnects. If reconnection fails, the preference remains saved, but you need to reconnect before continuing.
+Use the Sandbox Profile column in Other environments to assign a reusable sandbox configuration to a connected remote host for new Copilot sessions.
+Assign or reset: Connect to the host, then choose a profile in its Sandbox Profile column, or choose Default to use your Settings editor sandbox values. Widen the editor if the column is hidden on narrow layouts. If the picker is disabled while connected, update the remote server.
+Disconnected hosts: The picker is disabled while disconnected and displays the last-known profile remembered on this computer. Reconnect to refresh or change it.
+Profiles from another device: When a host uses a profile that isn't saved on this computer, the dropdown displays <Profile> (on host). Open the dropdown and select Save "" to My Profiles to save a local copy.
+Out-of-sync profiles: When your local copy differs from the host's copy, hovering the picker shows (out of sync) and an inline Sync button appears when one copy is known to be newer. Hover Sync to see which copy is newer, or select it to push this computer's version to the host.
+To create, edit, or delete profiles with Sandbox: Manage Sandbox Profiles and review how profiles interact with Settings editor values, session toggles, and enterprise policies, see Use sandbox profiles for remote hosts.
 When a connected host supports server updates and a newer build is available, select More Actions (...) > Update Server on its row.
 Updating restarts the remote server and interrupts sessions running on it. Save your work or stop active tasks before confirming the update.
 For an incompatible server that supports updating, Connect offers Update and Connect. If an update isn't offered, follow the setup guidance for your connection method to update the host.

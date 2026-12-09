@@ -1,14 +1,137 @@
 {
   "date": "2026-12-09",
-  "generatedAt": "2026-12-09T05:57:46.160Z",
+  "generatedAt": "2026-12-09T19:10:22.413Z",
   "latestRun": {
-    "generatedAt": "2026-12-09T05:57:46.160Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-09T19:10:22.413Z",
+    "newEventsCount": 19,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
+      "github-copilot-blog:https://github.blog/podcast-from-algoraves-to-quantum-computing",
+      "github-copilot-blog:https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "vscode-feed:https://code.visualstudio.com/updates/v1_150",
+      "vscode-updates:01fc84575ef7a3311f15e326c51ac3d98376a0b52898435ced6a2affd0d51296",
+      "vscode-release-notes-1-109:71d94ef77dc632ccd4d071e5671c0c9c497a89c806ae3eda899b4921fe81a32b",
+      "copilot-whats-new:f892f8667d99550be5ab6cb6d2e9ef751e49b937bbfd60efe67f24182c642614",
+      "vscode-docs-agents-nav:5104834057fb60d83c21a4ea47e9a51e02ba397ee3808b60a1a1044e0dbb4f7b",
+      "vscode-docs-agents-window:8d699f9c484d3152b421bb0b6726536e2e8e90548bdf5d980710755adfc53dad",
+      "vscode-docs-agents-remote-sessions:3088f787ba5ff423420364c4ac4a39547402fcbd816548d9132cd83fce9edb34",
+      "vscode-release-notes-1-150:section:be09b8eefdcef96019978e49cf908fbf6163e09d71b542e14e9f061ab34eb073",
+      "vscode-release-notes-1-150:section:533d183867df26de2298e8bd94a3a4927fe31f04787dd1791abd26ff2df2be5a",
+      "vscode-release-notes-1-150:section:85f308cb929314dd69e9c56a4f93feb97442de26c54ed381cbc8eb51d61de226",
+      "vscode-release-notes-1-150:section:8cec71320308a9c74d2dec6fa7b74b8791544671bf4f14fed686a05faa309052",
+      "vscode-release-notes-1-150:section:fa47323824b3405cb5e72a823c42bc00091d3926e906d140348387b29754bae6",
+      "vscode-release-notes-1-150:section:1a368cbe62e011413c4a52cca7cbceb44024edc1d438b44ecaccf9f2be5d8538",
+      "vscode-release-notes-1-150:section:391f94fa58c439224d4198a9b10d874adfbf5f78124ef17b8031b095b3c5f614",
+      "vscode-release-notes-1-150:section:aed408d1561906ca00fbc709fa91e2055acc0441dbfe4514fc4d5d2ffc454da5"
+    ],
     "errorCount": 0,
-    "skippedLowInformationEvents": []
+    "skippedLowInformationEvents": [
+      {
+        "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_151",
+        "sourceId": "vscode-feed",
+        "title": "Visual Studio Code 1.151 (Insiders)",
+        "fallbackMarkers": [
+          "Visual Studio Code 関連の更新。日々の開発フローや agent 利用に効く変更点を確認しておきたい。"
+        ]
+      }
+    ]
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:f892f8667d99550be5ab6cb6d2e9ef751e49b937bbfd60efe67f24182c642614",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-09T19:10:19.981Z",
+      "publishedAt": "2026-12-09T19:10:19.978Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.7ReleaseGitHub Copilot in Visual Studio — November updateCopilot",
+          "Copilot"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/podcast-from-algoraves-to-quantum-computing",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-09T19:10:19.299Z",
+      "publishedAt": "2026-12-09T18:29:37.000Z",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself.\nThe post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "Generative AI",
+        "GitHub Podcast"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/2026-12-10-12-years-of-the-github-security-bug-bounty-program",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-09T19:10:19.299Z",
+      "publishedAt": "2026-12-09T17:01:50.000Z",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together.\nThe post 12 years of the GitHub Security Bug Bounty program appeared first on The GitHub Blog.",
+      "categories": [
+        "Security",
+        "Application security",
+        "Supply chain security",
+        "Vulnerability research",
+        "Web application security",
+        "bug bounty",
+        "Github",
+        "security research"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_150",
+      "sourceId": "vscode-feed",
+      "sourceName": "VS Code Feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-09T19:10:19.551Z",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Learn what's new in Visual Studio Code 1.150\n Read the full article",
+      "categories": [
+        "release"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
     {
       "eventId": "copilot-whats-new:64cb4411724fde048bff505f455b454dc95bd7f031e416869f6ee831247b5a11",
       "sourceId": "copilot-whats-new",
@@ -50,6 +173,226 @@
         "February 2026"
       ],
       "score": 2
+    },
+    {
+      "eventId": "vscode-updates:01fc84575ef7a3311f15e326c51ac3d98376a0b52898435ced6a2affd0d51296",
+      "sourceId": "vscode-updates",
+      "sourceName": "VS Code Updates",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-09T19:10:19.673Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "VS Code Updates changed",
+      "url": "https://code.visualstudio.com/updates/",
+      "summary": "Detected 130 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 130,
+        "headings": [
+          "Visual Studio Code 1.150",
+          "Downloads for 1.150.0",
+          "Agents",
+          "Multi-root workspace support (Experimental)",
+          "Resume agent sessions after VS Code restarts",
+          "Use your own model keys on remote agent hosts (Experimental)",
+          "Model routers on remote agent hosts (Experimental)",
+          "Agent sessions",
+          "Continue sessions on the web or on your phone (Experimental)",
+          "Identify sessions that need follow-up (Preview)",
+          "Inbox priorities (Preview)",
+          "Mark inbox sessions as high priority (Experimental)",
+          "Inbox category tabs (Experimental)",
+          "Agent sandboxing",
+          "Repair missing sandbox dependencies on Linux agent hosts",
+          "Sandbox profiles for remote environments"
+        ],
+        "additions": [
+          "1.150",
+          "H1: Visual Studio Code 1.150",
+          "Release date: December 9, 2026 Stable",
+          "H2: Downloads for 1.150.0",
+          "This week, working across folders and repositories no longer requires separate sessions. Keep working from your phone or browser, and give agents the runtime context they need to help diagnose bugs.",
+          "Multi-root workspaces: Work across multiple local folders and Git repositories in one Agents window session (Experimental).",
+          "Remote sessions (Experimental): Use your own model routers and model API keys across remote agent hosts.",
+          "Continue on web or mobile: Check progress or answer an agent's questions in your browser, or scan a QR code to pick up the session in GitHub Mobile (Experimental).",
+          "Debug session context: Attach a debug session or paused debugger items to chat so an agent can help diagnose a bug without you copying runtime details.",
+          "Sandbox profiles: Reuse sandbox settings across remote agent hosts while applying different rules where needed.",
+          "SHA-256 Git repositories: Work with repositories that use SHA-256 commit hashes in Source Control and agent workflows.",
+          "Join us live on December 15 for GitHub Copilot Day and see how to use Copilot wherever you work. Watch developers take real coding tasks from idea to merge, see how Copilot Fusion picks the right models for each task, and learn how automations can handle repeat work.",
+          "Happy coding!",
+          "Already installed this update? Use Check for Updates in VS Code. For upcoming features, use the Insiders build.",
+          "H2: Agents",
+          "H3: Multi-root workspace support (Experimental)"
+        ]
+      },
+      "headings": [
+        "Visual Studio Code 1.150",
+        "Downloads for 1.150.0",
+        "Release highlights",
+        "Agents",
+        "Multi-root workspace support (Experimental)",
+        "Resume agent sessions after VS Code restarts",
+        "Use your own model keys on remote agent hosts (Experimental)",
+        "Model routers on remote agent hosts (Experimental)",
+        "Agent sessions",
+        "Continue sessions on the web or on your phone (Experimental)",
+        "Identify sessions that need follow-up (Preview)",
+        "Inbox priorities (Preview)"
+      ],
+      "score": 18
+    },
+    {
+      "eventId": "vscode-release-notes-1-150:section:be09b8eefdcef96019978e49cf908fbf6163e09d71b542e14e9f061ab34eb073",
+      "sourceId": "vscode-release-notes-1-150",
+      "sourceName": "VS Code Release Notes 1.150",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-09T19:10:22.200Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150: Multi-root workspace support (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Setting: \n \n \n sessions.workspaces.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Tasks often span more than one folder or repository. You can work across multiple local folders and Git repositories in a single Agents window session, either by adding folders on the fly to a session or by saving reusable workspaces. Multi-folder sessions. Add local folders before sending a prompt or during a runni...",
+      "categories": [
+        "release",
+        "section",
+        "Agents"
+      ],
+      "sectionHeading": "Agents",
+      "sectionTitle": "Multi-root workspace support (Experimental)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-150:section:533d183867df26de2298e8bd94a3a4927fe31f04787dd1791abd26ff2df2be5a",
+      "sourceId": "vscode-release-notes-1-150",
+      "sourceName": "VS Code Release Notes 1.150",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-09T19:10:22.200Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150: Resume agent sessions after VS Code restarts",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Setting: \n \n \n chat.agentHost.resumeSessionsAfterRestart\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders You no longer have to wait for your agents to finish before you update VS Code. When VS Code restarts, for example because of an update, local Copilot harness sessions that were still active will continue automatically once VS Code is back. Sessions that are waiting for your input, such as a tool confi...",
+      "categories": [
+        "release",
+        "section",
+        "Agents"
+      ],
+      "sectionHeading": "Agents",
+      "sectionTitle": "Resume agent sessions after VS Code restarts",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-150:section:85f308cb929314dd69e9c56a4f93feb97442de26c54ed381cbc8eb51d61de226",
+      "sourceId": "vscode-release-notes-1-150",
+      "sourceName": "VS Code Release Notes 1.150",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-09T19:10:22.200Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150: Use your own model keys on remote agent hosts (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Setting: \n \n \n chat.agentHost.byokModels.directEndpoints.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Previously, models you add with your own API key (BYOK) weren't available in remote agent host sessions. For local sessions, every request went through VS Code before it reached your provider. With \n \n \n chat.agentHost.byokModels.directEndpoints.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in...",
+      "categories": [
+        "release",
+        "section",
+        "Agents"
+      ],
+      "sectionHeading": "Agents",
+      "sectionTitle": "Use your own model keys on remote agent hosts (Experimental)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-150:section:8cec71320308a9c74d2dec6fa7b74b8791544671bf4f14fed686a05faa309052",
+      "sourceId": "vscode-release-notes-1-150",
+      "sourceName": "VS Code Release Notes 1.150",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-09T19:10:22.200Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150: Model routers on remote agent hosts (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Setting: \n \n \n chat.copilot.modelRouter.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Previously, a session on a remote agent host only offered the model routers that are stored on the remote machine and not the ones on your computer. VS Code now shares the routers on your computer with the remote agent hosts it connects to directly, such as hosts you connect to over SSH, a dev tunnel, or WSL. Y...",
+      "categories": [
+        "release",
+        "section",
+        "Agents"
+      ],
+      "sectionHeading": "Agents",
+      "sectionTitle": "Model routers on remote agent hosts (Experimental)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-150:section:fa47323824b3405cb5e72a823c42bc00091d3926e906d140348387b29754bae6",
+      "sourceId": "vscode-release-notes-1-150",
+      "sourceName": "VS Code Release Notes 1.150",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-09T19:10:22.200Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150: Continue sessions on the web or on your phone (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Setting: \n \n \n chat.agentHost.openOnWebAndMobile.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Keep a code-change session moving when you step away from your development machine by checking the agent's progress or answering its questions. Scan a QR code to continue the session in GitHub Mobile, or open it in the Agents window in your browser. To continue a session, select Continue on > Web or Mo...",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Continue sessions on the web or on your phone (Experimental)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-150:section:1a368cbe62e011413c4a52cca7cbceb44024edc1d438b44ecaccf9f2be5d8538",
+      "sourceId": "vscode-release-notes-1-150",
+      "sourceName": "VS Code Release Notes 1.150",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-09T19:10:22.200Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150: Identify sessions that need follow-up (Preview)",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Setting: \n \n \n sessions.list.needsYou.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Agents sometimes end a turn with a plain-text question, such as \"Should I also update the tests?\", instead of using a question prompt. This can make a session look finished and go unnoticed even though it still needs your response. With the setting enabled, a Copilot decision model checks the last message of fini...",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Identify sessions that need follow-up (Preview)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-150:section:391f94fa58c439224d4198a9b10d874adfbf5f78124ef17b8031b095b3c5f614",
+      "sourceId": "vscode-release-notes-1-150",
+      "sourceName": "VS Code Release Notes 1.150",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-09T19:10:22.200Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150: Inbox priorities (Preview)",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Settings: \n \n \n sessions.list.inboxPriorities.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders\n \n , \n \n \n sessions.list.inboxPrioritiesHint.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Inbox mode groups your Agents Window sessions by what needs your attention. However, priorities differ from person to person, so Inbox can use a Copilot decision model to raise sessions that mat...",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Inbox priorities (Preview)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-150:section:aed408d1561906ca00fbc709fa91e2055acc0441dbfe4514fc4d5d2ffc454da5",
+      "sourceId": "vscode-release-notes-1-150",
+      "sourceName": "VS Code Release Notes 1.150",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-09T19:10:22.200Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.150: Mark inbox sessions as high priority (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "summary": "Setting: \n \n \n sessions.list.inboxHighPriority.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Keep an important session more noticeable as it moves between Inbox, Working, and Acknowledged, without pinning it or changing its status. Select Mark as High Priority from the context menu of one or more sessions. Flagged sessions appear first in their current section, and the usual sort order still app...",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Mark inbox sessions as high priority (Experimental)",
+      "score": 4
     },
     {
       "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga",
@@ -154,6 +497,40 @@
       "score": 0
     },
     {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-09T19:10:19.255Z",
+      "publishedAt": "2026-12-07T23:47:58.000Z",
+      "title": "GitHub Copilot in Visual Studio — November update",
+      "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+      "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update.\nThe post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-09T19:10:19.281Z",
+      "publishedAt": "2026-12-07T23:47:58.000Z",
+      "title": "GitHub Copilot in Visual Studio — November update",
+      "url": "https://blog.github.com/changelog/2026-12-07-github-copilot-in-visual-studio-november-update-2/",
+      "summary": "You can now customize GitHub Copilot in Visual Studio with more control over context, permissions, and tools in the November 2026 update.\nThe post GitHub Copilot in Visual Studio — November update appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
       "eventId": "vscode-updates:6c1490c9d45368eb7ee2eb608354e8bd1421e2874388f494f81d3229681e01f8",
       "sourceId": "vscode-updates",
       "sourceName": "VS Code Updates",
@@ -191,6 +568,201 @@
         "Separate test files in the Changes view"
       ],
       "score": 3
+    },
+    {
+      "eventId": "vscode-release-notes-1-109:71d94ef77dc632ccd4d071e5671c0c9c497a89c806ae3eda899b4921fe81a32b",
+      "sourceId": "vscode-release-notes-1-109",
+      "sourceName": "VS Code Release Notes 1.109",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-09T19:10:19.769Z",
+      "publishedAt": "2026-02-04T00:00:00.000Z",
+      "title": "VS Code Release Notes 1.109 changed",
+      "url": "https://code.visualstudio.com/updates/v1_109",
+      "summary": "Detected 1 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 1,
+        "headings": [],
+        "additions": [
+          "1.150"
+        ]
+      },
+      "headings": [
+        "January 2026 (version 1.109)",
+        "Downloads for 1.109.5",
+        "Upcoming events",
+        "Agent Sessions Day",
+        "Chat UX",
+        "Message steering and queueing (Experimental)",
+        "Anthropic models now show thinking tokens",
+        "Mermaid diagrams in chat responses",
+        "Ask Questions tool (Experimental)",
+        "Plan agent",
+        "Context window details",
+        "Inline chat UX revamp (Preview)"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "vscode-docs-agents-window:8d699f9c484d3152b421bb0b6726536e2e8e90548bdf5d980710755adfc53dad",
+      "sourceId": "vscode-docs-agents-window",
+      "sourceName": "VS Code Docs / Agents window",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-09T19:10:21.561Z",
+      "publishedAt": "2026-12-09T19:10:21.559Z",
+      "title": "VS Code Docs / Agents window changed",
+      "url": "https://code.visualstudio.com/docs/agents/run/agents-window",
+      "summary": "Detected 28 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 28,
+        "headings": [
+          "Work across multiple folders and workspaces",
+          "Work in multiple folders in one session",
+          "Create and manage workspaces"
+        ],
+        "additions": [
+          "Select Open in Agents in the VS Code title bar, or run Chat: Open Agents window from the Command Palette (⇧⌘P (Windows, Linux Ctrl+Shift+P)). The window opens alongside your main editor window. When you open it from a local multi-root editor window, VS Code hands off the workspace or its folders to the new-session composer. See continue between the Chat view and Agents window for handoff details.",
+          "If you're already signed in to GitHub in VS Code, you'll also be signed in when the Agents window opens. From the command line, use code --agents. Passing a .code-workspace file on the command line doesn't select that workspace. It restores the previous selection instead.",
+          "Branch: Work directly in the selected folder or folders. If you choose another local branch, switching branches requires a clean working tree.",
+          "New Worktree: Work in a separate directory and branch. Use the branch picker to choose the base branch before sending the prompt. Choosing a base branch doesn't switch the branch in your active workspace. In a multi-folder session, this creates a worktree for the default folder and prompts Move to a New Worktree? before the agent edits another Git repository in the session.",
+          "New Worktree for All Folders",
+          "Workspaces in the Agents window is experimental and might change or be removed.",
+          ": For a multi-folder workspace with",
+          "sessions.workspaces.enabled",
+          "Open in VS Code",
+          "Open in VS Code Insiders",
+          "enabled, create a separate worktree for every Git repository in the session up front. Non-Git folders are edited in place, and only the default folder's base branch can be chosen.",
+          "H2: Work across multiple folders and workspaces",
+          "A local session in the Agents window can span multiple folders, including separate Git repositories. Add folders to an individual session for one-off context, or save a reusable workspace when you regularly coordinate work across the same projects.",
+          "H3: Work in multiple folders in one session",
+          "Working across multiple local folders in a single session doesn't require enabling workspaces. Select Add Context > Folder before sending the first prompt, or in a running local chat, to add folders to that session. You can't remove the session's default folder.",
+          "Adding folders to a running chat is supported only for local sessions on this computer (not remote hosts, Dev Containers, Cloud sessions, or editor windows). Custom instructions such as AGENTS.md and .github/copilot-instructions.md load only from the default folder.",
+          "H3: Create and manage workspaces",
+          "Workspaces are named sets of local folders saved as .code-workspace files and shared across all windows and profiles on your machine. They require",
+          "(on by default in VS Code Insiders, off by default in Stable).",
+          "Select New > New Workspace in the sidebar (or run Chat: New Workspace) to create a workspace, open an existing .code-workspace file from the workspace picker, or hand off a local .code-workspace window with Open in Agents.",
+          "Default folder: The first folder is marked Default and determines the agent's working directory, base branch target, and custom instructions source. Change it anytime with Set as Default in Edit Workspace.",
+          "Removing a workspace: Remove Workspace keeps existing sessions (listed under their folder) and leaves the .code-workspace file on disk. Choose Delete Workspace and File to also move the file to the trash.",
+          "To group sessions by workspace or separate custom groups from workspaces, see Group by workspace.",
+          "In the Secondary Side Bar, use Files to browse the workspace or worktree and Changes to review edits. In Changes, choose Branch for the branch diff, Uncommitted for pending changes, Session for the session's edits, or Last Turn for its latest turn. In multi-repository sessions (including folders containing depth-one Git subfolders), use the Repository picker to view All Repositories or filter to a single repository. Review the full relevant change, not only the latest response."
+        ]
+      },
+      "headings": [
+        "Use the Agents window",
+        "Open the Agents window",
+        "Agents window interface overview",
+        "Understand the active session",
+        "Start an agent session",
+        "Choose where an agent makes changes",
+        "Save and resume drafts",
+        "Work across multiple folders and workspaces",
+        "Work in multiple folders in one session",
+        "Create and manage workspaces",
+        "Work with multiple sessions",
+        "Review and finish an agent session"
+      ],
+      "score": 5
+    },
+    {
+      "eventId": "vscode-docs-agents-remote-sessions:3088f787ba5ff423420364c4ac4a39547402fcbd816548d9132cd83fce9edb34",
+      "sourceId": "vscode-docs-agents-remote-sessions",
+      "sourceName": "VS Code Docs / Remote agent sessions",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-09T19:10:22.107Z",
+      "publishedAt": "2026-12-09T19:10:22.103Z",
+      "title": "VS Code Docs / Remote agent sessions changed",
+      "url": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions",
+      "summary": "Detected 21 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 21,
+        "headings": [],
+        "additions": [
+          "Opening a remote project in the editor is a separate workflow, described under Use remote sessions in the Chat view. To sync or search past session transcripts across devices instead of connecting to a live host, see Save, sync, and query session history",
+          "Session sync is experimental and might change or be removed.",
+          ".",
+          "GitHub Environments sharing works independently of session sync",
+          "(",
+          "chat.sessionSync.enabled",
+          "Open in VS Code",
+          "Open in VS Code Insiders",
+          "), which uploads read-only history. When both are on, they share the same session identity and do not create duplicate entries. For a session listed as read-only through session sync, selecting GitHub Environments in Remote Connections on the same computer makes that existing session continuable remotely while VS Code stays open and the host stays online.",
+          "To jump directly from an active session in VS Code to the browser or your phone, enable",
+          "chat.agentHost.openOnWebAndMobile.enabled",
+          "and continue the session on the web or mobile",
+          "Continue sessions on web and mobile is experimental and might change or be removed.",
+          ". Continue on > Web opens a direct vscode.dev/agents/env/<environment-id>/<session-id> or vscode.dev/agents/tunnel/<tunnel>/<session-id> link (on insiders.vscode.dev in Insiders) that selects the host, connects, and opens the session automatically.",
+          "The This computer section above Other environments manages how this computer is shared. Choose GitHub Environments (when available), Dev Tunnels, or Off to apply a sharing choice immediately, or select Rename Sharing Name to change the name other clients see. Local sessions continue to run on this computer whether sharing is on or off.",
+          "Use the Sandbox Profile column in Other environments to assign a reusable sandbox configuration to a connected remote host for new Copilot sessions.",
+          "Assign or reset: Connect to the host, then choose a profile in its Sandbox Profile column, or choose Default to use your Settings editor sandbox values. Widen the editor if the column is hidden on narrow layouts. If the picker is disabled while connected, update the remote server.",
+          "Disconnected hosts: The picker is disabled while disconnected and displays the last-known profile remembered on this computer. Reconnect to refresh or change it.",
+          "Profiles from another device: When a host uses a profile that isn't saved on this computer, the dropdown displays <Profile> (on host). Open the dropdown and select Save \"\" to My Profiles to save a local copy.",
+          "Out-of-sync profiles: When your local copy differs from the host's copy, hovering the picker shows (out of sync) and an inline Sync button appears when one copy is known to be newer. Hover Sync to see which copy is newer, or select it to push this computer's version to the host.",
+          "To create, edit, or delete profiles with Sandbox: Manage Sandbox Profiles and review how profiles interact with Settings editor values, session toggles, and enterprise policies, see Use sandbox profiles for remote hosts."
+        ]
+      },
+      "headings": [
+        "Run and manage remote agent sessions",
+        "Choose how to connect",
+        "Make a host available for remote access",
+        "Continue an existing remote session",
+        "GitHub environments",
+        "Start a remote session",
+        "Connect via SSH",
+        "Connect via dev tunnel",
+        "Use the Agents window in the browser",
+        "Set up a dev tunnel",
+        "Host management",
+        "Use remote sessions in the Chat view"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "vscode-docs-agents-nav:5104834057fb60d83c21a4ea47e9a51e02ba397ee3808b60a1a1044e0dbb4f7b",
+      "sourceId": "vscode-docs-agents-nav",
+      "sourceName": "VS Code Docs / Agents (new pages)",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-09T19:10:21.416Z",
+      "publishedAt": "2026-12-09T19:10:21.416Z",
+      "title": "VS Code Docs / Agents (new pages) changed",
+      "url": "https://code.visualstudio.com/docs/agents/overview",
+      "summary": "Detected 1 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 1,
+        "headings": [],
+        "additions": [
+          "Debug and Fix a Bug"
+        ]
+      },
+      "headings": [],
+      "score": 2
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_151",
+      "sourceId": "vscode-feed",
+      "sourceName": "vscode feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-09T19:10:22.413Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151 (Insiders)",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Follow us on LinkedIn, X, Bluesky, Instagram | Follow Insiders Changelog on X or Bluesky Welcome to the 1.151 Insiders release of Visual Studio Code.",
+      "categories": [
+        "copilot"
+      ],
+      "isFutureDated": false,
+      "score": 3,
+      "backfilled": true
     }
   ],
   "errors": []

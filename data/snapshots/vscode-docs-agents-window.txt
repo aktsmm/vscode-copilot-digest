@@ -6,8 +6,8 @@ Ask in VS Code Insiders
 The Agents window provides an agent-first interface in Visual Studio Code for delegating tasks, switching between concurrent sessions, and tracking multi-day work within a single repository or across projects. Run independent tasks in parallel, monitor their progress, and review results in one place. Use chat in the editor when you want to collaborate with an agent alongside the code you're editing or debugging.
 This guide follows the workflow from choosing where an agent makes changes to monitoring, validating, and integrating its work. Start with one task, then add independent tasks as needed. If you're new to agent-assisted coding, first complete the agents quickstart.
 H2: Open the Agents window
-Select Open in Agents in the VS Code title bar, or run Chat: Open Agents window from the Command Palette (⇧⌘P (Windows, Linux Ctrl+Shift+P)). The window opens alongside your main editor window.
-If you're already signed in to GitHub in VS Code, you'll also be signed in when the Agents window opens. From the command line, use code --agents.
+Select Open in Agents in the VS Code title bar, or run Chat: Open Agents window from the Command Palette (⇧⌘P (Windows, Linux Ctrl+Shift+P)). The window opens alongside your main editor window. When you open it from a local multi-root editor window, VS Code hands off the workspace or its folders to the new-session composer. See continue between the Chat view and Agents window for handoff details.
+If you're already signed in to GitHub in VS Code, you'll also be signed in when the Agents window opens. From the command line, use code --agents. Passing a .code-workspace file on the command line doesn't select that workspace. It restores the previous selection instead.
 H2: Agents window interface overview
 The Agents window separates managing work across projects from working on an individual task. Use the Primary Side Bar to organize sessions and access automations and customizations, the central session area to collaborate with agents, and the Secondary Side Bar to inspect and validate the active session's work.
 The available tools depend on the session and enabled features.
@@ -36,8 +36,25 @@ You can optionally change the agent harness, agent, or model.
 To start a session in the background without navigating into it, press Alt+Enter or hold Alt and select Send. Focus stays in the composer so you can start another task. Select Open Session in the confirmation to open the sent conversation. With Inbox grouping selected, you can also press Ctrl+Enter (Cmd+Enter on macOS).
 H3: Choose where an agent makes changes
 For a Git workspace, use the isolation dropdown above the input to choose where the agent edits files:
-Branch: Work directly in the selected folder. If you choose another local branch, switching branches requires a clean working tree.
-New Worktree: Work in a separate directory and branch. Use the branch picker to choose the base branch before sending the prompt. Choosing a base branch doesn't switch the branch in your active workspace.
+Branch: Work directly in the selected folder or folders. If you choose another local branch, switching branches requires a clean working tree.
+New Worktree: Work in a separate directory and branch. Use the branch picker to choose the base branch before sending the prompt. Choosing a base branch doesn't switch the branch in your active workspace. In a multi-folder session, this creates a worktree for the default folder and prompts Move to a New Worktree? before the agent edits another Git repository in the session.
+New Worktree for All Folders 
+ 
+ Workspaces in the Agents window is experimental and might change or be removed.
+: For a multi-folder workspace with 
+ 
+ 
+ sessions.workspaces.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ enabled, create a separate worktree for every Git repository in the session up front. Non-Git folders are edited in place, and only the default folder's base branch can be chosen.
 For the folder-versus-worktree comparison, Git requirements, and dependency setup, see Work with agents in worktrees. To change the initial choice, configure isolation defaults.
 Dev Container sessions work directly in the container workspace and don't support New Worktree. See Work with agents in Dev Containers.
 Worktrees isolate working files, not the agent's access to your machine or external services. Review the permission and sandboxing considerations before starting a task.
@@ -97,6 +114,30 @@ To schedule a one-time request for a later time instead of sending it immediatel
  
  Send Later in the Agents window is experimental and might change or be removed.
 .
+H2: Work across multiple folders and workspaces
+A local session in the Agents window can span multiple folders, including separate Git repositories. Add folders to an individual session for one-off context, or save a reusable workspace when you regularly coordinate work across the same projects.
+H3: Work in multiple folders in one session
+Working across multiple local folders in a single session doesn't require enabling workspaces. Select Add Context > Folder before sending the first prompt, or in a running local chat, to add folders to that session. You can't remove the session's default folder.
+Adding folders to a running chat is supported only for local sessions on this computer (not remote hosts, Dev Containers, Cloud sessions, or editor windows). Custom instructions such as AGENTS.md and .github/copilot-instructions.md load only from the default folder.
+H3: Create and manage workspaces
+Workspaces are named sets of local folders saved as .code-workspace files and shared across all windows and profiles on your machine. They require 
+ 
+ 
+ sessions.workspaces.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ (on by default in VS Code Insiders, off by default in Stable).
+Select New > New Workspace in the sidebar (or run Chat: New Workspace) to create a workspace, open an existing .code-workspace file from the workspace picker, or hand off a local .code-workspace window with Open in Agents.
+Default folder: The first folder is marked Default and determines the agent's working directory, base branch target, and custom instructions source. Change it anytime with Set as Default in Edit Workspace.
+Removing a workspace: Remove Workspace keeps existing sessions (listed under their folder) and leaves the .code-workspace file on disk. Choose Delete Workspace and File to also move the file to the trash.
+To group sessions by workspace or separate custom groups from workspaces, see Group by workspace.
 H2: Work with multiple sessions
 You can run multiple agent sessions in parallel, either in the same repository or across different projects. Each session keeps its own conversation and task context, so you can switch between active tasks, review one result while another session continues, and return to ongoing work across multiple days. For example, one session can implement a feature in a separate worktree while another investigates a bug or tracks a pull request review in the same repository.
 Use separate sessions for independent tasks you want to track and review separately. For related conversations you want to keep together, work with multiple chats in a session.
@@ -112,7 +153,7 @@ When an agent finishes a task, use the Agents window to review its changes, requ
 Select the session you want to review to make its files, changes, and tools active.
 For more in-depth coding or debugging, select Open in Editor to continue a supported project session in the main editor window, with the editor, debugger, and other development tools alongside the conversation.
 H3: Inspect workspace files and changes
-In the Secondary Side Bar, use Files to browse the workspace or worktree and Changes to review edits. In Changes, choose Branch for the branch diff, Uncommitted for pending changes, Session for the session's edits, or Last Turn for its latest turn. Review the full relevant change, not only the latest response.
+In the Secondary Side Bar, use Files to browse the workspace or worktree and Changes to review edits. In Changes, choose Branch for the branch diff, Uncommitted for pending changes, Session for the session's edits, or Last Turn for its latest turn. In multi-repository sessions (including folders containing depth-one Git subfolders), use the Repository picker to view All Repositories or filter to a single repository. Review the full relevant change, not only the latest response.
 Check that the result meets your requested outcome, preserves required behavior, and contains no unrelated edits.
 To provide immediate feedback, open a file's diff, select a range, and use the feedback controls to leave range-based feedback for the agent. For detailed review and recovery controls, see Review AI-generated code edits.
 H3: Validate changes
@@ -125,7 +166,7 @@ For a web app, select a localhost link or open an HTML file in the integrated br
 For a web app, select a localhost link or open an HTML file in the integrated browser. You can also ask the agent to use browser tools, then verify the result yourself.
 If a check fails, send the evidence to the same session, request a correction, and repeat the affected checks.
 H3: Commit changes
-For uncommitted changes, open Changes, select Uncommitted from the changeset dropdown, and then select Commit. VS Code generates a commit message and commits all current changes in the session's Git repository, so review them first. The available Git actions depend on the session type.
+For uncommitted changes, open Changes, select Uncommitted from the changeset dropdown, and then select Commit. In multi-repository sessions, select the target repository in the Repository picker first to commit changes for that repository alone. VS Code generates a commit message and commits all current changes in the selected Git repository, so review them first. The available Git actions depend on the session type.
 Generating the commit message requires signing in to GitHub Copilot, even when the session uses another provider's credentials.
 The Commit action uses git commit --no-verify, which skips pre-commit and commit-msg hooks. Commits made by Create PR also skip these hooks. Run your project's required checks before using either action.
 H3: Integrate the result
@@ -202,7 +243,7 @@ Agent merge is unavailable while
  Open in VS Code Insiders
  
  . Saved choices are preserved if you switch back.
-Agent merge starts agent turns, changes and syncs the pull request branch, and consumes model requests. Enabling it changes the session to Autopilot with Assisted permissions. Review its options before enabling automatic merging.
+Agent merge starts agent turns, changes and syncs the pull request branch, and consumes model requests. Enabling it changes the session to Autopilot with assisted permissions. Review its options before enabling automatic merging.
 Enable 
  
  
@@ -310,8 +351,34 @@ The agents dropdown currently doesn't have the plan agent. You can use the /plan
 The agents dropdown currently doesn't have the plan agent. You can use the /plan command in a Copilot or Claude agent session. In Copilot harness sessions, the plan agent is also automatically invoked when you ask it to create a plan.
 Running multiple chats in a single session is currently supported for sessions that use the Copilot or Claude harness.
 Running multiple chats in a single session is currently supported for sessions that use the Copilot or Claude harness.
-Multi-root sessions are not yet supported in the Agents window. You can ask the agent to work across projects in a single session.
-Multi-root sessions are not yet supported in the Agents window. You can ask the agent to work across projects in a single session.
+Multi-folder sessions and named workspaces (
+ 
+ 
+ sessions.workspaces.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ ) apply to local sessions on this computer. In multi-folder sessions, AGENTS.md and .github/copilot-instructions.md load only from the default folder, only the default folder's base branch can be selected, and Cloud sessions use only the default folder.
+Multi-folder sessions and named workspaces (
+ 
+ 
+ sessions.workspaces.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ ) apply to local sessions on this computer. In multi-folder sessions, AGENTS.md and .github/copilot-instructions.md load only from the default folder, only the default folder's base branch can be selected, and Cloud sessions use only the default folder.
 H2: Next steps
 Use chat in VS Code - send and steer requests, add context, and navigate conversations.
 Manage agent sessions - organize, fork, archive, and export sessions.
