@@ -1,0 +1,93 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "fc1ecef9fdc761b8",
+  "title": {
+    "ja": "Dependabot のセルフホスト ランナーで Docker 23 以上が必須に",
+    "subtitleJa": "2027-02-01 以降、Docker 23.0.0 未満のランナーでは Dependabot ジョブが失敗する",
+    "original": "Dependabot self-hosted runners will require Docker 23+"
+  },
+  "date": "2026-12-08",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Docker を使うセルフホスト ランナーで Dependabot の更新を実行している管理者",
+    "change": "2027年2月1日から、Docker Engine 23.0.0 以上が Dependabot 実行の要件になる",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "ランナーの Docker Engine のバージョンを確認し、必要なら 23.0.0 以上へ更新する",
+    "deadline": "2027-02-01"
+  },
+  "timeline": [
+    { "when": "2026-12-08", "label": "要件を発表" },
+    { "when": "2027-02-01", "label": "Docker 23.0.0 以上が必須に" }
+  ],
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "対象と要件",
+      "priority": "core",
+      "items": [
+        "Docker を使うセルフホスト ランナー上の Dependabot 更新が対象",
+        "Docker Engine 23.0.0 以上（2023年2月リリース）が必要",
+        "Dependabot イメージを手動で pull するエアギャップ環境のマシンも 23.0.0 以上が必要"
+      ]
+    },
+    {
+      "id": "steps",
+      "heading": "確認すること",
+      "priority": "core",
+      "items": [
+        "各ランナーの Docker Engine のバージョンを確認し、古ければアップグレードする",
+        "Actions Runner Controller の dind モードでは docker:dind イメージのバージョンを確認する",
+        "チャートの既定の（固定されていない）タグは、すでに要件を満たしている"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "要件の適用後は、古い Docker バージョンのセルフホスト ジョブは失敗する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Actions Runner Controller", "type": "product", "oneLine": "dind モードで使う場合は docker:dind イメージのバージョン確認が必要。" }
+  ],
+  "qa": [
+    {
+      "q": "いつから Docker 23 以上が必須になりますか？",
+      "a": "2027年2月1日から、Docker を使うセルフホスト ランナーでの Dependabot 更新に Docker Engine 23.0.0 以上が必要になります。"
+    },
+    {
+      "q": "対応しないとどうなりますか？",
+      "a": "要件の適用後は、古い Docker バージョンのセルフホスト ジョブは失敗します。事前にランナーの Docker Engine のバージョンを確認して更新してください。"
+    },
+    {
+      "q": "エアギャップ環境でも影響はありますか？",
+      "a": "Dependabot イメージを手動で pull している場合、そのマシンも Docker 23.0.0 以上で動かす必要があります。"
+    },
+    {
+      "q": "Actions Runner Controller を使っている場合は？",
+      "a": "dind モードなら docker:dind イメージのバージョンを確認します。チャートの既定の固定されていないタグは、すでに要件を満たしています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Dependabot self-hosted runners will require Docker 23+ - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/"
+    },
+    "documents": [
+      {
+        "title": "Dependabot on Actions のセルフホスト ランナー要件 - GitHubドキュメント",
+        "url": "https://docs.github.com/code-security/reference/supply-chain-security/dependabot-on-actions"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-08-dependabot-will-require-docker-v23-or-higher-ga/",
+    "https://docs.github.com/code-security/reference/supply-chain-security/dependabot-on-actions"
+  ]
+}
