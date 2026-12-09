@@ -5120,5 +5120,69 @@
       "Maxは大規模リファクタリングや移行など長い作業向け",
       "管理者がFusionで使えるモデルを制限できる"
     ]
+  },
+  "80741cca04e19f63": {
+    "title": "Actions ワークフローログのシークレットスキャンが一般提供に",
+    "summary": "GitHub Actions のワークフローログに露出したシークレットを検出するアラートが一般提供になった。実行完了後にログをスキャンして対応プロバイダーのパターンを検出し、既存の Actions のマスキングに加えてリポジトリにアラートを作成する。",
+    "why": "GitHub Enterprise Cloud で Secret Protection か Advanced Security を使う管理者は、ポリシーを有効にするか検討したい。",
+    "points": [
+      "アラートは location:actions-logs で絞り込める",
+      "有効化後に完了した実行のみ対象で、既存ログや汎用・カスタムパターンは対象外",
+      "非公開・内部リポジトリはワークフローごと各シークレット種別10件まで",
+      "アラートはログから認証情報を消さないため、ローテーションが必要"
+    ]
+  },
+  "03c2db5bfcdf675f": {
+    "title": "gh secure で公開リポジトリの基本セキュリティ設定を一括有効化",
+    "summary": "GitHub Security Lab が、公開リポジトリの基本的なセキュリティ設定を一度に有効化する無料の GitHub CLI 拡張 gh secure を紹介した。ブランチ保護、プライベート脆弱性報告、シークレットスキャンとプッシュ保護、Dependabot、CodeQL を設定できる。",
+    "why": "公開リポジトリの管理者権限を持つメンテナーは、設定画面を巡らず短時間で不足分を埋められる。",
+    "points": [
+      "gh extension install GitHubSecurityLab/gh-secure で導入し gh secure --yes で実行",
+      "--dry-run を付けると変更を適用せず内容だけ確認できる",
+      "変更するのはリポジトリ設定のみで、ソースコードは変更しない",
+      "既存のルールセットがある場合は旧式ブランチ保護の前に警告する"
+    ]
+  },
+  "0581e91b98c26d99": {
+    "title": "シークレットスキャンに Lightfield 追加、Google の誤検知を削減",
+    "summary": "シークレットスキャンが新たに Lightfield の lightfield_api_key を検出するようになった。また Google の google_api_key は、Google Cloud SDK ツールで公開されている秘密ではない API キーを除外し、誤検知が減る。",
+    "why": "Lightfield を使うチームは漏えい検知の対象が増え、Google API キーのアラートは無駄な対応が減る。",
+    "points": [
+      "新規検出はシークレット種別 lightfield_api_key",
+      "パートナーのシークレットは公開リポジトリで見つかると発行元に通知される",
+      "公開リポジトリは無料、組織の非公開・内部リポジトリは Secret Protection が必要"
+    ]
+  },
+  "43ebaa63b65241a3": {
+    "title": "1年間動きのないリポジトリで Dependabot アラートが自動停止",
+    "summary": "過去1年間に活動がないリポジトリの多くで、GitHub が Dependabot アラートをオフにするようになった。既存のアラートは削除されずアーカイブされ、いつでも復元できる。github.com の全プランと、データレジデンシー対応の Enterprise Cloud が対象。",
+    "why": "長期間更新しないが脆弱性を把握したいリポジトリの管理者は、アラートが止まる前提で運用を見直したい。",
+    "points": [
+      "ブランチやタグへの push、リポジトリ作成、アラート有効化が活動に数えられる",
+      "push するか設定で有効化すると、アーカイブ済みアラートが復元され1年の計測が再開",
+      "強制されたセキュリティ構成でアラートが有効なリポジトリは停止されない",
+      "GitHub Enterprise Server は対象外"
+    ]
+  },
+  "c2ae65c5d5cbde28": {
+    "title": "カスタムパターンのドライランを REST API で操作可能に",
+    "summary": "シークレットスキャンのカスタムパターンのドライランを、REST API で開始、状況確認、キャンセル要求できるようになった。1回のリクエストで未公開パターンを最大100件までまとめて試せ、パターンごとに状態と一致件数が返る。",
+    "why": "カスタムパターンを運用する組織やエンタープライズの管理者は、ドライランを自動化に組み込める。",
+    "points": [
+      "POST .../custom-patterns/dry-runs で開始、GET と DELETE で状況取得とキャンセル",
+      "組織は対象リポジトリを全件か最大10件選択、エンタープライズは1〜10件を指定",
+      "完了通知は secret_scanning_custom_pattern の bulk_dry_run_completed",
+      "エンタープライズ用は admin:enterprise の classic PAT が必要で、公開は UI で行う"
+    ]
+  },
+  "fc1ecef9fdc761b8": {
+    "title": "Dependabot のセルフホストランナーは Docker 23 以上が必須に",
+    "summary": "2027年2月1日から、Docker を使うセルフホストランナー上の Dependabot 更新には Docker Engine 23.0.0 以上が必要になる。エアギャップ環境でイメージを手動取得するマシンも同じ要件で、古い Docker のジョブは要件適用後に失敗する。",
+    "why": "セルフホストランナーで Dependabot を動かす管理者は、2027年2月1日までに Docker のバージョンを確認して更新したい。",
+    "points": [
+      "適用開始は2027年2月1日",
+      "Actions Runner Controller の dind モードでは docker:dind イメージのバージョンを確認",
+      "チャートの既定の未固定タグは、すでに要件を満たしている"
+    ]
   }
 }
