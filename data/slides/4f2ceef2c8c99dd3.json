@@ -1,0 +1,91 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "4f2ceef2c8c99dd3",
+  "title": {
+    "ja": "Agents ウィンドウで、複数フォルダーとワークスペースをまたぐ作業に対応",
+    "subtitleJa": "1 つのセッションで複数のフォルダーや Git リポジトリを扱え、.code-workspace も保存できる",
+    "original": "Multi-root workspace support (Experimental)"
+  },
+  "date": "2026-12-09",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code の Agents ウィンドウで、複数のフォルダーやリポジトリにまたがる作業をする開発者",
+    "change": "1 つのセッションにフォルダーを追加でき、再利用できるワークスペースも作成できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "ワークスペースを使うなら sessions.workspaces.enabled を有効にして試す"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "複数フォルダー: Add Context > Folder で、最初のプロンプト前や実行中のチャットにフォルダーを追加する",
+        "ワークスペース: New > New Workspace で、名前・アイコン・色・既定フォルダー付きの .code-workspace を作る",
+        "Changes タブで Git リポジトリごとに絞り込み・コミット・破棄ができる",
+        "Open in Agents / Open in Editor で、エディターと Agents ウィンドウ間を移動できる"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "ワークスペースは sessions.workspaces.enabled が必要。Insiders は既定でオン、Stable は既定でオフ",
+        "複数フォルダーの追加は設定の有効化なしで使える。既定フォルダーは削除できない",
+        "対象はローカル セッションのみ。リモート ホスト、Dev Containers、Cloud セッションは対象外"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "AGENTS.md や .github/copilot-instructions.md は既定フォルダーからだけ読み込まれる",
+        "New Worktree for All Folders で、各 Git リポジトリに別の worktree を先に作れる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "既定フォルダー", "type": "term", "oneLine": "エージェントの作業ディレクトリ、ベース ブランチ、カスタム指示の取得元を決めるフォルダー。" },
+    { "term": ".code-workspace", "type": "term", "oneLine": "ローカル フォルダーの名前付きセットを保存するファイル。" }
+  ],
+  "qa": [
+    {
+      "q": "複数フォルダーを使うのに設定は必要ですか？",
+      "a": "いいえ。Add Context > Folder でフォルダーを追加する使い方は、設定を有効にしなくても使えます。保存して再利用するワークスペースには sessions.workspaces.enabled が必要です。"
+    },
+    {
+      "q": "ワークスペース機能は Stable でも使えますか？",
+      "a": "sessions.workspaces.enabled は Insiders では既定でオン、Stable では既定でオフです。Stable で使う場合は、この設定を有効にします。"
+    },
+    {
+      "q": "リモートや Cloud セッションでも使えますか？",
+      "a": "いいえ。マルチルートのワークスペース セッションは、このコンピューター上のローカル セッションが対象で、リモート ホスト、Dev Containers、Cloud セッションは対象外です。"
+    },
+    {
+      "q": "カスタム指示はどのフォルダーから読み込まれますか？",
+      "a": "AGENTS.md や .github/copilot-instructions.md などは、既定フォルダーからだけ読み込まれます。既定フォルダーは Edit Workspace の Set as Default で変更できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150#_multi-root-workspace-support-experimental"
+    },
+    "documents": [
+      {
+        "title": "Use the Agents window",
+        "url": "https://code.visualstudio.com/docs/agents/run/agents-window#_work-across-multiple-folders-and-workspaces"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150#_multi-root-workspace-support-experimental",
+    "https://code.visualstudio.com/docs/agents/run/agents-window"
+  ]
+}
