@@ -1,0 +1,85 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "e86f38f92b4e2de2",
+  "title": {
+    "ja": "VS Code 1.150: 再起動後もローカルの Copilot harness セッションを自動再開",
+    "subtitleJa": "更新などで VS Code を再起動しても、実行中だったセッションが戻った後に続行される",
+    "original": "Resume agent sessions after VS Code restarts"
+  },
+  "date": "2026-12-09",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code でローカルの Copilot harness セッションを使うユーザー",
+    "change": "エージェントの完了を待たずに VS Code を更新でき、再起動後に実行中のセッションが自動で続く",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "終了後も続けたい場合は、設定を afterShutdown にする。無効にするなら off にする"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "設定: chat.agentHost.resumeSessionsAfterRestart",
+        "更新などで再起動した場合、実行中だったローカルの Copilot harness セッションが、VS Code の復帰後に自動で続行される",
+        "VS Code を終了した後も続けるには afterShutdown、この動作を無効にするには off を指定する"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "ツールの確認や質問など、ユーザーの入力待ちのセッションは自動では続行されない",
+        "入力待ちのセッションがある場合は、再起動前に VS Code が警告する"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Copilot harness のセッションは Agent Host で動き、Agent Host が動作している間はウィンドウを閉じても続く",
+        "Local harness は非推奨で、2027 年 2 月までに削除される。Copilot harness への移行が案内されている"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "agent harness", "type": "term", "oneLine": "エージェントが使う言語モデル、コンテキスト、ツールを調整する仕組み。" }
+  ],
+  "qa": [
+    {
+      "q": "どのセッションが再開されますか？",
+      "a": "再起動時にまだ実行中だったローカルの Copilot harness セッションです。ツールの確認や質問など、ユーザーの入力待ちのセッションは自動では続行されません。"
+    },
+    {
+      "q": "VS Code を終了した後も続きますか？",
+      "a": "既定では再起動が対象です。終了後も続行するには、chat.agentHost.resumeSessionsAfterRestart を afterShutdown にします。"
+    },
+    {
+      "q": "この動作を無効にできますか？",
+      "a": "chat.agentHost.resumeSessionsAfterRestart を off にすると無効になります。"
+    },
+    {
+      "q": "入力待ちのセッションがあるとどうなりますか？",
+      "a": "自動では続行されないため、VS Code は再起動する前にそのセッションについて警告します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150#_resume-agent-sessions-after-vs-code-restarts"
+    },
+    "documents": [
+      { "title": "Choose an agent harness", "url": "https://code.visualstudio.com/docs/agents/run/agent-harnesses" }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150",
+    "https://code.visualstudio.com/docs/agents/run/agent-harnesses"
+  ]
+}
