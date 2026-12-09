@@ -1,0 +1,92 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "8c408ba7c6bff167",
+  "title": {
+    "ja": "GitHub Security Bug Bounty の 12 年と 2026 年の振り返り",
+    "subtitleJa": "報奨金は $967,280 で 2025 年の総額を超え、単発では過去最高の $100,000 を支払った",
+    "original": "12 years of the GitHub Security Bug Bounty program"
+  },
+  "date": "2026-12-09",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "GitHub のバグ バウンティに参加する、または参加を考えているセキュリティ研究者",
+    "change": "VIP を重視したプログラムに再編され、新しい報奨金表と明確になった対象範囲が適用される",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "参加するなら、bounty.github.com の対象範囲と VIP 招待の条件（Bug Bounty FAQ）を確認する"
+  },
+  "panels": [
+    {
+      "id": "results",
+      "heading": "2026 年の実績",
+      "priority": "core",
+      "items": [
+        "1 月 1 日〜11 月 30 日の報奨金は $967,280。2025 年の総額 $756,278 を上回った",
+        "公開・VIP プログラムへの提出は 4,100 件超で、2025 年通年の 2 倍超（+119%）。AI 支援の調査増加が一因",
+        "2016 年以降の HackerOne 経由の報奨金は累計 $7.2 million 超"
+      ]
+    },
+    {
+      "id": "record",
+      "heading": "過去最高の報奨金",
+      "priority": "core",
+      "items": [
+        "2026 年 3 月 4 日、Wiz が git push 処理パイプラインの重大な RCE を報告（CVE-2026-3854）",
+        "github.com、GHEC、GHES が対象。2 時間未満で検証し github.com を修正、悪用は確認されず",
+        "Wiz に $100,000 を支払った。2023 年の記録 $75,000 を更新"
+      ]
+    },
+    {
+      "id": "program-changes",
+      "heading": "プログラムの変更点",
+      "priority": "core",
+      "items": [
+        "7 月に再編を発表。VIP を重視し、継続的に質の高い調査をする研究者向けに高い報奨金の新表を導入",
+        "VIP は未公開の新機能を事前に調査でき、強化された報奨金や開発チームとの直接連絡がある",
+        "bounty.github.com の対象範囲・対象外の説明を明確化した"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "検証のない理論だけの報告や、AI で作られ内容を理解していない報告が急増した",
+        "再現でき、実際のセキュリティ影響を示した報告が評価される"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "VIP プログラム", "type": "feature", "oneLine": "継続的に高い成果を出す研究者向けで、新機能の非公開調査や高い報奨金がある。" }
+  ],
+  "qa": [
+    {
+      "q": "今回の再編で何が変わりましたか。",
+      "a": "7 月に発表されたとおり、VIP プログラムに改めて重点を置き、継続的に質の高い調査をする研究者向けに高い報奨金の新しい表を導入しました。応答の速さ、重大度の理由の明確さ、チームとの直接的なやり取りも目指しています。"
+    },
+    {
+      "q": "VIP になるにはどうすればよいですか。",
+      "a": "VIP 招待を得る方法は Bug Bounty FAQ に載っています。記事では、継続的に思慮深く影響の大きい調査を提出する研究者を高い報奨金の対象にするとしています。"
+    },
+    {
+      "q": "過去最高の報奨金はどんな報告でしたか。",
+      "a": "2026 年 3 月 4 日に Wiz の研究者が、git push を処理するパイプラインの重大なリモート コード実行の脆弱性を報告しました。CVE-2026-3854 が割り当てられ、$100,000 が支払われました。悪用は確認されていません。"
+    },
+    {
+      "q": "どんな報告が評価されますか。",
+      "a": "AI などのツールを使ってもよいが、結果を検証し実際の影響を示すことが求められます。再現でき、セキュリティ影響が証明された明確な報告が評価されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "12 years of the GitHub Security Bug Bounty program - The GitHub Blog",
+      "url": "https://github.blog/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/"
+  ]
+}
