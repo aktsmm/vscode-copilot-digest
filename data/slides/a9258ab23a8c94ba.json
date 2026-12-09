@@ -1,0 +1,81 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "a9258ab23a8c94ba",
+  "title": {
+    "ja": "VS Code 1.150: リモート エージェント ホストで自分のモデル キーを利用可能に（試験的）",
+    "subtitleJa": "BYOK のモデルが SSH・dev tunnel・WSL 先のセッションのモデル ピッカーに表示される",
+    "original": "Use your own model keys on remote agent hosts (Experimental)"
+  },
+  "date": "2026-12-09",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "自分の API キー（BYOK）のモデルを、リモート エージェント ホストのセッションでも使いたい開発者",
+    "change": "設定を有効にすると、BYOK プロバイダー グループがリモート ホストと共有され、モデルを選べる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すなら chat.agentHost.byokModels.directEndpoints.enabled を有効にする"
+  },
+  "beforeAfter": {
+    "before": "BYOK で追加したモデルは、リモート エージェント ホストのセッションでは使えなかった",
+    "after": "BYOK のモデルが、リモート ホストのセッションのモデル ピッカーに表示される"
+  },
+  "panels": [
+    {
+      "id": "how-it-works",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "設定 chat.agentHost.byokModels.directEndpoints.enabled を有効にする",
+        "VS Code が BYOK のプロバイダー グループをローカルとリモートのエージェント ホストに共有する",
+        "エージェント ホストが、グループの API キーでプロバイダーのエンドポイントを直接呼び出す"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "対象は SSH、dev tunnel、WSL などで接続するリモート ホストのセッション",
+        "リモート ホストが届く公開 HTTPS エンドポイントのモデルだけが渡される",
+        "localhost の Ollama など、手元やローカル ネットワークのモデルはローカル セッションのみ",
+        "API キーではなく Microsoft アカウントを使う Azure プロバイダーも利用できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "エージェント ホストはキーをメモリ上だけに保持する",
+        "試験的な機能で、問題は issue で報告する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "BYOK", "type": "term", "oneLine": "自分の API キーで追加したモデル。" },
+    { "term": "エージェント ホスト", "type": "term", "oneLine": "エージェント セッションを実行する側。SSH、dev tunnel、WSL などで接続する。" }
+  ],
+  "qa": [
+    { "q": "どうすれば有効にできますか？", "a": "設定 chat.agentHost.byokModels.directEndpoints.enabled を有効にします。有効にすると、BYOK のプロバイダー グループがローカルとリモートのエージェント ホストに共有されます。" },
+    { "q": "どのリモート環境で使えますか？", "a": "SSH、dev tunnel、WSL などで接続するリモート エージェント ホストのセッションで、モデル ピッカーに BYOK のモデルが表示されます。" },
+    { "q": "localhost の Ollama はリモートで使えますか？", "a": "使えません。リモート ホストには、ホストから届く公開 HTTPS エンドポイントのモデルだけが渡されます。手元やローカル ネットワークのモデルはローカル セッションのみです。" },
+    { "q": "API キーはリモート ホストに保存されますか？", "a": "エージェント ホストはキーをメモリ上だけに保持します。ホストはグループの API キーでプロバイダーのエンドポイントを直接呼び出します。" },
+    { "q": "正式な機能ですか？", "a": "試験的な機能です。問題があれば issue で報告するよう案内されています。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150#_use-your-own-model-keys-on-remote-agent-hosts-experimental"
+    },
+    "documents": [
+      { "title": "Run and manage remote agent sessions", "url": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions" }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150",
+    "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions"
+  ]
+}
