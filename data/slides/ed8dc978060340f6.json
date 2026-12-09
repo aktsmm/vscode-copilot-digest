@@ -1,0 +1,80 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ed8dc978060340f6",
+  "title": {
+    "ja": "VS Code 1.151 Insiders: ワークスペース エディターの警告と確認、アイコン改善",
+    "subtitleJa": "同じフォルダーのワークスペースを警告し、未保存の変更を閉じる前に確認する",
+    "original": "Visual Studio Code 1.151 (Insiders)"
+  },
+  "date": "2026-12-09",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "Agents ウィンドウの実験的なワークスペース エディターを試す Insiders ユーザー",
+    "change": "重複ワークスペースの警告と未保存時の保存確認が加わり、Modern 系アイコン テーマも更新された",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "Insiders ビルドで試し、気づいた点はリリース ノートのリンク先 issue で確認する"
+  },
+  "panels": [
+    {
+      "id": "workspace-editor",
+      "heading": "ワークスペース エディター",
+      "priority": "core",
+      "items": [
+        "Agents ウィンドウの実験的なワークスペース エディターで、他のワークスペースと同じフォルダーを使うと警告が出る",
+        "実験的なワークスペース／グループ エディターを未保存のまま閉じると、保存・保存しない・キャンセルを選べる"
+      ]
+    },
+    {
+      "id": "icons",
+      "heading": "アイコン テーマ",
+      "priority": "core",
+      "items": [
+        "Modern と Modern Color で JavaScript・TypeScript・TSConfig のアイコンが統一された",
+        "フォルダー アイコンは前景色に合わせて変わる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "エディター自身の Cancel ボタンと VS Code の終了では、確認せずに破棄される",
+        "このリリース ノートは Insiders ビルドのもので、機能追加に合わせて更新され続ける"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Insiders", "type": "product", "oneLine": "新機能をいち早く試せる VS Code のビルド。リリース ノートは追加に応じて更新される。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151 (Insiders)",
+      "url": "https://code.visualstudio.com/updates/v1_151"
+    }
+  },
+  "qa": [
+    {
+      "q": "どのビルドの話ですか。",
+      "a": "VS Code 1.151 の Insiders ビルドです。リリース ノートは Insiders ビルドを対象とし、新機能が加わるたびに更新されます。"
+    },
+    {
+      "q": "同じフォルダーのワークスペースを作るとどうなりますか。",
+      "a": "Agents ウィンドウの実験的なワークスペース エディターで、同じフォルダーを使う別のワークスペースがあると警告が表示され、紛らわしい重複を避けられます。"
+    },
+    {
+      "q": "未保存の変更がある状態で閉じるとどうなりますか。",
+      "a": "実験的なワークスペースまたはグループ エディターを閉じると、保存・保存しない・キャンセルを選べます。エディター自身の Cancel ボタンと VS Code の終了では、確認なしで破棄されます。"
+    },
+    {
+      "q": "アイコン テーマはどう変わりましたか。",
+      "a": "Modern と Modern Color のファイル アイコン テーマで、JavaScript・TypeScript・TSConfig のアイコンがより一貫したものになり、フォルダー アイコンは前景色に合わせて変わります。"
+    }
+  ],
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151"
+  ]
+}
