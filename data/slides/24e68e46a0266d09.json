@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "24e68e46a0266d09",
+  "title": {
+    "ja": "VS Code 1.150: リモート エージェント ホストでもモデル ルーターを利用可能に（試験的）",
+    "subtitleJa": "手元のルーターを SSH・dev tunnel・WSL のリモート セッションと共有し、選択と編集ができる",
+    "original": "Model routers on remote agent hosts (Experimental)"
+  },
+  "date": "2026-12-09",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "SSH・dev tunnel・WSL のリモート エージェント ホストでモデル ルーターを使いたい VS Code ユーザー",
+    "change": "手元のルーターがリモート セッションのモデル ピッカーの Routers タブに表示される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すなら chat.copilot.modelRouter.enabled を有効にし、リモート セッションの Routers タブを確認する"
+  },
+  "beforeAfter": {
+    "before": "リモート ホスト上のセッションでは、リモート マシンに保存されたルーターだけが使えた",
+    "after": "手元のコンピューターのルーターもリモート ホストに共有され、選択できる"
+  },
+  "panels": [
+    {
+      "id": "where-and-how",
+      "heading": "使える場所と使い方",
+      "priority": "core",
+      "items": [
+        "対象は、SSH・dev tunnel・WSL など VS Code が直接接続するリモート エージェント ホスト",
+        "設定は chat.copilot.modelRouter.enabled（試験的な機能）",
+        "モデル ピッカーの Routers タブでルーターを選べ、New Router や Edit Router でセッションを離れず作成・変更できる"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "ルーティングはリモート ホスト上で行われ、ルートはそのホストで使えるモデルだけを使える",
+        "GitHub 環境として共有したコンピューターには手元のルーターは渡らず、そのコンピューターに保存されたルーターが表示される"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "そのホストに接続する人は誰でも、共有したルーター設定を読める"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "モデル ルーター", "type": "feature", "oneLine": "定義したルーティング ルールで、リクエストを複数のモデルに振り分ける機能。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150#_model-routers-on-remote-agent-hosts-experimental"
+    },
+    "documents": [
+      { "title": "Automatic model selection and routing in VS Code", "url": "https://code.visualstudio.com/docs/agent-customization/automatic-model-selection" }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150",
+    "https://code.visualstudio.com/docs/agent-customization/automatic-model-selection"
+  ],
+  "qa": [
+    {
+      "q": "どのリモート環境で使えますか？",
+      "a": "VS Code が直接接続するリモート エージェント ホスト（SSH、dev tunnel、WSL など）です。GitHub 環境として共有したコンピューターには手元のルーターは渡らず、そのコンピューターに保存されたルーターが表示されます。"
+    },
+    {
+      "q": "どう有効にしますか？",
+      "a": "設定 chat.copilot.modelRouter.enabled を使います。有効にすると、リモート セッションのモデル ピッカーの Routers タブに手元のルーターが表示されます。試験的な機能です。"
+    },
+    {
+      "q": "リモート セッションでルーターを作成・編集できますか？",
+      "a": "できます。Routers タブから New Router を選ぶか、ルーターの詳細を開いて Edit Router を選ぶと、リモート セッションを離れずに作成・変更できます。"
+    },
+    {
+      "q": "セキュリティ上の注意はありますか？",
+      "a": "共有したルーター設定は、そのホストに接続する人なら誰でも読めます。また、ルーティングはリモート ホスト上で行われるため、ルートはそのホストで使えるモデルだけを使えます。"
+    }
+  ]
+}
