@@ -1,0 +1,85 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "59b80574ea4dc485",
+  "title": {
+    "ja": "VS Code 1.150: インボックスのセッションを高優先度としてマーク（試験的）",
+    "subtitleJa": "重要なセッションを、状態が変わっても各セクションの先頭に表示できる",
+    "original": "Mark inbox sessions as high priority (Experimental)"
+  },
+  "date": "2026-12-09",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code のセッション一覧（Inbox モード）で複数のエージェント セッションを扱う開発者",
+    "change": "セッションを高優先度にマークすると、現在のセクションの先頭に表示される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "重要なセッションの右クリック メニューから「Mark as High Priority」を選ぶ"
+  },
+  "panels": [
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "1 つ以上のセッションのコンテキスト メニューから Mark as High Priority を選ぶ",
+        "マークしたセッションは、現在のセクションの先頭に表示される",
+        "行のフラグを選ぶか Enter / Space を押すと、開かずに優先度を解除できる"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "試験的機能。Inbox モードでは既定で利用できる",
+        "無効にする設定は sessions.list.inboxHighPriority.enabled",
+        "ピン留めや状態の変更は伴わず、各優先度の中では通常の並び順が適用される"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "対象のセクションは Inbox、Working、Acknowledged。スクリーン リーダーは高優先度の状態を読み上げる"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Inbox",
+      "type": "feature",
+      "oneLine": "セッション一覧を Inbox、Working、Acknowledged などの状態別に整理して表示するモード。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150 - Mark inbox sessions as high priority (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_150#_mark-inbox-sessions-as-high-priority-experimental"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150"
+  ],
+  "qa": [
+    {
+      "q": "高優先度のマークはどう付けますか？",
+      "a": "1 つ以上のセッションのコンテキスト メニューから Mark as High Priority を選びます。解除は行のフラグを選ぶか Enter / Space を押します。"
+    },
+    {
+      "q": "マークするとセッションの状態は変わりますか？",
+      "a": "変わりません。ピン留めや状態の変更はせず、現在のセクション（Inbox、Working、Acknowledged）の先頭に表示されます。各優先度の中では通常の並び順が適用されます。"
+    },
+    {
+      "q": "有効にする必要はありますか？無効にできますか？",
+      "a": "Inbox モードでは既定で利用できます。無効にするには sessions.list.inboxHighPriority.enabled を設定します。試験的機能です。"
+    },
+    {
+      "q": "スクリーン リーダーでも分かりますか？",
+      "a": "はい。スクリーン リーダーは高優先度の状態を読み上げます。"
+    }
+  ]
+}
