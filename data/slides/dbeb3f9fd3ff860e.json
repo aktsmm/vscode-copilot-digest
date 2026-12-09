@@ -1,0 +1,97 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "dbeb3f9fd3ff860e",
+  "title": {
+    "ja": "VS Code 1.150: Agents ウィンドウの Inbox 優先度（Preview）",
+    "subtitleJa": "inbox.md に書いた優先度に合うセッションを、Inbox の各セクション先頭に表示",
+    "original": "Inbox priorities (Preview)"
+  },
+  "date": "2026-12-09",
+  "topic": "VS Code",
+  "status": "preview",
+  "statusEvidence": "## Inbox priorities (Preview)",
+  "audience": {
+    "who": "Agents ウィンドウで複数のエージェントセッションを並行して扱う VS Code ユーザー",
+    "change": "自分の優先度を ~/.copilot/inbox.md に書くと、Copilot の判定モデルが合致するセッションを Inbox の先頭に上げる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "必要なら sessions.list.inboxPriorities.enabled を有効にして優先度を書く。送信先と管理者ポリシーに注意"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Inbox モードで `sessions.list.inboxPriorities.enabled` を有効化（既定はオフ）",
+        "Inbox ... メニューの Edit Inbox Priorities、またはコマンドパレットで作成・編集",
+        "`~/.copilot/inbox.md` の見出しが優先度、その下の文が説明"
+      ]
+    },
+    {
+      "id": "behavior",
+      "heading": "動作",
+      "priority": "core",
+      "items": [
+        "合致したセッションは inbox・working・on hold・acknowledged の各セクションで先頭に表示",
+        "ホバーとスクリーンリーダーのラベルに合致した優先度名を表示",
+        "合致しても Inbox のカテゴリは変わらない"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "detail",
+      "items": [
+        "サインイン済みの Copilot アカウントが必要。Inbox は最大 10 件の優先度を評価",
+        "セッション名・最後のエージェント発言・優先度を判定モデルへ送信。`ChatSessionsDecisionModels` ポリシーで管理者が制御"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Inbox モード",
+      "type": "feature",
+      "oneLine": "Agents ウィンドウのセッションを、注意が必要かどうかでグループ化する表示"
+    }
+  ],
+  "suggestions": [
+    "inbox.md に今の注力テーマを見出しで書き、完了後に更新する"
+  ],
+  "qa": [
+    {
+      "q": "この機能はどう有効にしますか？",
+      "a": "`sessions.list.inboxPriorities.enabled` を有効にします（既定はオフ）。Inbox ... メニューの Edit Inbox Priorities かコマンドパレットで inbox.md を作成して開き、優先度を書きます。"
+    },
+    {
+      "q": "優先度はどこにどう書きますか？",
+      "a": "~/.copilot/inbox.md に、見出しを優先度、その下の文を説明として書きます。Inbox は最大 10 件の優先度を評価します。"
+    },
+    {
+      "q": "合致したセッションのカテゴリは変わりますか？",
+      "a": "変わりません。合致したセッションは各 Inbox セクションの先頭に表示されるだけで、ホバーなどのラベルに合致した優先度名が出ます。"
+    },
+    {
+      "q": "送信されるデータと管理者の制御は？",
+      "a": "セッション名、最後のエージェント発言、優先度を Copilot アカウントで判定モデルに送信します。管理者は ChatSessionsDecisionModels ポリシーで制御できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.150",
+      "url": "https://code.visualstudio.com/updates/v1_150#_inbox-priorities-preview"
+    },
+    "documents": [
+      {
+        "title": "Organize and triage agent sessions",
+        "url": "https://code.visualstudio.com/docs/agents/run/sessions/organize-sessions"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_150",
+    "https://code.visualstudio.com/docs/agents/run/sessions/organize-sessions"
+  ]
+}
