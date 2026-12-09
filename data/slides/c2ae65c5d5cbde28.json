@@ -1,0 +1,90 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c2ae65c5d5cbde28",
+  "title": {
+    "ja": "カスタム パターンのドライランを REST API で開始・確認・取り消し",
+    "subtitleJa": "最大 100 件の未公開パターンを 1 回のリクエストでドライランできる",
+    "original": "Manage custom pattern dry runs via REST API"
+  },
+  "date": "2026-12-08",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "シークレット スキャンのカスタム パターンを管理するリポジトリ管理者・組織オーナー・セキュリティ マネージャー",
+    "change": "ドライランの開始、状況確認、取り消しを REST API で実行でき、結果をパターンごとに取得できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "ドライランを自動化したい場合に、各エンドポイントと必要な権限を確認する"
+  },
+  "panels": [
+    {
+      "id": "endpoints",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "POST .../secret-scanning/custom-patterns/dry-runs でドライランを開始する",
+        "GET .../dry-runs/{dry_run_id} で状況とパターンごとの一致件数を取得する",
+        "DELETE .../dry-runs/{dry_run_id} で実行中のドライランの取り消しを要求する"
+      ]
+    },
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "1 回で未公開パターンを最大 100 件。1 件でも検証に失敗すると開始しない",
+        "組織は対象の全リポジトリか選んだ最大 10 件。エンタープライズは 1〜10 件を指定",
+        "GitHub Secret Protection を有効にした Team / Enterprise の組織所有リポジトリが対象"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "detail",
+      "items": [
+        "対象リポジトリはシークレット スキャンが有効である必要がある",
+        "エンタープライズ用は admin:enterprise の classic PAT が必須。fine-grained と GitHub Apps は非対応",
+        "パターンの公開は引き続き UI で行う"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "ドライラン", "type": "term", "oneLine": "未公開のカスタム パターンを公開前に試し、一致件数を確認する実行。" }
+  ],
+  "suggestions": [
+    "完了通知は secret_scanning_custom_pattern webhook の bulk_dry_run_completed アクションで受け取れる"
+  ],
+  "qa": [
+    {
+      "q": "誰がこの API を使えますか。",
+      "a": "リポジトリ管理者、組織オーナー、組織のセキュリティ マネージャーが、それぞれの範囲で管理できます。エンタープライズ用は、エンタープライズ オーナーまたはセキュリティ マネージャーで、対象組織でシークレット スキャンを管理する権限も必要です。"
+    },
+    {
+      "q": "一度に何件のパターンを試せますか。",
+      "a": "1 回のリクエストで未公開のカスタム パターンを最大 100 件です。1 件でも検証に失敗するとバッチは開始されません。"
+    },
+    {
+      "q": "対象リポジトリの数に制限はありますか。",
+      "a": "組織では対象の全リポジトリか、選んだ最大 10 件です。エンタープライズでは 1〜10 件の指定が必要で、シークレット スキャンが有効なリポジトリに限ります。"
+    },
+    {
+      "q": "完了はどう知りますか。",
+      "a": "開始したユーザーに完了メールが届きます。通知を受けるには secret_scanning_custom_pattern webhook イベントを購読し、bulk_dry_run_completed アクションを処理します。"
+    },
+    {
+      "q": "エンタープライズ用エンドポイントの認証は。",
+      "a": "admin:enterprise スコープの personal access token (classic) が必要です。fine-grained トークンと GitHub Apps には対応していません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Manage custom pattern dry runs via REST API - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api/"
+  ]
+}
