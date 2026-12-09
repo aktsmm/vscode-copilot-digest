@@ -1,0 +1,99 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "80741cca04e19f63",
+  "title": {
+    "ja": "Actionsワークフローログのシークレットスキャン、一般提供開始",
+    "subtitleJa": "ワークフロー実行完了後にログを検査し、露出したシークレットをアラート化",
+    "original": "Secret scanning for GitHub Actions workflow logs is generally available"
+  },
+  "date": "2026-12-08",
+  "topic": "GitHub Platform",
+  "status": "ga",
+  "statusEvidence": "Secret scanning alerts for GitHub Actions workflow logs are now generally available.",
+  "audience": {
+    "who": "GitHub Secret Protection / Advanced Securityを使うEnterprise Cloudの所有者と管理者",
+    "change": "Actionsのログに残った対応プロバイダーのシークレットがアラートとして検出される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Enterprise所有者がポリシー「Secret scanning for Actions workflow logs」を有効化する。既定はオフ"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所と設定",
+      "priority": "core",
+      "items": [
+        "GitHub Enterprise Cloudで、GitHub Secret ProtectionまたはGitHub Advanced Securityが対象",
+        "Enterprise設定のPolicies > Advanced Securityで「All repositories」をEnabledにする",
+        "シークレットスキャンが有効なリポジトリにのみ適用。公開リポジトリの無料スキャンには含まれない"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "ワークフロー実行の完了後にログを検査し、対応プロバイダーのパターンでアラートを作成",
+        "アラートは location:actions-logs で絞り込める",
+        "アラートはログから認証情報を消さない。ローテーションし、同じワークフローの他の実行も確認する"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "detail",
+      "items": [
+        "有効化後に完了した実行のみが対象。既存のログは検査されない",
+        "汎用パターン、カスタムパターン、AI検出のシークレットは対象外",
+        "プライベート/内部リポジトリはワークフローごと・シークレット種別ごとに最大10件。クローズ済みも数える"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Actionsのマスキング",
+      "type": "term",
+      "oneLine": "ログ保存前にジョブへ渡されたシークレットやGITHUB_TOKENなどを伏せる既存の仕組み。誰でも適用される"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか?",
+      "a": "GitHub Enterprise Cloudで、GitHub Secret ProtectionまたはGitHub Advanced Securityを利用している場合に一般提供されています。公開リポジトリの無料のシークレットスキャンにはワークフローログのスキャンは含まれません。"
+    },
+    {
+      "q": "どう有効化しますか?",
+      "a": "Enterprise所有者がEnterprise設定のPolicies > Advanced Securityで「Secret scanning for Actions workflow logs」の「All repositories」をEnabledにします。既定はオフで、シークレットスキャンが有効なリポジトリにのみ適用されます。"
+    },
+    {
+      "q": "過去のログも検査されますか?",
+      "a": "いいえ。有効化した後に完了したワークフロー実行のログだけが検査され、既存のログは対象外です。"
+    },
+    {
+      "q": "アラートが出たらどうしますか?",
+      "a": "アラートはログから認証情報を削除しません。認証情報をローテーションし、同じワークフローの他の実行にも露出がないか確認してください。location:actions-logs で絞り込めます。"
+    },
+    {
+      "q": "Actionsのマスキングとの違いは?",
+      "a": "マスキングは全員に適用される既存機能で、ログ保存前にシークレットなどを伏せます。マスクされた値はアラートになりません。今回の機能は、伏せられずに残った対応プロバイダーのシークレットを検出します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Secret scanning for GitHub Actions workflow logs is generally available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/"
+    },
+    "documents": [
+      {
+        "title": "Secret scanning - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/code-security/concepts/secret-security/secret-scanning"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+    "https://docs.github.com/enterprise-cloud@latest/code-security/concepts/secret-security/secret-scanning"
+  ]
+}
