@@ -1,0 +1,92 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "7508621543cf5c8e",
+  "title": {
+    "ja": "2026年11月の GitHub 可用性レポート：5 件の障害と Azure 移行の進捗",
+    "subtitleJa": "11 月は 5 件の障害。コア DB の Azure 移行が進み、MySQL プライマリ 46/51 が Azure へ",
+    "original": "GitHub availability report: November 2026"
+  },
+  "date": "2026-12-10",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "GitHub.com・Actions・Copilot を業務で使う開発者と管理者",
+    "change": "11 月の障害 5 件の原因と再発防止策、Azure への移行状況が公開された",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "Actions の同時実行グループや Copilot 補完への影響があった障害の内容を把握する"
+  },
+  "panels": [
+    {
+      "id": "incidents",
+      "heading": "11 月の主な障害",
+      "priority": "core",
+      "items": [
+        "11/9 Actions：移行先リージョンのレート制限超過で最大 65% の実行に影響",
+        "11/11 Actions：Azure Cosmos DB の障害で約 340 万件の実行が開始できず保留",
+        "11/25 Copilot：補完と Next Edit Suggestions のリクエストが平均 34.2% 失敗（最大 51.6%）"
+      ]
+    },
+    {
+      "id": "azure",
+      "heading": "Azure 移行の進捗",
+      "priority": "core",
+      "items": [
+        "12/5 に中核の 6 つの DB を Azure Central US へ移行し、MySQL プライマリは 51 中 46 が Azure",
+        "残り 5 つのうち 4 つは今月、Git ストレージ用の 1 つは 1 月に移行予定",
+        "12/1 に East US 3 が本番トラフィックを開始。read のみで約 1%、年末までに read の約 30% を目標"
+      ]
+    },
+    {
+      "id": "measures",
+      "heading": "再発防止策",
+      "priority": "detail",
+      "items": [
+        "優先度ベースの負荷制限（load shedding）を全コンピュート サイトに展開",
+        "Actions はレート制限エラー時に再試行を抑える。開始に失敗した実行は失敗ステータスで表示",
+        "モデル プロバイダー側の設定変更は、段階的に適用して各段階で検証する"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "load shedding",
+      "type": "term",
+      "oneLine": "過負荷時に優先度の低いリクエストを拒否し、重要な処理を維持する仕組み。"
+    },
+    {
+      "term": "concurrency group",
+      "type": "feature",
+      "oneLine": "Actions で同じグループの実行を同時に 1 つに制限する設定。11/9 の障害で解放待ちが発生した。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub availability report: November 2026 - The GitHub Blog",
+      "url": "https://github.blog/news-insights/company-news/github-availability-report-november-2026/"
+    }
+  },
+  "qa": [
+    {
+      "q": "11 月の障害は何件で、最も影響が大きかったのは？",
+      "a": "5 件です。11/9 の Actions 障害では最悪時に 65% の実行が影響を受け、11/11 には約 340 万件の実行が開始できず保留になり、PR のマージが止まる場合がありました。"
+    },
+    {
+      "q": "Copilot への影響はあった？",
+      "a": "11/25 に、エディターのコード補完と Next Edit Suggestions のリクエストが平均 34.2%、最大 51.6% 失敗しました。原因はモデル プロバイダー側のアカウント設定変更で、プロバイダーが設定を無効にして回復しました。"
+    },
+    {
+      "q": "Actions の実行が詰まった場合、利用者側で何か必要だった？",
+      "a": "11/9 の障害後、一部の実行が concurrency group を保持したままになり、同じグループの新しい実行がブロックされましたが、GitHub 側で解放しました。11/11 の途中まで作成された実行も GitHub 側でキャンセルされました。"
+    },
+    {
+      "q": "Azure への移行はどこまで進んだ？",
+      "a": "12/5 に中核の 6 つの DB を移行し、本番 MySQL プライマリ 51 のうち 46 が Azure で稼働しています。残り 4 つは今月、Git ストレージ用の 1 つは 1 月に移行予定です。"
+    }
+  ],
+  "evidence": [
+    "https://github.blog/news-insights/company-news/github-availability-report-november-2026/"
+  ]
+}
