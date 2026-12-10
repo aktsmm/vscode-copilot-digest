@@ -1,0 +1,94 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "89fc29674e91f34b",
+  "title": {
+    "ja": "VS Code Sweeper: 25,000 件超の Issue を AI が精査し、確認済みの重複などはボットが自動クローズ",
+    "subtitleJa": "提案のみから開始し、別モデルの二次レビューを通った提案だけをボットが閉じる運用へ",
+    "original": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one"
+  },
+  "date": "2026-12-10",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code リポジトリに Issue を報告する人、および AI による Issue トリアージに関心がある開発者",
+    "change": "二次レビューで確認された重複などの Issue を、ボットが自動でクローズするようになった",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "ボットに閉じられた Issue が誤りだと思う場合は、その Issue に返信する。チームの担当者が全返信を読む"
+  },
+  "panels": [
+    {
+      "id": "rollout",
+      "heading": "導入の経緯",
+      "priority": "core",
+      "items": [
+        "6 月末: Sweeper が Issue を精査し、クローズを提案するだけ",
+        "8 月: 別のモデルによる二次レビューがクローズ提案を検証",
+        "10 月下旬から: 二次レビューを通った提案をボットがクローズ"
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "heading": "仕組みと自動クローズの条件",
+      "priority": "core",
+      "items": [
+        "Copilot CLI が Issue・コメント・重複候補・最新コードを読み、判定を出す。判定は継続・領域変更・追加情報の依頼・クローズ提案",
+        "二次レビューは重複と「main に実装済み」のみ対象。別ベンダーのモデルが確認",
+        "条件: 二次レビューで確認済み、担当者が除外していない、レビュー後に誰も触れていない",
+        "実装済みは、さらに安定版 2 回分の提供とレポーターのコメントなしが必要"
+      ]
+    },
+    {
+      "id": "results",
+      "heading": "これまでの結果",
+      "priority": "core",
+      "items": [
+        "25,000 件超を精査し、約 3,300 件のクローズを提案。4 件に 3 件が閉じられ、ボットは約 670 件",
+        "確認できた誤クローズは 6 件で、うち 1 件がボット"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "信頼度スコアは当てにならず、高信頼の提案も 5 件に 1 件以上が誤りだった",
+        "ボットの close への返信は 13 件。担当者が全返信を読み、誤りなら再オープンする"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Sweeper", "type": "product", "oneLine": "ClawSweeper に着想を得た、未解決 Issue を精査する AI レビュー ツール。" },
+    { "term": "二次レビュー", "type": "term", "oneLine": "最初のレビューの結果を見ず、別ベンダーのモデルがクローズ提案を確認する工程。" },
+    { "term": "BM25", "type": "term", "oneLine": "Issue タイトルに対するキーワード検索。重複候補の検出を補う。" }
+  ],
+  "qa": [
+    {
+      "q": "ボットはどんな Issue を自動でクローズするのか",
+      "a": "二次レビューで確認された重複と、main に実装済みの Issue です。担当者が提案を除外しておらず、レビュー後に誰も Issue に触れていないことが条件です。実装済みは、安定版 2 回分の提供とレポーターのコメントなしも必要です。"
+    },
+    {
+      "q": "Sweeper 自体が Issue を閉じるのか",
+      "a": "閉じません。Sweeper は候補の一覧を作るだけで、スケジュール実行される GitHub Action が GitHub 上で各候補を再確認してから閉じます。"
+    },
+    {
+      "q": "ボットに閉じられた Issue が誤りだったらどうするか",
+      "a": "その Issue に返信します。チームの担当者が外部からの返信をすべて読み、誤りなら再オープンします。ボットの約 670 件のクローズで返信は 13 件、誤りは 1 件でした。"
+    },
+    {
+      "q": "なぜ信頼度スコアで自動クローズしないのか",
+      "a": "信頼度が高い約 90 件の提案を検証したところ、5 件に 1 件以上が誤りで、0.95 の提案も 0.9 と同程度に誤っていたためです。そこで別モデルの二次レビューを加えました。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
+      "url": "https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper"
+  ]
+}
