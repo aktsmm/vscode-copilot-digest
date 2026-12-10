@@ -1,0 +1,101 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "44c0612fc059f889",
+  "title": {
+    "ja": "Copilot アプリで Word・Excel・PowerPoint ファイルを扱えるように",
+    "subtitleJa": "会話の横のキャンバスで Office ファイルを開いて編集。作成・編集の依頼も可能（パブリック プレビュー）",
+    "original": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app"
+  },
+  "date": "2026-12-09",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "Working with Office files in the app is in public preview.",
+  "audience": {
+    "who": "GitHub Copilot アプリで、コード以外の文書・表・資料も扱いたい利用者と管理者",
+    "change": "OneDrive や SharePoint の Office ファイルをアプリ内のキャンバスで開き、自分で編集または Copilot に依頼できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "使うなら Microsoft アカウントでサインインする。Business / Enterprise は管理者がポリシーを有効にする"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Copilot アプリの機能で、ポリシーで制御される",
+        "プレビュー中は Copilot Individual で既定で有効、Business と Enterprise で既定で無効",
+        "ファイルの作成・変更の依頼には Microsoft 365 Copilot ライセンスが必要"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Accounts > Sign in with Microsoft でサインインする",
+        "Copilot に作成を頼むか、OneDrive / SharePoint のリンクを渡す",
+        "ファイルは右側のキャンバスに開き、自分で編集するか Copilot に変更を依頼する",
+        "他の人との同時編集では、変更がリアルタイムで見える"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "キャンバスで開けるのは OneDrive / SharePoint のファイルのみ。新規ファイルは OneDrive に保存",
+        "ローカル ファイルは OneDrive にコピーをアップロードして開く（上限 12 MiB）"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "作成・編集の依頼では、直近 20 ターンまでの会話の文脈が Microsoft 365 Copilot エージェントに渡る",
+        "渡したくない内容があるときは、新しい会話で Office の作業を始める"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Office キャンバス", "type": "feature", "oneLine": "Word・Excel・PowerPoint を会話の右側のパネルで開いて編集できる、アプリ内蔵の画面。" },
+    { "term": "Microsoft 365 Copilot ライセンス", "type": "term", "oneLine": "Copilot にファイルの作成・編集を任せるために必要な有料ライセンス。" }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "プレビュー中は、Copilot Individual で既定で有効、Copilot Business と Enterprise では既定で無効です。「Built-in Office plugins for the GitHub Copilot app」ポリシーで制御され、管理者が組織や Enterprise の設定で変更できます。"
+    },
+    {
+      "q": "Copilot にファイルを作ってもらうには何が必要ですか。",
+      "a": "Copilot アプリへのサインインと Microsoft アカウントの接続に加え、有料の Microsoft 365 Copilot ライセンスが必要です。ライセンスがない場合は、既存ファイルを開いて自分で編集できます。"
+    },
+    {
+      "q": "ローカルの Office ファイルも開けますか。",
+      "a": "キャンバスで開けるのは OneDrive / SharePoint のファイルだけです。ローカル ファイルは、別のコピーを OneDrive にアップロードして開きます。元のファイルは変わらず、上限は 12 MiB です。"
+    },
+    {
+      "q": "会話の内容は Microsoft に送られますか。",
+      "a": "作成・編集を依頼すると、要求と直近 20 ターンまでの会話の文脈が Microsoft 365 Copilot エージェントに渡ります。開いて自分で編集するだけなら渡りません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
+    },
+    "documents": [
+      {
+        "title": "Creating and editing Office files in the GitHub Copilot app - GitHub Docs",
+        "url": "https://docs.github.com/copilot/how-tos/github-copilot-app/working-with-office-files"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+    "https://docs.github.com/copilot/how-tos/github-copilot-app/working-with-office-files"
+  ]
+}
