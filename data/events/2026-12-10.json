@@ -1,19 +1,231 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T09:49:51.240Z",
+  "generatedAt": "2026-12-10T21:04:23.252Z",
   "latestRun": {
-    "generatedAt": "2026-12-10T09:49:51.240Z",
-    "newEventsCount": 4,
+    "generatedAt": "2026-12-10T21:04:23.252Z",
+    "newEventsCount": 11,
     "newEventIds": [
-      "github-changelog:https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
-      "copilot-whats-new:de9fbcf091c303c4eb082a330b5fec5342dd0487e4432ac288163882435f8579",
-      "docs-github-copilot-howtos:22b5b6c1c7f9f353dbcd8e892a2a6e8c38f101257b8ca2888a63c93892fb3ca0"
+      "github-changelog:https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "github-changelog:https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "github-changelog:https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-10-issue-artifacts-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "vscode-feed:https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper",
+      "copilot-whats-new:4545192aa9cf6ebff9938e0c440eb0c20d372304ffda281dbc12dd0b69c39b38"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:4545192aa9cf6ebff9938e0c440eb0c20d372304ffda281dbc12dd0b69c39b38",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-10T21:04:20.574Z",
+      "publishedAt": "2026-12-10T21:04:20.571Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 13 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 13,
+        "headings": [],
+        "additions": [
+          "DEC.10ImprovementIssue statuses and repository boards preview improvementsProjects and Issues",
+          "Projects and Issues",
+          "DEC.10ReleaseProgrammatic tool calling in GitHub Copilot×CopilotCLI… +1",
+          "×",
+          "Copilot",
+          "CLI",
+          "… +1",
+          "DEC.10ReleaseIssue artifacts are now generally availableProjects and Issues",
+          "DEC.10ImprovementView and remove organization access to your npm packagesSupply Chain Security",
+          "Supply Chain Security",
+          "DEC.10ReleaseGitHub Desktop 4.0: Copilot-assisted and per-account commits×Client AppsCopilot… +1",
+          "Client Apps",
+          "DEC.10ReleaseImage generation in GitHub Copilot is generally availableCopilot"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.389Z",
+      "publishedAt": "2026-12-10T19:43:04.000Z",
+      "title": "Issue statuses and repository boards preview improvements",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/",
+      "summary": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback.\nThe post Issue statuses and repository boards preview improvements appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Projects and Issues"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.352Z",
+      "publishedAt": "2026-12-10T19:34:24.000Z",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview.\nThe post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot",
+        "CLI"
+      ],
+      "isFutureDated": false,
+      "score": 6
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.389Z",
+      "publishedAt": "2026-12-10T19:34:24.000Z",
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview.\nThe post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot",
+        "CLI"
+      ],
+      "isFutureDated": false,
+      "score": 6
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-10-issue-artifacts-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.389Z",
+      "publishedAt": "2026-12-10T18:37:50.000Z",
+      "title": "Issue artifacts are now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/",
+      "summary": "Issue artifacts are now generally available, giving you a place to attach agent-generated outputs and other important context directly to an issue. By keeping plans, research, links, and visualizatio…\nThe post Issue artifacts are now generally available appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Projects and Issues"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.389Z",
+      "publishedAt": "2026-12-10T17:57:14.000Z",
+      "title": "View and remove organization access to your npm packages",
+      "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
+      "summary": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante…\nThe post View and remove organization access to your npm packages appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.352Z",
+      "publishedAt": "2026-12-10T17:56:49.000Z",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.\nThe post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Client Apps",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.389Z",
+      "publishedAt": "2026-12-10T17:56:49.000Z",
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "summary": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you.\nThe post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Client Apps",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.352Z",
+      "publishedAt": "2026-12-10T17:42:01.000Z",
+      "title": "Image generation in GitHub Copilot is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available.\nThe post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.389Z",
+      "publishedAt": "2026-12-10T17:42:01.000Z",
+      "title": "Image generation in GitHub Copilot is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "summary": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available.\nThe post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
     {
       "eventId": "copilot-whats-new:de9fbcf091c303c4eb082a330b5fec5342dd0487e4432ac288163882435f8579",
       "sourceId": "copilot-whats-new",
@@ -135,6 +347,22 @@
       "categories": [
         "News & insights",
         "Company news"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper",
+      "sourceId": "vscode-feed",
+      "sourceName": "VS Code Feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T21:04:19.465Z",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "title": "VS Code Sweeper: reviewing 25,000 issues, and when we let a bot close one",
+      "url": "https://code.visualstudio.com/blogs/2026/12/10/vscode-sweeper",
+      "summary": "How the VS Code team used AI to review 25,000 open issues, why it only proposed closes for months, and what it took before a bot could close one.\n Read the full article",
+      "categories": [
+        "blog"
       ],
       "isFutureDated": false,
       "score": 0
