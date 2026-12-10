@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-10T04:25:48.832Z",
+  "latestRun": {
+    "generatedAt": "2026-12-10T04:25:48.832Z",
+    "newEventsCount": 4,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "github-copilot-blog:https://github.blog/github-availability-report-november-2026",
+      "copilot-whats-new:7cfd48d3ea2b61acd28b1c4ce401979900e6836bfd510e509c45295ec42337e7"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:7cfd48d3ea2b61acd28b1c4ce401979900e6836bfd510e509c45295ec42337e7",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-10T04:25:46.619Z",
+      "publishedAt": "2026-12-10T04:25:46.615Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.9ImprovementSeverity filters for GitHub Copilot code reviewCopilot",
+          "Copilot"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/github-availability-report-november-2026",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T04:25:46.250Z",
+      "publishedAt": "2026-12-10T01:36:41.000Z",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services.\nThe post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
+      "categories": [
+        "News & insights",
+        "Company news"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T04:25:46.219Z",
+      "publishedAt": "2026-12-09T22:36:10.000Z",
+      "title": "Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.\nThe post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T04:25:46.234Z",
+      "publishedAt": "2026-12-09T22:36:10.000Z",
+      "title": "Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting.\nThe post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    }
+  ],
+  "errors": []
+}
