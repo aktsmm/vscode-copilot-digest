@@ -1,0 +1,81 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "8f7aa77710cbcb64",
+  "title": {
+    "ja": "npm パッケージへの組織のアクセスを、設定画面で確認・削除可能に",
+    "subtitleJa": "npmjs.com のパッケージ設定に Organizations セクションが追加され、組織の削除もできる",
+    "original": "View and remove organization access to your npm packages"
+  },
+  "date": "2026-12-10",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "アカウントに直接アクセス権があり、npm パッケージをメンテナンスしている開発者",
+    "change": "パッケージ設定の Organizations セクションで、アクセスを持つ組織を確認し、削除できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Organizations の一覧を定期的に見直し、不要な組織のアクセスを削除する"
+  },
+  "panels": [
+    {
+      "id": "where-and-who",
+      "heading": "使える場所と対象",
+      "priority": "core",
+      "items": [
+        "npmjs.com のパッケージ設定にある新しい Organizations セクション",
+        "対象は、組織のチーム経由だけでなく、自分のアカウントに直接アクセス権があるパッケージのメンテナー"
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Organizations セクションで、パッケージにアクセスできる組織を確認する",
+        "アクセスを外したい組織は、同じセクションから削除する",
+        "直接のメンテナーは、アクセスの管理で同等の権限を持つ"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "パッケージは複数の組織と共有でき、各組織がメンテナンスできる",
+        "組織のチームにメンバーがいなくても、組織のアクセスは残り続ける"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Organizations セクション", "type": "feature", "oneLine": "パッケージ設定内で、アクセスを持つ組織の確認と削除ができる画面。" }
+  ],
+  "qa": [
+    {
+      "q": "この機能は誰が使えますか。",
+      "a": "npm パッケージをメンテナンスしていて、組織のチーム経由だけでなく自分のアカウントに直接アクセス権が付与されている人が対象です。"
+    },
+    {
+      "q": "どこで確認できますか。",
+      "a": "npmjs.com のパッケージ設定に追加された Organizations セクションで、パッケージへのアクセスを持つ組織を確認できます。"
+    },
+    {
+      "q": "組織のチームが空でもアクセスは残りますか。",
+      "a": "残ります。組織のアクセスは、組織のチームにメンバーがいなくても維持されます。そのため、不要な組織は一覧から削除します。"
+    },
+    {
+      "q": "何をすればよいですか。",
+      "a": "Organizations の一覧を定期的に見直し、不要になった組織のアクセスを削除して、パッケージのアクセスを最新に保ちます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "View and remove organization access to your npm packages - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/"
+  ]
+}
