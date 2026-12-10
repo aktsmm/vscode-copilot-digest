@@ -1,0 +1,93 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "58ebb1f8099ddd95",
+  "title": {
+    "ja": "Issue artifacts、一般提供開始",
+    "subtitleJa": "計画・調査・HTMLなどをIssueに直接添付でき、エージェントの文脈と記録になる",
+    "original": "Issue artifacts are now generally available"
+  },
+  "date": "2026-12-10",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "Issue artifacts are now generally available",
+  "audience": {
+    "who": "GitHub.comのFree / Team / Enterprise CloudでIssueを使う開発者とチーム",
+    "change": "エージェントの成果物や計画、リンクをIssueに添付し、全画面表示やHTML編集もできる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Issueで「Add artifact」を押すか、Copilot appのセッションで成果物の作成を依頼して試す"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub.comのGitHub Free、GitHub Team、GitHub Enterprise Cloudで利用可能",
+        "GitHub Enterprise Serverは3.25で対応予定、データレジデンシー付きEnterprise Cloudは2027年初頭に対応予定"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "GitHub.com: Issueを開いて「Add artifact」ボタンをクリック",
+        "GitHub Copilot app: Issueで作業し、計画やHTMLモックアップなどの作成をセッションに依頼すると自動で添付",
+        "GitHub CLI: gh issue artifact コマンドで作成・編集・一覧・表示・ダウンロード・削除"
+      ]
+    },
+    {
+      "id": "ga-additions",
+      "heading": "GAで加わったこと",
+      "priority": "detail",
+      "items": [
+        "成果物の全画面表示、Copilot appでのHTML成果物の作成・編集・表示",
+        "GitHub Slack appでSlackスレッドからIssueを作ると、スレッドが成果物として自動添付（Teams appは近日対応）"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Issue artifact",
+      "type": "feature",
+      "oneLine": "Issueに添付する名前付きコンテンツ。計画、調査、リンク、HTMLなどを作業と共に保持する"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "GitHub.comのGitHub Free、GitHub Team、GitHub Enterprise Cloudで使えます。Enterprise Serverは3.25で対応予定、データレジデンシー付きEnterprise Cloudは2027年初頭に対応予定です。"
+    },
+    {
+      "q": "どうやって成果物を作りますか。",
+      "a": "GitHub.comではIssueを開いて「Add artifact」をクリックします。Copilot appではIssueで作業し、計画やHTMLモックアップなどの作成をセッションに依頼すると、自動でIssueに添付されます。"
+    },
+    {
+      "q": "CLIや他のエージェントからも扱えますか。",
+      "a": "GitHub CLIを使う他のコーディングエージェントや開発者ツールも、gh issue artifact コマンドで成果物の作成、編集、一覧、表示、ダウンロード、削除ができます。"
+    },
+    {
+      "q": "SlackやTeamsとの連携はありますか。",
+      "a": "GitHub Slack appでSlackスレッドからIssueを作成すると、スレッドが成果物として自動添付されます。Teams appへの対応は近日予定です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Issue artifacts are now generally available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-10-issue-artifacts-ga/"
+    },
+    "documents": [
+      {
+        "title": "問題のあるアーティファクトの使用 - GitHubドキュメント",
+        "url": "https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/using-artifacts-with-issues"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-10-issue-artifacts-ga/",
+    "https://docs.github.com/ja/issues/tracking-your-work-with-issues/using-issues/using-artifacts-with-issues"
+  ]
+}
