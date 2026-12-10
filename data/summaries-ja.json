@@ -5338,5 +5338,16 @@
       "East US 3が12月1日に初の本番トラフィックを受け、read約1%を担当",
       "優先度ベースの負荷制限を全コンピュートサイトに展開"
     ]
+  },
+  "44c0612fc059f889": {
+    "title": "GitHub CopilotアプリでWord・Excel・PowerPointを編集可能に(パブリックプレビュー)",
+    "summary": "GitHub Copilotアプリ内のキャンバスで、Word・Excel・PowerPointファイルを作成・編集できるようになった。Copilotに依頼するかOneDrive/SharePointのリンクを渡すと会話の横でファイルが開き、自分で編集することも変更を頼むこともでき、他のユーザーとのリアルタイム共同編集にも対応する。",
+    "why": "Copilot BusinessとEnterpriseでは既定で無効のため、利用したい管理者はポリシーを有効にする必要がある。",
+    "points": [
+      "パブリックプレビューで、Individualsプランは既定で有効、Business/Enterpriseは既定で無効",
+      "Copilotアプリ上でMicrosoftアカウントにサインインして接続する",
+      "Copilotによるファイルの作成・変更にはMicrosoft 365 Copilotライセンスが必要",
+      "新規ファイルはOneDriveに保存され、アクセスはMicrosoft 365の権限で制御される"
+    ]
   }
 }
