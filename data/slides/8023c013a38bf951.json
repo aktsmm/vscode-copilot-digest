@@ -1,0 +1,103 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "8023c013a38bf951",
+  "title": {
+    "ja": "Copilotの画像生成、一般提供開始",
+    "subtitleJa": "チャットで頼むと画像を生成・プレビューし、プロジェクトに保存する",
+    "original": "Image generation in GitHub Copilot is generally available"
+  },
+  "date": "2026-12-10",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "Image generation in GitHub Copilot is generally available",
+  "audience": {
+    "who": "Copilot Pro / Pro+ / Business / Enterpriseを利用する開発者と、モデルポリシーを管理する組織・Enterprise管理者",
+    "change": "別ツールを使わず、会話内で画像を生成・編集してプロジェクトに保存できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "利用するにはCopilotセッションで作りたい画像を説明する。管理者はモデルポリシーで利用可否を管理する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Copilot Pro、Pro+、Max、Business、Enterpriseで利用可能。Copilot FreeとStudentでは使えない",
+        "Visual Studio Code、GitHub Copilot app、GitHub Copilot CLI、github.comのCopilot in the cloudで利用可能"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Copilotセッションを開き、必要な画像を自然言語で説明する",
+        "GPT Image 2.5 Flareが生成し、会話内でプレビューしてプロジェクトに保存する",
+        "同じ会話で修正を依頼して画像を調整できる"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "セッションのモデルとは別に課金され、AI creditsに加算される",
+        "「Made with AI」の透かしは利用者ごとの任意設定で既定はオフ。組織での必須化は未対応",
+        "モデルが無効なら、メンバーは画像を生成できない"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "GPT Image 2.5 Flare",
+      "type": "product",
+      "oneLine": "Copilotの画像生成で、セッションのモデルが呼び出す専用モデル"
+    },
+    {
+      "term": "C2PA",
+      "type": "term",
+      "oneLine": "ファイルの作成・編集の経緯を記録する、署名付き改ざん検知メタデータの業界標準"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "Copilot Pro、Pro+、Max、Business、Enterpriseで使えます。Copilot FreeとCopilot Studentでは利用できません。"
+    },
+    {
+      "q": "どの環境で画像を生成できますか。",
+      "a": "Visual Studio Code、GitHub Copilot app、GitHub Copilot CLI、github.comのCopilot in the cloudで利用できます。"
+    },
+    {
+      "q": "料金はどうなりますか。",
+      "a": "セッションのモデルとは別に課金され、テキストと画像のトークンで計測されてAI creditsに加算されます。"
+    },
+    {
+      "q": "組織として利用を止められますか。",
+      "a": "組織・Enterpriseの管理者が、他のモデルと同様にモデルポリシーで画像生成モデルを管理できます。無効にするとメンバーは生成できません。"
+    },
+    {
+      "q": "生成画像の出所を示す印は付きますか。",
+      "a": "署名付きC2PAコンテンツ資格情報が付き、可能な場合は不可視の透かしも埋め込まれます。見える「Made with AI」透かしは利用者が任意で有効にでき、既定はオフです。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Image generation in GitHub Copilot is generally available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/"
+    },
+    "documents": [
+      {
+        "title": "About image generation in GitHub Copilot - GitHub Docs",
+        "url": "https://docs.github.com/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-10-image-generation-in-copilot-ga/",
+    "https://docs.github.com/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation"
+  ]
+}
