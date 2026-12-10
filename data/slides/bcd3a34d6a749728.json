@@ -1,0 +1,89 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "bcd3a34d6a749728",
+  "title": {
+    "ja": "GitHub Desktop 4.0、アカウント別コミットとCopilotコミット支援",
+    "subtitleJa": "リポジトリごとの割り当てアカウントでコミットし、Copilotが変更を分割してコミット",
+    "original": "GitHub Desktop 4.0: Copilot-assisted and per-account commits"
+  },
+  "date": "2026-12-10",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "GitHub Desktopで個人・仕事用など複数アカウントを使う開発者と、Copilotを利用するユーザー",
+    "change": "各アカウントに専用のコミット名・メールを設定でき、Copilotが選択した変更を複数コミットに分けて作成する",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "GitHub Desktop 4.0へ更新し、Accountsの設定でアカウントごとの名前とメールを設定する"
+  },
+  "beforeAfter": {
+    "before": "割り当てアカウントでサインインしても、コミットにはGit設定の名前とメールが使われた",
+    "after": "各リポジトリが割り当てられたアカウントとしてコミットする"
+  },
+  "panels": [
+    {
+      "id": "account-commits",
+      "heading": "アカウント別コミット",
+      "priority": "core",
+      "items": [
+        "アカウントごとにコミット名とメールを設定でき、割り当て済みリポジトリで自動的に使われる",
+        "他のGitアプリが使うIDは変わらない。外部Gitアプリと共有するのは任意で、既定はオフ",
+        "Accountsの設定から、アカウントを使うリポジトリを選べる。新規リポジトリ作成時にもアカウントを選択可能"
+      ]
+    },
+    {
+      "id": "copilot-commits",
+      "heading": "Copilotコミット支援",
+      "priority": "core",
+      "items": [
+        "含めたい変更を選ぶと、Copilotがコミットを計画・分割・作成し、各コミットに生成メッセージを付ける",
+        "Git操作は利用者が管理でき、問題が起きても復旧できる",
+        "すべてのGitHub Copilotプランで利用可能"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提",
+      "priority": "detail",
+      "items": [
+        "GitHub Desktopは無料。Copilot機能の利用にはGitHub Copilotへのアクセスが必要"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Copilot-assisted commits",
+      "type": "feature",
+      "oneLine": "選択した変更をCopilotが計画・分割し、メッセージ付きの複数コミットとして作成する機能"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Copilotコミット支援はどのプランで使えますか",
+      "a": "記事によると、すべてのGitHub Copilotプランのユーザーが利用できます。GitHub Desktop自体は無料ですが、Copilot機能の利用にはGitHub Copilotへのアクセスが必要です。"
+    },
+    {
+      "q": "アカウント別のコミットIDは何が変わりますか",
+      "a": "これまではGit設定の名前とメールが使われ、仕事用リポジトリに個人メールが付くことがありました。4.0では各リポジトリが割り当てられたアカウントとしてコミットします。"
+    },
+    {
+      "q": "設定したIDはターミナルなど他のGitアプリにも反映されますか",
+      "a": "既定では反映されず、他のGitアプリが使うIDは変わりません。ターミナルやエディタでも同じ設定を使いたい場合は、共有を任意でオンにできます。"
+    },
+    {
+      "q": "リポジトリに使うアカウントはどこで選びますか",
+      "a": "Accountsの設定から、アカウントを使うリポジトリを直接選べます。新しいリポジトリを作るときにアカウントを選ぶこともできます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/"
+  ]
+}
