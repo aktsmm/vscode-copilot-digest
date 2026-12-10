@@ -1,19 +1,90 @@
 {
   "date": "2026-12-10",
-  "generatedAt": "2026-12-10T04:25:48.832Z",
+  "generatedAt": "2026-12-10T09:49:51.240Z",
   "latestRun": {
-    "generatedAt": "2026-12-10T04:25:48.832Z",
+    "generatedAt": "2026-12-10T09:49:51.240Z",
     "newEventsCount": 4,
     "newEventIds": [
-      "github-changelog:https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "github-copilot-blog:https://github.blog/github-availability-report-november-2026",
-      "copilot-whats-new:7cfd48d3ea2b61acd28b1c4ce401979900e6836bfd510e509c45295ec42337e7"
+      "github-changelog:https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "copilot-whats-new:de9fbcf091c303c4eb082a330b5fec5342dd0487e4432ac288163882435f8579",
+      "docs-github-copilot-howtos:22b5b6c1c7f9f353dbcd8e892a2a6e8c38f101257b8ca2888a63c93892fb3ca0"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:de9fbcf091c303c4eb082a330b5fec5342dd0487e4432ac288163882435f8579",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-10T09:49:48.603Z",
+      "publishedAt": "2026-12-10T09:49:48.599Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.10ReleaseWork with Word, Excel and PowerPoint files in the GitHub Copilot appCopilot",
+          "Copilot"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T09:49:47.961Z",
+      "publishedAt": "2026-12-10T06:51:01.000Z",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p…\nThe post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-10T09:49:47.975Z",
+      "publishedAt": "2026-12-10T06:51:01.000Z",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p…\nThe post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
     {
       "eventId": "copilot-whats-new:7cfd48d3ea2b61acd28b1c4ce401979900e6836bfd510e509c45295ec42337e7",
       "sourceId": "copilot-whats-new",
@@ -101,6 +172,31 @@
       ],
       "isFutureDated": false,
       "score": 1
+    },
+    {
+      "eventId": "docs-github-copilot-howtos:22b5b6c1c7f9f353dbcd8e892a2a6e8c38f101257b8ca2888a63c93892fb3ca0",
+      "sourceId": "docs-github-copilot-howtos",
+      "sourceName": "GitHub Docs / Copilot how-tos",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-10T09:49:49.920Z",
+      "publishedAt": "2026-12-10T09:49:49.920Z",
+      "title": "GitHub Docs / Copilot how-tos changed",
+      "url": "https://docs.github.com/en/copilot/how-tos",
+      "summary": "Detected 1 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 1,
+        "headings": [],
+        "additions": [
+          "Creating and editing Office files in the GitHub Copilot app"
+        ]
+      },
+      "headings": [
+        "How-tos for GitHub Copilot"
+      ],
+      "score": 2
     }
   ],
   "errors": []
