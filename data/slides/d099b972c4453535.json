@@ -1,0 +1,97 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "d099b972c4453535",
+  "title": {
+    "ja": "Copilot の programmatic tool calling（パブリックプレビュー）",
+    "subtitleJa": "モデルが JavaScript を書き、run_program で複数ツール呼び出しを 1 回にまとめて実行できる",
+    "original": "Programmatic tool calling in GitHub Copilot"
+  },
+  "date": "2026-12-10",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview.",
+  "audience": {
+    "who": "Copilot CLI、Copilot アプリ、Copilot SDK で複数ステップの作業を効率化したい開発者",
+    "change": "ツール呼び出しごとにモデルへ戻らず、短い JavaScript で連鎖・ループ・出力の絞り込みができる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試す場合は各クライアントで programmaticToolCalling を有効化する（既定はオフ）"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Copilot CLI、Copilot アプリ、Copilot SDK で、パブリックプレビューとして利用可能",
+        "すべての Copilot プランが対象。既定はオフ",
+        "Business・Enterprise は組織の既存の Copilot ポリシーに従う"
+      ]
+    },
+    {
+      "id": "opt-in",
+      "heading": "有効化の方法",
+      "priority": "core",
+      "items": [
+        "CLI（v1.0.123 以降）: `/settings programmaticToolCalling on` を実行し、再起動",
+        "アプリ（v1.7.0 以降）: Settings → Experimental で有効化（新しいセッションに適用）",
+        "SDK（v2.0.11 以降）: セッションオプションで `tools.programmaticToolCalling.enabled` を true に設定"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "プログラムは Copilot ランタイム内の制限付き JavaScript 環境でローカル実行され、既存ツール以外のファイル・ネットワーク・シェルには直接アクセスできない",
+        "プログラムと呼び出される各ツールは、通常の権限確認・フック・サンドボックス設定の対象"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "run_program",
+      "type": "feature",
+      "oneLine": "モデルが書いた短い JavaScript を Copilot が実行するためのツール"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "すべての GitHub Copilot プランでパブリックプレビューとして利用できます。Copilot Business と Enterprise では、組織の既存の Copilot ポリシーに従ってアクセスが決まります。"
+    },
+    {
+      "q": "既定で有効ですか？",
+      "a": "いいえ。パブリックプレビュー中は既定でオフです。CLI、Copilot アプリ、SDK のそれぞれで自分で有効化する必要があります。"
+    },
+    {
+      "q": "Copilot CLI ではどう有効にしますか？",
+      "a": "v1.0.123 以降で `/settings programmaticToolCalling on` を実行するか、/settings の Behavior で programmaticToolCalling を切り替え、Copilot CLI を再起動します。"
+    },
+    {
+      "q": "何が速く・安くなりますか？",
+      "a": "ツール呼び出しごとにモデルへ戻らずに済むため、モデルとのやり取りが減り、複数ステップの作業が速くなります。コンテキストのノイズやトークン消費も、予測しやすい作業で減らせます。"
+    },
+    {
+      "q": "生成されたプログラムは安全ですか？",
+      "a": "制限付き JavaScript 環境でローカル実行され、Copilot の既存ツール以外でファイル・ネットワーク・シェルに直接アクセスできません。プログラムと各ツール呼び出しは、通常の権限確認・フック・サンドボックス設定を通ります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Programmatic tool calling in GitHub Copilot - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    },
+    "documents": [
+      {
+        "title": "microsoft/copilot-sdk - GitHub",
+        "url": "https://github.com/microsoft/copilot-sdk"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+  ]
+}
