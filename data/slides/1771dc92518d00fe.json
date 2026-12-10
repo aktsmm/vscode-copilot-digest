@@ -1,0 +1,85 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "1771dc92518d00fe",
+  "title": {
+    "ja": "Copilotコードレビューのコメント重大度フィルター、一般提供開始",
+    "subtitleJa": "リポジトリ設定で、Copilotが投稿するコメントを重大度で絞り込める",
+    "original": "Severity filters for GitHub Copilot code review"
+  },
+  "date": "2026-12-09",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "The setting is now generally available on github.com",
+  "audience": {
+    "who": "github.com でCopilotコードレビューを使うリポジトリ管理者とレビュー担当者",
+    "change": "低重大度のコメントを除外し、中・高重大度のコメントに集中できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "管理者権限でリポジトリ設定のCopilot > Code reviewからフィルターを選ぶ"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.com で、Copilotコードレビューが使えるリポジトリが対象",
+        "Copilot Pro、Pro+、Max、Business、Enterpriseで利用可能"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "リポジトリの設定で Copilot を選び、Code review を開いてフィルターを選択",
+        "すべてのコメントを表示（既定）: 全重大度で投稿。変更しなければ従来どおり",
+        "中と高を表示: 低重大度のコメントを省略",
+        "高のみ表示: 高重大度のコメントだけ投稿"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "detail",
+      "items": [
+        "設定を変更するにはリポジトリの管理者権限が必要"
+      ]
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Severity filters for GitHub Copilot code review - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+    },
+    "documents": [
+      {
+        "title": "GitHub Copilotによるコード レビューの構成 - GitHubドキュメント",
+        "url": "https://docs.github.com/ja/copilot/how-tos/copilot-on-github/set-up-copilot/configure-code-review"
+      }
+    ]
+  },
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "github.com でCopilotコードレビューが使えるリポジトリが対象で、Copilot Pro、Pro+、Max、Business、Enterpriseで利用できます。"
+    },
+    {
+      "q": "どこで設定しますか？",
+      "a": "リポジトリの設定で Copilot を選び、Code review を開いてフィルターを選びます。"
+    },
+    {
+      "q": "誰が設定を変更できますか？",
+      "a": "リポジトリの管理者権限を持つユーザーです。"
+    },
+    {
+      "q": "既存の動作は変わりますか？",
+      "a": "既定は「すべてのコメントを表示」で、全重大度のコメントを投稿します。変更しなければ従来の動作のままです。"
+    }
+  ],
+  "evidence": [
+    "https://github.blog/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+  ]
+}
