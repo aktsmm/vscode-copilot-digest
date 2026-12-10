@@ -1,0 +1,83 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "20826cff8d151180",
+  "title": {
+    "ja": "Issue ステータスとリポジトリボードのプレビュー改善",
+    "subtitleJa": "プロジェクトとのステータス同期が任意（既定オフ）になり、列の非表示などが可能に",
+    "original": "Issue statuses and repository boards preview improvements"
+  },
+  "date": "2026-12-10",
+  "topic": "GitHub Platform",
+  "status": "preview",
+  "statusEvidence": "Since launching the public preview of issue statuses and repository boards, we've made several improvements based on your feedback.",
+  "audience": {
+    "who": "Issue ステータスとリポジトリボードのパブリックプレビューを使っている開発者・プロジェクト管理者",
+    "change": "ステータス同期を選べるようになり、Status 列の非表示や保存ビューの一覧統合などが加わった",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "同期が必要なプロジェクトは Workflows メニューで Sync with issue status を有効にする"
+  },
+  "panels": [
+    {
+      "id": "sync",
+      "heading": "ステータス同期（オプトイン）",
+      "priority": "core",
+      "items": [
+        "Issue ステータスとプロジェクトの Status フィールドの同期を選べる。新規・既存とも既定はオフ",
+        "有効化はプロジェクトの Workflows メニューの「Statuses」で Sync with issue status をオン",
+        "同期は次の Issue ステータス変更、アイテム移動、組み込みワークフロー更新から始まる"
+      ]
+    },
+    {
+      "id": "board",
+      "heading": "ボードとビューの改善",
+      "priority": "core",
+      "items": [
+        "Status 列は … メニューで非表示にでき、右側の「Hidden columns」一覧から再表示できる",
+        "固定した保存ビューが 1 つの一覧に集約され、… メニューから編集・固定解除・複製・並べ替え・削除ができる。非公開ビューは鍵アイコン付き",
+        "ステータスメニューは、Issue を閉じるステータスを別セクションにまとめて表示"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "プレビュー機能のため、フィードバックはコミュニティのディスカッションで受け付けている"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "ステータス同期は既定で有効ですか？",
+      "a": "いいえ。新規・既存のプロジェクトとも既定はオフで、利用者が選んで有効にします。"
+    },
+    {
+      "q": "同期はどこで有効にしますか？",
+      "a": "プロジェクトの Workflows メニューを開き、「Statuses」の下にある Sync with issue status を有効にします。"
+    },
+    {
+      "q": "有効にするといつから同期されますか？",
+      "a": "有効化後、次の Issue ステータス変更、アイテムの移動、組み込みワークフローの更新から同期が始まります。"
+    },
+    {
+      "q": "非表示にした Status 列は戻せますか？",
+      "a": "はい。列の … メニューから非表示にし、ボード右側の「Hidden columns」一覧から再表示できます。"
+    },
+    {
+      "q": "どのステータスが Issue を閉じるか分かりますか？",
+      "a": "ステータスメニューで、Issue を閉じるステータスが専用のセクションにまとめて表示されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Issue statuses and repository boards preview improvements - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
+  ]
+}
