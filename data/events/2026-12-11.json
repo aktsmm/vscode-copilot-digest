@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-11",
+  "generatedAt": "2026-12-11T06:43:48.604Z",
+  "latestRun": {
+    "generatedAt": "2026-12-11T06:43:48.604Z",
+    "newEventsCount": 1,
+    "newEventIds": [
+      "github-copilot-blog:https://github.blog/update-on-the-may-2026-github-security-incident"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "github-copilot-blog:https://github.blog/update-on-the-may-2026-github-security-incident",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-11T06:43:45.691Z",
+      "publishedAt": "2026-12-10T22:01:44.000Z",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "summary": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing.\nThe post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog.",
+      "categories": [
+        "Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    }
+  ],
+  "errors": []
+}
