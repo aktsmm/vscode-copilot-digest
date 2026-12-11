@@ -1,0 +1,103 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "21e50d90d7ee5b05",
+  "title": {
+    "ja": "2026年5月の GitHub セキュリティ インシデント、調査完了と最終報告",
+    "subtitleJa": "Nx Console v18.95.0 経由で社内リポジトリ約 4,300 件が複製。顧客データへの侵害は確認されず",
+    "original": "Update on the May 2026 GitHub security incident"
+  },
+  "date": "2026-12-11",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "GitHub 利用者、GHES 管理者、VS Code 拡張機能の Nx Console を使う開発者",
+    "change": "調査が完了し、根本原因と影響範囲が確定。影響を受けた企業顧客には 12 月 10 日に直接通知された",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "多くの顧客は対応不要。通知を受けた場合は案内に従い、Nx Console v18.95.0 の導入有無を確認する"
+  },
+  "panels": [
+    {
+      "id": "what-happened",
+      "heading": "何が起きたか",
+      "priority": "core",
+      "items": [
+        "5 月 18 日、Nx Console（nrwl.angular-console v18.95.0）の悪意あるバージョンで、従業員の GitHub CLI OAuth トークンが窃取された",
+        "そのトークンで社内リポジトリ約 4,300 件を複製し、11 件の社内リポジトリで Actions を実行してシークレットを抽出",
+        "5 月 23 日に収束と判断。GHES の更新パッケージ署名キーも含め、公開済みの認証情報はすべて失効・ローテーションした"
+      ]
+    },
+    {
+      "id": "impact",
+      "heading": "影響と対応",
+      "priority": "core",
+      "items": [
+        "顧客のエンタープライズ、組織、リポジトリのデータへのアクセスの証拠は確認されていない",
+        "社内リポジトリに、名前や業務上の連絡先などの顧客提供情報が限定的に含まれていた",
+        "12 月 10 日、該当する企業顧客のセキュリティ担当者へ直接通知。連絡がなければ該当情報は特定されていない"
+      ]
+    },
+    {
+      "id": "actions",
+      "heading": "利用者がやること",
+      "priority": "core",
+      "items": [
+        "通知を受けた場合は、その案内に従う",
+        "GHES 管理者は、5 月 26 日公開の GPG 公開キー ローテーション手順に従う",
+        "Nx Console を使う場合、v18.95.0 を導入していないか確認。導入済みなら Nx のアドバイザリに従い認証情報を更新する"
+      ]
+    },
+    {
+      "id": "changes",
+      "heading": "再発防止策",
+      "priority": "detail",
+      "items": [
+        "従業員端末の VS Code 拡張機能に許可リストと自動更新の制御を適用",
+        "約 1,950 件の社内リポジトリで、サードパーティ Actions を完全なコミット SHA に固定",
+        "Actions のワークフロー実行を削除しても記録が消えない仕組みを構築中"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Nx Console", "type": "product", "oneLine": "人気のオープンソース VS Code 拡張機能。5 月 18 日に悪意あるバージョンが公開された。" },
+    { "term": "カナリア トークン", "type": "term", "oneLine": "アクセスされると警告が出るよう GitHub が仕掛けた、おとりの認証情報。" }
+  ],
+  "suggestions": [
+    "エディター拡張機能も、コードの依存関係と同じ水準で供給網リスクとして扱う",
+    "Slack アプリのトークンを更新するには、無効化や再インストールではなくワークスペースから完全に削除して入れ直す"
+  ],
+  "qa": [
+    {
+      "q": "顧客のリポジトリやデータは盗まれたのですか。",
+      "a": "いいえ。調査では、顧客のエンタープライズ、組織、リポジトリ内のデータへのアクセスの証拠は見つかっていません。侵害は GitHub の社内リポジトリ、社内認証情報、社内 Slack に限られました。"
+    },
+    {
+      "q": "自社は対応が必要ですか。",
+      "a": "ほとんどの顧客は対応不要です。GitHub から通知を受けた場合はその案内に従います。連絡がない場合、レビューでは自社アカウントに関連する顧客提供情報は特定されていません。"
+    },
+    {
+      "q": "GHES 管理者は何をすべきですか。",
+      "a": "5 月 26 日に公開済みのガイダンスに従い、インスタンスの GPG 公開キーをローテーションします。更新パッケージの署名キーは GitHub 側で 5 月 23 日から交換されています。"
+    },
+    {
+      "q": "Nx Console を使っていますが確認すべきことは。",
+      "a": "v18.95.0 を一度でも導入していないか確認します。導入していた場合は Nx のアドバイザリに従い、そのマシンで利用可能だった認証情報をローテーションしてください。"
+    },
+    {
+      "q": "どのように検知され、いつ収束しましたか。",
+      "a": "ワークフロー実行の削除とアーカイブの一括ダウンロードを自動検知が 5 月 18 日 16:45 UTC に検出しました。5 月 23 日に収束と判断されています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Update on the May 2026 GitHub security incident - The GitHub Blog",
+      "url": "https://github.blog/security/update-on-the-may-2026-github-security-incident/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/security/update-on-the-may-2026-github-security-incident/"
+  ]
+}
