@@ -1,0 +1,87 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "b3a2a4699990e58c",
+  "title": {
+    "ja": "Copilot SDK と全クライアントで Decision models を利用可能に",
+    "subtitleJa": "はい/いいえ・選択式・採点の質問を 1 回の呼び出しで判定するモデルが、パブリックプレビューで登場",
+    "original": "Decision models in GitHub Copilot"
+  },
+  "date": "2026-12-12",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.",
+  "audience": {
+    "who": "エージェントや自動化ワークフローで分類・ルーティング判定を行う開発者",
+    "change": "チャット 1 ターンを使わず、構造化された質問に各回答の確率つきで 1 回で答えさせられる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "判定処理が必要なら SDK の decisions.ask か copilot -p の --decision を試す"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "すべての GitHub Copilot プランで、プログラムからの利用とヘッドレス利用向けにパブリックプレビュー",
+        "Copilot SDK と、すべての Copilot クライアントが対象",
+        "モデルピッカーには表示されない"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "SDK: decisions.ask RPC で、共有コンテキストに対し最大 32 件の構造化質問を 1 リクエストで送る",
+        "models.list で利用可能な decision model を確認（gpt-6-luna-decisions、microsoft-decision-1-1 など）",
+        "CLI: copilot -p に --decision（boolean または multiple-choice）を指定し、標準入力を共有コンテキストにする",
+        "出力は簡潔なテキストまたは JSONL で、スクリプトやスキルから扱える"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "パブリックプレビューのため、対話的なモデルピッカーでは選べない"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Decision models",
+      "type": "feature",
+      "oneLine": "はい/いいえ、選択式、採点の質問に、各回答の確率つきで 1 回で答えるモデル"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "すべての GitHub Copilot プランで、プログラムからの利用とヘッドレス利用向けにパブリックプレビューとして使えます。"
+    },
+    {
+      "q": "モデルピッカーから選べますか？",
+      "a": "選べません。Decision models は対話的なモデルピッカーには表示されず、SDK や copilot -p からの利用が前提です。"
+    },
+    {
+      "q": "SDK ではどう使いますか？",
+      "a": "decisions.ask RPC で、共有コンテキストに対し最大 32 件の構造化質問を 1 リクエストで送れます。利用可能なモデルは models.list で確認できます。"
+    },
+    {
+      "q": "CLI からはどう使いますか？",
+      "a": "copilot -p に --decision オプション（boolean または multiple-choice）を付け、標準入力で共有コンテキストを渡します。出力は簡潔なテキストか JSONL です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Decision models in GitHub Copilot - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+  ]
+}
