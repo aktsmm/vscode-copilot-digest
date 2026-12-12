@@ -1,0 +1,90 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c3c13bb713445f79",
+  "title": {
+    "ja": "Copilot 使用状況レポートの集計修正：コードレビューをクラウド エージェントから分離",
+    "subtitleJa": "12月10日分から、コードレビューはクラウド エージェントに数えず、1 回のレビューを 1 セッションで集計",
+    "original": "Improvements to GitHub Copilot usage reporting"
+  },
+  "date": "2026-12-11",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot usage metrics のレポートを見る Enterprise / 組織の管理者",
+    "change": "クラウド エージェントとコードレビューのセッション数が、2026年12月10日分から減って見える場合がある",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "実際の利用は変わらない。傾向比較は 28 日分の補正後データがそろってから行う"
+  },
+  "panels": [
+    {
+      "id": "what-changed",
+      "heading": "変わった集計",
+      "priority": "core",
+      "items": [
+        "コードレビューをクラウド エージェントの活動として数えていた不具合を修正",
+        "used_copilot_cloud_agent とエイリアスの used_copilot_coding_agent は、クラウド エージェントの利用だけを含む",
+        "1 回のレビューが内部で複数セッションになっても、code_review クライアントの session_count では 1 回と数える"
+      ]
+    },
+    {
+      "id": "access",
+      "heading": "使える場所と対象",
+      "priority": "core",
+      "items": [
+        "Enterprise owner、Enterprise billing manager、組織 owner",
+        "View Copilot Metrics 権限を持つカスタム ロールのユーザー。Copilot usage metrics ポリシーの有効化が必要"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "課金は変わらない。リクエスト数、トークン合計、ai_credits_used も同じ",
+        "過去の日は変更されず、12月10日以降が補正される。28 日レポートや週・月合計は一時的に混在する",
+        "使えるセッション ID がないリクエストは、どのクライアントでも session_count に入らない（リクエスト数とトークン合計には含まれる）"
+      ]
+    }
+  ],
+  "timeline": [
+    { "when": "2026-12-10", "label": "補正後の集計が始まる" },
+    { "when": "1月", "label": "AI 導入フェーズを更新（v2）" }
+  ],
+  "glossary": [
+    { "term": "session_count", "type": "term", "oneLine": "code_review クライアントでは、1 回のレビューを 1 セッションとして数える値。" },
+    { "term": "ai_adoption_phase.version", "type": "term", "oneLine": "更新後のフェーズで計算したレポートは v2、以前の日は v1 になる。" }
+  ],
+  "suggestions": [
+    "傾向を比べるときは、補正前の日が 28 日の範囲から外れるまで待つ"
+  ],
+  "qa": [
+    {
+      "q": "利用料金や課金に影響はありますか。",
+      "a": "影響はありません。リクエスト数、トークン合計、ai_credits_used は変わらず、変わるのは数え方だけです。"
+    },
+    {
+      "q": "過去のレポートは書き換わりますか。",
+      "a": "いいえ。以前報告された日はそのままで、補正後の集計は 2026年12月10日以降に適用されます。28 日レポートや週・月合計は、前の日が範囲から外れるまで混在します。"
+    },
+    {
+      "q": "誰がこのレポートを見られますか。",
+      "a": "Enterprise owner、Enterprise billing manager、組織 owner、および View Copilot Metrics 権限を持つカスタム ロールの利用者です。Copilot usage metrics ポリシーの有効化が必要です。"
+    },
+    {
+      "q": "1月に予定されている変更は何ですか。",
+      "a": "AI 導入フェーズの更新です。フェーズ 2 はクラウド エージェント、コードレビュー、Copilot CLI の利用、フェーズ 3 は Copilot アプリか VS Code Agents ウィンドウの利用になります。更新後は ai_adoption_phase.version が v2 になります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Improvements to GitHub Copilot usage reporting - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
+  ]
+}
