@@ -5436,5 +5436,27 @@
       "GHES管理者は5月26日公開のGPG公開鍵ローテーション手順に従う",
       "Nx Console v18.95.0を入れた端末は、Nxの勧告に従い認証情報をローテーションする"
     ]
+  },
+  "031cbdb51e66be42": {
+    "title": "GPT-6.3 Astra が Copilot で一般提供に",
+    "summary": "OpenAI の GPT-6.3 Astra が GitHub Copilot で一般提供になりました。エージェント型コーディング、長時間タスク、ターミナル作業向けで、GPT-6.2 Astra と同等以上のターミナル成績をより少ないトークンとステップで出したとされています。",
+    "why": "Copilot Pro+/Max/Business/Enterprise の利用者は新モデルを選べ、管理者はモデルポリシーで可否を管理できます。",
+    "points": [
+      "対象プランは Copilot Pro+、Max、Business、Enterprise",
+      "VS Code、Copilot CLI、github.com、JetBrains、Xcode などのモデルピッカーで選択",
+      "ロールアウトは段階的で、すぐに表示されない場合がある",
+      "課金は使用量ベース課金でプロバイダーの定価"
+    ]
+  },
+  "c3c13bb713445f79": {
+    "title": "Copilot 利用レポートの集計方法を修正",
+    "summary": "Copilot コードレビューがクラウドエージェントの利用として数えられていた不具合を修正し、コードレビューは1回につき1セッションと数えるようにしました。2026年12月10日分のレポートから、クラウドエージェント数とレビューのセッション数が減る場合があります。",
+    "why": "利用メトリクスを使う管理者は、12月10日以降の数値低下が実利用の減少ではなく集計方法の変更だと理解しておく必要があります。",
+    "points": [
+      "used_copilot_cloud_agent などはクラウドエージェント利用のみを集計",
+      "code_review クライアントの session_count は1レビュー1回",
+      "請求、リクエスト数、トークン数、ai_credits_used は変わらない",
+      "有効なセッション ID がないリクエストは session_count に入らない"
+    ]
   }
 }
