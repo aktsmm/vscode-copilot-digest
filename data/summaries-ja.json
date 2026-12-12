@@ -5458,5 +5458,16 @@
       "請求、リクエスト数、トークン数、ai_credits_used は変わらない",
       "有効なセッション ID がないリクエストは session_count に入らない"
     ]
+  },
+  "b3a2a4699990e58c": {
+    "title": "Copilot SDK と CLI で判定専用モデルがパブリックプレビューに",
+    "summary": "Copilot SDK とすべてのクライアントで、decision models をプログラムから使えるようになりました（パブリックプレビュー）。はい/いいえ、選択式、スコアの質問に対し、各回答の確率を1回の処理で返します。インタラクティブなモデルピッカーには表示されません。",
+    "why": "Issue の要否判定やワークフロー分岐を自動化している開発者は、チャット1ターンを使わず軽量に判定できます。",
+    "points": [
+      "SDK では decisions.ask RPC で共有コンテキストに最大32問を1リクエストで質問",
+      "models.list で gpt-6-luna-decisions や microsoft-decision-1-1 を確認",
+      "CLI は copilot -p の --decision オプション（boolean か選択式）で呼び出す",
+      "標準入力を共有コンテキストにし、テキストか JSONL で出力。全プランで利用可"
+    ]
   }
 }
