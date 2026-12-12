@@ -1,0 +1,94 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "031cbdb51e66be42",
+  "title": {
+    "ja": "GPT-6.3 Astra、GitHub Copilotで一般提供開始",
+    "subtitleJa": "エージェント型コーディングや長時間タスク向けモデルが、Pro+・Max・Business・Enterpriseで選択可能に",
+    "original": "GPT-6.3 Astra in GitHub Copilot"
+  },
+  "date": "2026-12-11",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot.",
+  "audience": {
+    "who": "Copilot Pro+、Max、Business、Enterpriseの利用者とプラン管理者",
+    "change": "GPT-6.3 Astraをモデルピッカーから選択できる。段階的に展開される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "管理者はCopilot設定のモデルポリシーでアクセスを管理できる"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象プランはCopilot Pro+、Max、Business、Enterprise",
+        "モデルピッカーで選択: VS Code、Visual Studio、Copilot CLI、coding agent、Copilot app、github.com",
+        "GitHub Mobile（iOS/Android）、JetBrains IDEs、Xcode、Eclipseでも選択可能",
+        "展開は段階的。表示されない場合は後日再確認"
+      ]
+    },
+    {
+      "id": "features",
+      "heading": "モデルの特長",
+      "priority": "core",
+      "items": [
+        "エージェント型コーディング、長時間タスク、ターミナル作業向け",
+        "初期テストでGPT-6.2 Astra同等以上のターミナル成績で、トークンとステップは大幅に減少",
+        "コードレビューではGPT-6.1 Solの約2倍の実問題を検出"
+      ]
+    },
+    {
+      "id": "admin",
+      "heading": "管理と課金",
+      "priority": "detail",
+      "items": [
+        "Business/Enterprise管理者はCopilot設定のモデルポリシーでアクセスを管理",
+        "既定のモデル有効化設定では、無効化しない限り新モデルは自動で有効",
+        "利用量ベース課金でプロバイダーの定価で請求"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "モデルポリシー",
+      "type": "feature",
+      "oneLine": "Copilot設定でBusiness/Enterprise管理者がモデルへのアクセスを管理する設定"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "Copilot Pro+、Max、Business、Enterpriseで利用できます。"
+    },
+    {
+      "q": "どこで選択できますか？",
+      "a": "VS Code、Visual Studio、Copilot CLI、coding agent、Copilot app、github.com、GitHub Mobile、JetBrains IDEs、Xcode、Eclipseのモデルピッカーで選べます。"
+    },
+    {
+      "q": "モデルが表示されない場合は？",
+      "a": "展開は段階的に行われるため、表示されない場合は後日あらためて確認してください。"
+    },
+    {
+      "q": "組織で使わせたくない場合は？",
+      "a": "BusinessとEnterpriseの管理者はCopilot設定のモデルポリシーでアクセスを管理できます。既定では新モデルは自動で有効になります。"
+    },
+    {
+      "q": "料金はどうなりますか？",
+      "a": "利用量ベース課金のもと、プロバイダーの定価で請求されます。詳細はModels and pricing for GitHub Copilotを参照してください。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GPT-6.3 Astra in GitHub Copilot - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/"
+  ]
+}
