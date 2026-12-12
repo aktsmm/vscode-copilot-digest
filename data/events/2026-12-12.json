@@ -1,14 +1,97 @@
 {
   "date": "2026-12-12",
-  "generatedAt": "2026-12-12T11:17:12.613Z",
+  "generatedAt": "2026-12-12T20:55:08.035Z",
   "latestRun": {
-    "generatedAt": "2026-12-12T11:17:12.613Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-12T20:55:08.035Z",
+    "newEventsCount": 3,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "copilot-whats-new:516cc47374fbefdbd6357e5a55b0c63acc32a4700f9761a4f0b1b4a8912a1a31"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:516cc47374fbefdbd6357e5a55b0c63acc32a4700f9761a4f0b1b4a8912a1a31",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-12T20:55:03.892Z",
+      "publishedAt": "2026-12-12T20:55:03.888Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 6 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 6,
+        "headings": [],
+        "additions": [
+          "DEC.12ReleaseDecision models in GitHub Copilot×CopilotCLIModels… +2",
+          "×",
+          "Copilot",
+          "CLI",
+          "Models",
+          "… +2"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-12T20:54:54.770Z",
+      "publishedAt": "2026-12-12T20:14:56.000Z",
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.\nThe post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot",
+        "CLI",
+        "Models"
+      ],
+      "isFutureDated": false,
+      "score": 6
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-12T20:54:54.930Z",
+      "publishedAt": "2026-12-12T20:14:56.000Z",
+      "title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients.\nThe post Decision models in GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot",
+        "CLI",
+        "Models"
+      ],
+      "isFutureDated": false,
+      "score": 6
+    },
     {
       "eventId": "copilot-whats-new:acb0bee02cd5e6468a9fc8723a94510c2be4517b6cc74eeb8c59edaa29c7d06b",
       "sourceId": "copilot-whats-new",
