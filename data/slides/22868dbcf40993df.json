@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "22868dbcf40993df",
+  "title": {
+    "ja": "npm、2FA をバイパスするトークンでの直接公開を終了へ",
+    "subtitleJa": "2027年2月28日を目標に、bypass-2FA の GAT による直接公開を終了し、該当トークンは自動で失効",
+    "original": "npm to end direct publishing with bypass-2FA tokens"
+  },
+  "date": "2026-12-14",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "2FA をバイパスする GAT で、CI などから npm パッケージを直接公開している開発者",
+    "change": "直接公開のアクセス権を持つ bypass-2FA GAT が、終了日に自動で失効する",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "trusted publishing か、staged publishing 用の新しい GAT へ切り替える",
+    "deadline": "2027-02-28"
+  },
+  "timeline": [
+    { "when": "2026-12-14", "label": "終了の予定を発表" },
+    { "when": "2027-02-28", "label": "終了の目標日。該当 GAT が自動失効" }
+  ],
+  "panels": [
+    {
+      "id": "what-changes",
+      "heading": "変わること",
+      "priority": "core",
+      "items": [
+        "npm は 2027年2月28日を目標に、2FA をバイパスする GAT による直接公開を終了する",
+        "終了時、直接公開のアクセス権を持つ bypass-2FA GAT はすべて自動で失効する"
+      ]
+    },
+    {
+      "id": "migration",
+      "heading": "移行先",
+      "priority": "core",
+      "items": [
+        "CI から直接公開を続けるなら trusted publishing に切り替える",
+        "staged publishing 用の新しい bypass-2FA GAT なら、メンテナーが 2FA で各リリースを承認する",
+        "2FA を使った直接公開は引き続き利用できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "対象のトークンを使うワークフローは、失効後に直接公開できなくなる",
+        "移行の計画と障害は、GitHub Community の npm migration roadmap で共有できる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "GAT", "type": "term", "oneLine": "granular access token。きめ細かく権限を指定する npm のアクセス トークン。" },
+    { "term": "trusted publishing", "type": "feature", "oneLine": "CI から直接公開を続けるための移行先として示されている方式。" },
+    { "term": "staged publishing", "type": "feature", "oneLine": "メンテナーが 2FA で各リリースを承認してから公開する方式。" }
+  ],
+  "qa": [
+    {
+      "q": "いつ終了しますか。",
+      "a": "npm は 2027年2月28日を目標にしています。そのとき、直接公開のアクセス権を持つ bypass-2FA GAT はすべて自動で失効します。"
+    },
+    {
+      "q": "対象のトークンを使っていたら、どうすればよいですか。",
+      "a": "CI から直接公開を続けるには trusted publishing に切り替えます。別の方法として、staged publishing 用の新しい bypass-2FA GAT を使い、メンテナーが 2FA で各リリースを承認します。"
+    },
+    {
+      "q": "2FA を使った直接公開もできなくなりますか。",
+      "a": "いいえ。2FA を使った直接公開は引き続き利用できます。終了するのは bypass-2FA GAT による直接公開です。"
+    },
+    {
+      "q": "移行で困ったときはどこに相談できますか。",
+      "a": "GitHub Community の npm migration roadmap で、staged publishing と trusted publishing の改善予定を確認でき、移行の障害も共有できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "npm to end direct publishing with bypass-2FA tokens - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/"
+  ]
+}
