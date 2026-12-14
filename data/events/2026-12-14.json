@@ -1,13 +1,90 @@
 {
   "date": "2026-12-14",
-  "generatedAt": "2026-12-14T09:34:40.484Z",
+  "generatedAt": "2026-12-14T23:00:50.237Z",
   "latestRun": {
-    "generatedAt": "2026-12-14T09:34:40.484Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-14T23:00:50.237Z",
+    "newEventsCount": 3,
+    "newEventIds": [
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+      "copilot-whats-new:20d44d53f01664d0d1e4f70a296bbaa0ee3beafe7d4cf62095144369c75d5674"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
-  "events": [],
+  "events": [
+    {
+      "eventId": "copilot-whats-new:20d44d53f01664d0d1e4f70a296bbaa0ee3beafe7d4cf62095144369c75d5674",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-14T23:00:45.921Z",
+      "publishedAt": "2026-12-14T23:00:45.915Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 3 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 3,
+        "headings": [],
+        "additions": [
+          "DEC.14Retirednpm to end direct publishing with bypass-2FA tokensSupply Chain Security",
+          "Supply Chain Security",
+          "DEC.14ImprovementPackage firewall now supports Python packagesSupply Chain Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-14T23:00:40.050Z",
+      "publishedAt": "2026-12-14T20:10:38.000Z",
+      "title": "npm to end direct publishing with bypass-2FA tokens",
+      "url": "https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/",
+      "summary": "npm is targeting February 28, 2027, to end direct publishing with granular access tokens (GATs) that bypass two-factor authentication (2FA). When the change takes effect, npm will automatically expir…\nThe post npm to end direct publishing with bypass-2FA tokens appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-14T23:00:40.050Z",
+      "publishedAt": "2026-12-14T18:23:16.000Z",
+      "title": "Package firewall now supports Python packages",
+      "url": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+      "summary": "GitHub package firewall now checks Python packages pulled from PyPI against your enterprise's policy, extending the protection that previously covered only npm packages.\nThe post Package firewall now supports Python packages appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    }
+  ],
   "errors": []
 }
