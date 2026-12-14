@@ -1,0 +1,94 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "4261e1d82f344623",
+  "title": {
+    "ja": "パッケージ ファイアウォールが PyPI の Python パッケージに対応",
+    "subtitleJa": "Python のインストールも企業ポリシーで検査。npm のみだった保護が PyPI に拡大",
+    "original": "Package firewall now supports Python packages"
+  },
+  "date": "2026-12-14",
+  "topic": "GitHub Platform",
+  "status": "preview",
+  "statusEvidence": "Package firewall's Python package support is in public preview for GitHub Enterprise Cloud, including data residency, and is free during the preview period.",
+  "audience": {
+    "who": "GitHub Enterprise Cloud で Python 依存関係を PyPI から取得する企業・管理者",
+    "change": "PyPI から取得する Python パッケージも、企業のポリシーで検査されブロックできる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "利用するなら、Python のパッケージ マネージャーを企業のファイアウォール エンドポイントに向ける"
+  },
+  "beforeAfter": {
+    "before": "PyPI からの Python インストールにはポリシーを適用できなかった",
+    "after": "エンドポイント経由の Python パッケージが、インストール前に検査される"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub Enterprise Cloud（データ所在地を含む）でパブリック プレビュー",
+        "プレビュー期間中は無料"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Python のパッケージ マネージャーを企業のパッケージ ファイアウォール エンドポイントに向ける",
+        "エンドポイント経由で取得した全パッケージが、インストール前に検査される",
+        "管理者は特定パッケージの許可・ブロックと、例外リクエストの確認ができる"
+      ]
+    },
+    {
+      "id": "policies",
+      "heading": "使えるポリシー",
+      "priority": "core",
+      "items": [
+        "既知のマルウェア アドバイザリがあるパッケージをブロック",
+        "選んだ重大度以上の脆弱性があるパッケージをブロック",
+        "公開後の最小経過期間を設定。証明のダウングレードもブロック"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "パッケージ ファイアウォール", "type": "feature", "oneLine": "エンドポイントとレジストリの間でポリシーに照らしてダウンロードを評価し、違反をブロックする。" }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "GitHub Enterprise Cloud（データ所在地を含む）のパブリック プレビューです。プレビュー期間中は無料です。"
+    },
+    {
+      "q": "Python では何をブロックできますか。",
+      "a": "既知のマルウェア アドバイザリのあるパッケージ、選んだ重大度以上の脆弱性があるパッケージ、最小経過期間に満たないもの、証明のダウングレードをブロックできます。"
+    },
+    {
+      "q": "どう使い始めますか。",
+      "a": "Python のパッケージ マネージャーを、企業のパッケージ ファイアウォール エンドポイントに向けます。手順は「GitHub パッケージ ファイアウォールを使用したエンドポイントの保護」を参照してください。"
+    },
+    {
+      "q": "ブロックされたパッケージはどうなりますか。",
+      "a": "ポリシーに違反したパッケージは自動的にブロックされます。npm と同様に、企業管理者は特定パッケージの許可・ブロックと例外リクエストの確認ができます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Package firewall now supports Python packages - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/"
+    },
+    "documents": [
+      {
+        "title": "GitHub パッケージ ファイアウォールを使用したエンドポイントの保護 - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/ja/enterprise-cloud@latest/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+    "https://docs.github.com/ja/enterprise-cloud@latest/code-security/how-tos/secure-your-supply-chain/secure-your-dependencies/protecting-endpoints-with-package-firewall"
+  ]
+}
