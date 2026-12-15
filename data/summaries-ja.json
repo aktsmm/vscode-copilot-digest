@@ -5469,5 +5469,99 @@
       "CLI は copilot -p の --decision オプション（boolean か選択式）で呼び出す",
       "標準入力を共有コンテキストにし、テキストか JSONL で出力。全プランで利用可"
     ]
+  },
+  "06715cc7213b0566": {
+    "title": "クイックチャットをまとめて完了にできるように",
+    "summary": "セッション一覧の Chats セクションに溜まりがちなクイックチャットを、一括で片付けられるようになった。Chats の見出しにカーソルを合わせて Mark All as Done を選ぶか、右クリックのメニューから実行できる。",
+    "why": "一問一答のチャットが増えて一覧が見づらい人は、見出しから一括で整理できる。",
+    "points": [
+      "Chats 見出しのホバーまたは右クリックから Mark All as Done を選ぶ",
+      "操作は元に戻せる",
+      "完了にしたチャットは Done から復元できる"
+    ]
+  },
+  "09acebf0907d3d45": {
+    "title": "Copilot がプログラムで複数ツールを連続実行（プレビュー）",
+    "summary": "Copilot が短い JavaScript プログラムを書き、run_program ツールで実行できるようになった。依存する呼び出しの連鎖、項目のループ、大きな出力の絞り込みを一度に行い、最終結果だけをモデルに返すため、往復と文脈のノイズが減る。",
+    "why": "多段の作業が遅い、または文脈が膨らむと感じる人は、設定を有効にして試せる。",
+    "points": [
+      "設定は chat.copilot.programmaticToolCalling.enabled で既定はオフ",
+      "新規セッションと再開したセッションに適用される",
+      "プログラムはローカルの制限環境で動く",
+      "各ツール呼び出しは通常の権限・フック・サンドボックス設定に従う"
+    ]
+  },
+  "1b3f7aecc4dbe617": {
+    "title": "Copilot の画像生成が一般提供に",
+    "summary": "VS Code 1.144 でプレビュー導入された画像生成が一般提供になった。Copilot harness のセッションで欲しい画像を説明すると、既定の GPT Image 2.5 Flare で生成され、会話内でプレビューして保存やプロジェクトへの追加ができる。",
+    "why": "モックアップや README 用の挿絵を作りたい人は、別ツールなしで会話内で作成と修正ができる。",
+    "points": [
+      "Copilot Pro、Pro+、Business、Enterprise で利用できる",
+      "セッションのモデルとは別課金で、AI クレジットを消費する",
+      "chat.copilot.imageGeneration.watermark で『Made with AI』の透かしを要求できる",
+      "chat.copilot.imageGeneration.model を off にすると無効化できる"
+    ]
+  },
+  "2823e6d266a7f29d": {
+    "title": "GitHub environments が一般提供に",
+    "summary": "開発マシンを GitHub environment として共有し、リモートからアクセスしたり、GitHub Mobile アプリなど別のデバイスからエージェントセッションを継続したりできる機能が一般提供になった。",
+    "why": "外出先から作業を続けたい人は、ホストにするマシンをオンラインにしておく必要がある。",
+    "points": [
+      "セッションはホストマシン上で実行される",
+      "リモート継続中はホストがオンラインである必要がある",
+      "GitHub Mobile など別のデバイスから継続できる"
+    ]
+  },
+  "53da7a6269c847ff": {
+    "title": "Dev Containers を Apple container で実行（試験的）",
+    "summary": "macOS 26 以降の Apple silicon Mac では、Agents ウィンドウの Dev Containers を Apple の container CLI で動かせるようになった。マシンに Docker を入れなくても利用できる。",
+    "why": "Docker なしで Dev Containers を使いたい Mac ユーザーが対象で、非対応機能に注意が必要。",
+    "points": [
+      "コマンド Agents: Install Apple Container でインストールする",
+      "設定は chat.agentHost.devContainer.appleContainer.enabled と containerEngine",
+      "Docker Compose 構成には非対応",
+      "ターミナルのサンドボックスにも非対応"
+    ]
+  },
+  "7541a7070f479fb0": {
+    "title": "Agent Host でカスタムエージェントのハンドオフが可能に（試験的）",
+    "summary": "カスタムエージェントの設定で定義できたハンドオフが、Agent Host ベースの harness でも使えるようになった。設定ファイルに質問と選択肢を書くと、選んだ後続プロンプトが同じチャット内で実行される。",
+    "why": "計画役から実装役へ新規チャットなしで引き継ぎたい人は、設定を有効にして試せる。",
+    "points": [
+      "設定は chat.agentHost.handoffs.enabled で既定はオフ",
+      "request_agent_handoff ツールで質問と選択肢を提示する",
+      "選択肢ごとにラベル、エージェント、プロンプト、任意でモデルを指定する"
+    ]
+  },
+  "bc77e9cb581f7e65": {
+    "title": "スケジュール済み自動化をクライアント不在でも実行（プレビュー）",
+    "summary": "これまでスケジュール実行の自動化にはクライアントの接続が必要だったが、設定を有効にすると code agent host によるホストが起動し、接続中のクライアントがなくてもバックグラウンドで実行される。",
+    "why": "定期タスクを閉じたあとも動かしたい人は、設定をオンにする。ただし PC は稼働が必要。",
+    "points": [
+      "設定は chat.automations.runInBackground",
+      "ホストはコンピューターが起動し動作している間だけ実行を続ける",
+      "クライアントを接続し続ける必要がなくなる"
+    ]
+  },
+  "c6ab00379ddd55c3": {
+    "title": "GitHub environments 上の自動化を管理可能に（プレビュー）",
+    "summary": "GitHub environment として共有したホストマシン上で構成・実行されている自動化を、別のクライアントから管理できるようになった。新規セッション画面でホストのフォルダーを追加して、そのフォルダーの自動化を扱う。",
+    "why": "リモートホストの定期エージェントタスクを手元から管理したい人は、両方のマシンで設定が必要。",
+    "points": [
+      "設定は chat.automations.githubEnvironments.enabled で既定はオフ",
+      "両方のコンピューターで設定を有効にする",
+      "新規セッション画面でホストのフォルダーを追加する"
+    ]
+  },
+  "88ac7943888a6ae2": {
+    "title": "Dependabot のバージョン更新を REST API で起動可能に",
+    "summary": "REST API で Dependabot のバージョン更新を起動できるようになった。dependabot.yml の1エントリ、またはマルチエコシステムのグループを指定でき、各ジョブの状態と作成された PR も完了まで確認できる。github.com の全プランで一般提供。",
+    "why": "更新を CI などから任意のタイミングで実行したい人は、API 連携を検討できる。",
+    "points": [
+      "エントリはエコシステム、ディレクトリ、任意でターゲットブランチで指定する",
+      "グループ指定では全エントリが実行され、統合 PR が更新される",
+      "リクエストはアカウントとリポジトリ単位でレート制限される",
+      "GitHub Enterprise Server 3.25 で提供予定"
+    ]
   }
 }
