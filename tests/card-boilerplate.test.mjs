@@ -32,6 +32,8 @@ for (const file of fs.readdirSync("site/days").filter((f) => f.endsWith(".html")
       const text = $(p).text().replace(/\s+/g, " ").trim();
       for (const pattern of forbidden) assert.doesNotMatch(text, pattern, `${file}: boilerplate on a card: ${text.slice(0, 80)}`);
       const key = normalize(text);
+      // A re-detected What's New heading diff legitimately repeats its fixed notice and summary on each day it shows up.
+      if ($(article).attr("data-importance") === "snapshot") return;
       if (key.length < 25 || seen.has(key) || fromSlide(key) || /^原題:/.test(key)) return;
       seen.add(key);
       counts.set(key, (counts.get(key) ?? 0) + 1);
