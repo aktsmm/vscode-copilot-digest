@@ -1,0 +1,95 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "fd2b53198849060c",
+  "title": {
+    "ja": "VS Code 1.152 Insiders の更新: Dev Container の待機時間延長とデバッグ改善",
+    "subtitleJa": "Dev Container のアイドル タイムアウトが 15 分に。ブレークポイントの条件解除などを追加",
+    "original": "Visual Studio Code 1.152 (Insiders)"
+  },
+  "date": "2026-12-15",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "VS Code Insiders を使う開発者、Dev Container や拡張機能のテーマ、デバッグを扱う人",
+    "change": "Dev Container の停止までの待機が 15 分になり、デバッグと見た目のカスタマイズ項目が増える",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "Insiders ビルドで追加された機能。必要なものを試す"
+  },
+  "panels": [
+    {
+      "id": "dev-container",
+      "heading": "開発コンテナーの変更",
+      "priority": "core",
+      "items": [
+        "既定のアイドル タイムアウトを 15 分に延長",
+        "アイドルで停止したコンテナーは「停止」と表示される",
+        "操作すると、停止したコンテナーが再起動される"
+      ]
+    },
+    {
+      "id": "debug",
+      "heading": "デバッグの変更",
+      "priority": "core",
+      "items": [
+        "ソース ブレークポイントに「条件のクリア」を追加。ログ メッセージは残したまま、条件とヒット カウントの式を消せる",
+        "launch.json の serverReadyAction.pattern が無効な正規表現だと報告し、起動を続行しない"
+      ]
+    },
+    {
+      "id": "theme",
+      "heading": "テーマとアイコン",
+      "priority": "detail",
+      "items": [
+        "拡張機能の単色 SVG アイコンを、icon.tint で現在のテーマのアイコン前景色に着色できる（オプトイン）",
+        "panel.foreground テーマ カラーで、パネルの文字色をサイドバーと別に指定できる"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Insiders",
+      "type": "product",
+      "oneLine": "VS Code の最新機能を先行して試せるビルド。"
+    },
+    {
+      "term": "icon.tint",
+      "type": "feature",
+      "oneLine": "単色 SVG の拡張機能アイコンをテーマの前景色で着色する、オプトインの contribution プロパティ。"
+    },
+    {
+      "term": "panel.foreground",
+      "type": "feature",
+      "oneLine": "パネルの文字色を、サイドバーとは別に指定するテーマ カラー。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.152 (Insiders)",
+      "url": "https://code.visualstudio.com/updates/v1_152"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_152"
+  ],
+  "qa": [
+    {
+      "q": "Dev Container のアイドル タイムアウトはどう変わりますか？",
+      "a": "既定のアイドル タイムアウトが 15 分に延長されます。アイドルで停止したコンテナーは停止として表示され、操作すると再起動されます。"
+    },
+    {
+      "q": "ブレークポイントの「条件のクリア」では何が消えますか？",
+      "a": "ソース ブレークポイントの条件とヒット カウントの式を消せます。ログ メッセージは削除されず残ります。"
+    },
+    {
+      "q": "serverReadyAction.pattern が不正だとどうなりますか？",
+      "a": "launch.json の無効な正規表現が報告され、起動は続行されません。"
+    },
+    {
+      "q": "拡張機能のアイコンの着色は自動で適用されますか？",
+      "a": "いいえ。icon.tint の contribution プロパティによるオプトインで、単色 SVG アイコンが現在のテーマのアイコン前景色で着色されます。"
+    }
+  ]
+}
