@@ -1,0 +1,93 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "53da7a6269c847ff",
+  "title": {
+    "ja": "VS Code 1.151: Dev Containers を Apple container で実行（試験的）",
+    "subtitleJa": "Agents ウィンドウの Dev Containers を、Apple silicon Mac で Docker なしに実行できる",
+    "original": "Run Dev Containers with Apple container (Experimental)"
+  },
+  "date": "2026-12-15",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "Apple silicon Mac で Agents ウィンドウの Dev Containers を使う開発者",
+    "change": "macOS 26 以降の Apple silicon Mac で、Apple の container CLI により Docker なしで Dev Containers を実行できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試す場合は設定を有効にして Apple container をインストールする"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所と使い方",
+      "priority": "core",
+      "items": [
+        "macOS 26 以降の Apple silicon Mac で、Agents ウィンドウの Dev Containers が対象（試験的機能）",
+        "`chat.agentHost.devContainer.appleContainer.enabled` を有効化（既定はオフ）",
+        "コマンド「Agents: Install Apple Container」でインストール",
+        "`chat.agentHost.devContainer.containerEngine` で `appleContainer` などを選択"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "Docker Compose 構成（`dockerComposeFile`）は非対応",
+        "ターミナルのサンドボックスは非対応。必要なら Docker を使う"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "既存コンテナは元のエンジンのまま。設定変更では移行されない",
+        "初回はサービス起動時に Linux カーネルをダウンロードするため、起動に時間がかかる場合がある"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Apple container",
+      "type": "feature",
+      "oneLine": "Apple の container CLI で Linux コンテナを軽量な仮想マシン上で実行する仕組み"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どの環境で使えますか？",
+      "a": "macOS 26 以降の Apple silicon Mac です。Agents ウィンドウの Dev Containers で使え、試験的機能です。"
+    },
+    {
+      "q": "どうやって有効にしますか？",
+      "a": "`chat.agentHost.devContainer.appleContainer.enabled`（既定はオフ）を有効にし、「Agents: Install Apple Container」でインストールします。エンジンは `chat.agentHost.devContainer.containerEngine` で選べます。"
+    },
+    {
+      "q": "Docker Compose 構成やサンドボックスは使えますか？",
+      "a": "どちらも非対応です。Compose 構成の Dev Container やターミナルのサンドボックスが必要な場合は Docker を使います。"
+    },
+    {
+      "q": "既存のコンテナはどうなりますか？",
+      "a": "既存コンテナは元のエンジンを使い続けます。設定を変えても移行されず、再接続時に選び直しも求められません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151 - Run Dev Containers with Apple container (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_151#_run-dev-containers-with-apple-container-experimental"
+    },
+    "documents": [
+      {
+        "title": "Work with agents in Dev Containers",
+        "url": "https://code.visualstudio.com/docs/agents/run/dev-containers#_choose-a-container-engine-experimental"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://code.visualstudio.com/docs/agents/run/dev-containers"
+  ]
+}
