@@ -1,0 +1,90 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "06715cc7213b0566",
+  "title": {
+    "ja": "クイック チャットを 1 操作ですべて完了にできるように",
+    "subtitleJa": "Chats ヘッダーの「Mark All as Done」で、たまったクイック チャットを一括で片付けられる",
+    "original": "Mark all quick chats as done"
+  },
+  "date": "2026-12-15",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "Agents ウィンドウでクイック チャットを多用する VS Code ユーザー",
+    "change": "セッション一覧の Chats セクションにたまったクイック チャットを、1 操作で完了にできる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "クイック チャットが増えたら、Chats ヘッダーから一括で完了にする"
+  },
+  "panels": [
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "セッション一覧の Chats ヘッダーにホバーし、Mark All as Done を選ぶ",
+        "Chats ヘッダーを右クリックし、コンテキスト メニューから選んでもよい",
+        "VS Code 1.151 のリリース ノートで追加された機能"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "クイック チャットはプロジェクトに紐づかず、一覧の上部の Chats グループに表示される",
+        "操作は元に戻せる。完了にしたチャットは Done から復元できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "クイック チャットはワークスペースを持たないため、ワークスペース固有のファイルや変更は表示されない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "クイック チャット", "type": "feature", "oneLine": "プロジェクトに紐づかない、ワークスペース不要の質問やタスク向けのチャット。" }
+  ],
+  "suggestions": [
+    "新しいクイック チャットは Chats ヘッダーの + か、コマンド パレットの New Quick Chat で開始できる"
+  ],
+  "qa": [
+    {
+      "q": "一括で完了にする操作はどこにありますか？",
+      "a": "セッション一覧の Chats ヘッダーにホバーして Mark All as Done を選びます。ヘッダーを右クリックして、コンテキスト メニューから選ぶこともできます。"
+    },
+    {
+      "q": "誤って完了にしたら元に戻せますか？",
+      "a": "はい。操作は取り消せます。また、完了にしたチャットは後から Done から復元できます。"
+    },
+    {
+      "q": "クイック チャットとは何ですか？",
+      "a": "プロジェクトに紐づかないチャットで、ワークスペースが不要な質問やタスクに使います。セッション一覧の上部にある Chats グループに表示されます。"
+    },
+    {
+      "q": "どのバージョンから使えますか？",
+      "a": "Visual Studio Code 1.151 のリリース ノートで紹介されている機能です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151#_mark-all-quick-chats-as-done"
+    },
+    "documents": [
+      {
+        "title": "Use the Agents window",
+        "url": "https://code.visualstudio.com/docs/agents/run/agents-window#_start-a-quick-chat"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://code.visualstudio.com/docs/agents/run/agents-window"
+  ]
+}
