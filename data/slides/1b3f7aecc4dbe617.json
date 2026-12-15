@@ -1,0 +1,98 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "1b3f7aecc4dbe617",
+  "title": {
+    "ja": "VS CodeのCopilot画像生成、一般提供開始",
+    "subtitleJa": "Copilotのセッションで画像を生成・編集し、プロジェクトに保存できる",
+    "original": "Image generation in Copilot is generally available"
+  },
+  "date": "2026-12-15",
+  "topic": "VS Code",
+  "status": "ga",
+  "statusEvidence": "Image generation, introduced as a preview in VS Code 1.144, is now generally available.",
+  "audience": {
+    "who": "VS CodeでCopilot Pro / Pro+ / Business / Enterpriseを利用する開発者",
+    "change": "モックアップやREADME用のイラストを、別ツールなしでCopilotの会話内で作成できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "必要なら会話で画像を依頼する。AI creditsを消費するため、不要な場合は設定でoffにできる"
+  },
+  "beforeAfter": {
+    "before": "VS Code 1.144ではプレビューとして提供",
+    "after": "VS Code 1.151で一般提供になった"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Copilot Pro、Copilot Pro+、Copilot Business、Copilot Enterpriseで利用可能",
+        "既定の画像モデルはGPT Image 2.5 Flare",
+        "セッションのモデルとは別に課金され、AI creditsに算入される"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "生成：Copilot harnessセッションで必要な画像を説明すると、会話内にプレビューが表示される",
+        "改良：同じ会話で編集を依頼、または既存画像を添付して変更内容を説明する",
+        "ラベル：chat.copilot.imageGeneration.watermarkで「Made with AI」の透かしを要求"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "無効化：chat.copilot.imageGeneration.modelをoffにする",
+        "組織・企業の所有者はモデルポリシーで画像生成モデルへのアクセスを管理できる"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "GPT Image 2.5 Flare",
+      "type": "product",
+      "oneLine": "画像生成の既定モデル。エージェントがこのモデルで画像を作る"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "Copilot Pro、Copilot Pro+、Copilot Business、Copilot Enterpriseで利用できます。Copilot FreeとCopilot Studentでは利用できません。"
+    },
+    {
+      "q": "料金はどうなりますか。",
+      "a": "セッションで使うモデルとは別に課金され、使用量はAI creditsに算入されます。画像トークンとテキストトークンで測定されます。"
+    },
+    {
+      "q": "画像生成を無効にするには。",
+      "a": "chat.copilot.imageGeneration.modelの設定をoffにします。組織・企業の所有者はモデルポリシーで画像生成モデルを無効にすることもできます。"
+    },
+    {
+      "q": "画像に透かしを入れられますか。",
+      "a": "chat.copilot.imageGeneration.watermarkを有効にすると、生成・編集した画像に「Made with AI」の透かしを要求できます。ユーザーごとの設定で、既定ではオフです。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151 - Image generation in Copilot is generally available",
+      "url": "https://code.visualstudio.com/updates/v1_151#_image-generation-in-copilot-is-generally-available"
+    },
+    "documents": [
+      {
+        "title": "GitHub Copilotでの画像生成について - GitHubドキュメント",
+        "url": "https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://docs.github.com/ja/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/image-generation"
+  ]
+}
