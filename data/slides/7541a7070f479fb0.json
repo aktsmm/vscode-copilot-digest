@@ -1,0 +1,94 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "7541a7070f479fb0",
+  "title": {
+    "ja": "Agent Host のカスタム エージェントで、ハンドオフを定義できるように（試験的）",
+    "subtitleJa": "Agent Host 系ハーネスで、エージェント間の引き継ぎを選択肢付きで定義できる。既定はオフ",
+    "original": "Custom agent handoffs in the Agent Host (Experimental)"
+  },
+  "date": "2026-12-15",
+  "topic": "VS Code",
+  "status": "update",
+  "audience": {
+    "who": "Agent Host 系ハーネスでカスタム エージェントを使い、計画から実装などへ会話を引き継ぎたい開発者",
+    "change": "ハンドオフの質問と選択肢を定義でき、選ぶと同じチャットで後続のプロンプトが実行される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すなら chat.agentHost.handoffs.enabled を有効にして、新しいチャットを始める"
+  },
+  "panels": [
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "ユーザー設定で chat.agentHost.handoffs.enabled を有効にする（既定はオフ）",
+        "カスタム エージェントの本文で、質問と選択肢を指定して request_agent_handoff ツールを呼ぶよう指示する",
+        "選択肢ごとに Label、Agent、Prompt、任意で Model を指定する"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "対象は Agent Host セッション（Copilot、Claude、Codex）",
+        "1 回の呼び出しで選択肢は 1〜5 件。ツールを制限したエージェントは tools に request_agent_handoff が必要",
+        "設定を変えたら新しいチャットを始める。サブエージェントや Autopilot では提示されない"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "選択肢を承認すると、エージェントとモデルを切り替えて次のターンとして送信される。下書きのみは不可",
+        "Copilot では、既存の frontmatter の handoffs も有効化後に自動で変換されて動く"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "ハンドオフ", "type": "feature", "oneLine": "エージェントが作業を終えたとき、別のエージェントへ続きを引き継ぐ選択肢を示す仕組み。" },
+    { "term": "request_agent_handoff", "type": "feature", "oneLine": "Agent Host セッションでハンドオフを提示するためのツール。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151#_custom-agent-handoffs-in-the-agent-host-experimental"
+    },
+    "documents": [
+      {
+        "title": "Custom agents in VS Code",
+        "url": "https://code.visualstudio.com/docs/agent-customization/custom-agents#_handoffs"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://code.visualstudio.com/docs/agent-customization/custom-agents"
+  ],
+  "qa": [
+    {
+      "q": "どのセッションで使えますか。",
+      "a": "Agent Host セッション（Copilot、Claude、Codex）で使えます。Claude や Codex では、そのハーネスが対応する形式と場所のカスタム エージェントに、同じ request_agent_handoff の指示を追加します。"
+    },
+    {
+      "q": "どうやって有効にしますか。",
+      "a": "ユーザー設定で chat.agentHost.handoffs.enabled を有効にします。既定はオフです。変更後は、ツールが登録されるよう新しいチャットを始めてください。"
+    },
+    {
+      "q": "選択肢はいくつまで定義できますか。",
+      "a": "1 回の呼び出しで 1〜5 件です。各選択肢には、移行先のエージェント、プロンプト、任意でモデルを指定できます。"
+    },
+    {
+      "q": "既存の frontmatter の handoffs はどうなりますか。",
+      "a": "Copilot セッションでは、設定を有効にすると有効な frontmatter の項目が request_agent_handoff の指示に変換され、.agent.md は変更されません。この自動変換は Copilot ハーネスのみです。"
+    },
+    {
+      "q": "ハンドオフが提示されないのはどんなときですか。",
+      "a": "サブエージェントのタスク内や、Autopilot など確認を求められないチャットでは提示されません。指定したモデルが使えない、あいまい、またはポリシーで無効な場合も選択肢が提示されません。"
+    }
+  ]
+}
