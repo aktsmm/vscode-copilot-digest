@@ -1,0 +1,77 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "bc77e9cb581f7e65",
+  "title": {
+    "ja": "VS Code 1.151: クライアント未接続でも動くスケジュール自動化",
+    "subtitleJa": "設定を有効にすると、クライアントを接続しなくても予定の自動化がバックグラウンドで実行される",
+    "original": "Run scheduled automations with no connected clients (Preview)"
+  },
+  "date": "2026-12-15",
+  "topic": "VS Code",
+  "status": "preview",
+  "statusEvidence": "Run scheduled automations with no connected clients (Preview)",
+  "audience": {
+    "who": "VS Code でスケジュール実行の自動化を使っている開発者",
+    "change": "自動化の実行にクライアントを接続し続ける必要がなくなる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試す場合は設定 chat.automations.runInBackground を有効にする"
+  },
+  "beforeAfter": {
+    "before": "スケジュール自動化の実行には、クライアントを接続したままにする必要があった",
+    "after": "接続クライアントがなくても、ホストがバックグラウンドでスケジュール自動化を実行する"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "設定 `chat.automations.runInBackground` を有効にする",
+        "有効にすると、code agent host とともにホストが起動する",
+        "ホストはクライアント未接続でもスケジュールされたタスクを実行する"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "ホストが動き続けるのは、コンピューターがスリープせず稼働している間",
+        "機能はプレビュー（Preview）として提供"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "code agent host",
+      "type": "term",
+      "oneLine": "設定の有効化時に起動し、スケジュール自動化を処理するホスト"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151#_run-scheduled-automations-with-no-connected-clients-preview"
+    }
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151"
+  ],
+  "qa": [
+    {
+      "q": "何が変わりましたか",
+      "a": "これまでスケジュール自動化の実行にはクライアントの接続が必要でしたが、1.151 では設定を有効にすると接続クライアントがなくてもバックグラウンドで実行されます。"
+    },
+    {
+      "q": "どうやって有効にしますか",
+      "a": "設定 chat.automations.runInBackground を有効にします。有効にすると code agent host とともにホストが起動し、スケジュールされた自動化を処理します。"
+    },
+    {
+      "q": "いつまで実行され続けますか",
+      "a": "ホストは、コンピューターがスリープせず稼働している間、スケジュールされたタスクを実行し続けます。"
+    }
+  ]
+}
