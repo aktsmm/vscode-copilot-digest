@@ -1,0 +1,82 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "88ac7943888a6ae2",
+  "title": {
+    "ja": "Dependabotバージョン更新をREST APIで実行可能に",
+    "subtitleJa": "dependabot.ymlの1エントリやグループ単位で更新を起動し、ジョブ状況も取得できる",
+    "original": "Trigger Dependabot version updates with the REST API"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Platform",
+  "status": "ga",
+  "statusEvidence": "Triggering version updates through the REST API is generally available on github.com for all GitHub plans",
+  "audience": {
+    "who": "Dependabotのバージョン更新を運用するリポジトリ管理者・開発者",
+    "change": "REST APIからバージョン更新を起動し、ジョブの状態とPRを追跡できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "自動化したい場合に、Dependabot更新のREST APIエンドポイントを確認して利用する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.comで全GitHubプランに対して一般提供",
+        "GitHub Enterprise Server 3.25で利用可能になる予定"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "できること",
+      "priority": "core",
+      "items": [
+        "dependabot.ymlの1エントリを、パッケージエコシステム・対象ディレクトリ・任意でターゲットブランチで指定して起動",
+        "複数エコシステムのグループを起動すると、全エントリが一緒に実行され、グループの統合PRを更新",
+        "各ジョブの状態と、開いたPRを完了まで確認できる"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "リクエストはアカウント単位・リポジトリ単位でレート制限される"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "github.comでは全GitHubプランで一般提供されています。GitHub Enterprise Serverでは3.25で利用可能になる予定です。"
+    },
+    {
+      "q": "何を指定して更新を起動しますか？",
+      "a": "dependabot.ymlの1エントリを、パッケージエコシステム、そのエントリが対象とするディレクトリ、任意でターゲットブランチで指定します。複数エコシステムのグループ単位でも起動できます。"
+    },
+    {
+      "q": "グループを起動するとどうなりますか？",
+      "a": "グループ内の全エントリが一緒に実行され、そのグループの統合PRが更新されます。"
+    },
+    {
+      "q": "実行状況は確認できますか？",
+      "a": "各ジョブの状態と、ジョブが開いたPRを、完了までAPIで確認できます。"
+    },
+    {
+      "q": "利用上の制限はありますか？",
+      "a": "リクエストはアカウント単位とリポジトリ単位でレート制限されます。リクエストと応答の詳細はDependabot更新のREST APIエンドポイントの資料を参照します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Trigger Dependabot version updates with the REST API - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/"
+  ]
+}
