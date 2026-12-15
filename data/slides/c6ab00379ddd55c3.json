@@ -1,0 +1,85 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c6ab00379ddd55c3",
+  "title": {
+    "ja": "VS Code 1.151: GitHub 環境上の自動化を管理",
+    "subtitleJa": "GitHub 環境として共有したホストマシン上の自動化を、別のクライアントから管理できる",
+    "original": "Automations on GitHub environments (Preview)"
+  },
+  "date": "2026-12-15",
+  "topic": "VS Code",
+  "status": "preview",
+  "statusEvidence": "Automations on GitHub environments (Preview)",
+  "audience": {
+    "who": "GitHub 環境で共有した開発マシンで、定期的なエージェントタスクを運用したい VS Code ユーザー",
+    "change": "ホストマシンで構成・実行中の自動化を、別のコンピューターのクライアントから管理できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試す場合は、両方のコンピューターで設定を有効にする。既定では無効"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "設定 `chat.automations.githubEnvironments.enabled` を両方のコンピューターで有効にする",
+        "クライアントの新しいセッションビューでホストのフォルダーを追加し、そのフォルダーの自動化を管理する"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "対象は GitHub 環境として共有されたホストマシン上で構成・実行中の自動化",
+        "プレビュー機能で、設定は既定でオフ",
+        "自動化は定期的なエージェントタスクを実行する機能"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "自動化",
+      "type": "feature",
+      "oneLine": "定期的なエージェントタスクを実行する機能"
+    },
+    {
+      "term": "GitHub 環境",
+      "type": "feature",
+      "oneLine": "開発マシンを共有し、リモートからエージェントセッションを続けられる仕組み"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どうやって有効にしますか？",
+      "a": "設定 chat.automations.githubEnvironments.enabled を両方のコンピューターで有効にします。既定ではオフです。その後、クライアントの新しいセッションビューでホストのフォルダーを追加します。"
+    },
+    {
+      "q": "何を管理できるようになりますか？",
+      "a": "GitHub 環境として共有したホストマシン上で構成・実行中の自動化を、別のクライアントから管理できます。"
+    },
+    {
+      "q": "正式版ですか？",
+      "a": "いいえ。リリースノートでは Preview と記載されており、既定では無効です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151#_automations-on-github-environments-preview"
+    },
+    "documents": [
+      {
+        "title": "Create and manage agent automations",
+        "url": "https://code.visualstudio.com/docs/agents/run/automations"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://code.visualstudio.com/docs/agents/run/automations"
+  ]
+}
