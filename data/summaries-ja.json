@@ -5469,5 +5469,16 @@
       "CLI は copilot -p の --decision オプション（boolean か選択式）で呼び出す",
       "標準入力を共有コンテキストにし、テキストか JSONL で出力。全プランで利用可"
     ]
+  },
+  "fd2b53198849060c": {
+    "title": "VS Code 1.152 Insiders、Dev Container の待機停止を15分に延長",
+    "summary": "VS Code 1.152 Insiders では、Dev Container のアイドルタイムアウトの既定値が15分に延びました。アイドルで止まったコンテナーは停止状態として表示され、操作すると再起動します。拡張機能アイコンのテーマ色での着色、panel.foreground テーマ色、デバッグ関連の改善も入っています。",
+    "why": "Dev Container を使う開発者や、拡張機能・テーマ作者、launch.json を書くデバッグ利用者が対象です。",
+    "points": [
+      "Dev Container のアイドルタイムアウト既定値を15分に延長",
+      "単色 SVG 拡張アイコンは icon.tint で現在のテーマのアイコン前景色に着色",
+      "テーマ色 panel.foreground でパネル文字をサイドバーと別に指定",
+      "ブレークポイントの条件のみを消す Clear Condition を追加。serverReadyAction.pattern の不正な正規表現は起動前に報告"
+    ]
   }
 }
