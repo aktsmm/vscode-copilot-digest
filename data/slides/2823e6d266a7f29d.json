@@ -1,0 +1,103 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "2823e6d266a7f29d",
+  "title": {
+    "ja": "VS Code 1.151: GitHub environments、一般提供開始",
+    "subtitleJa": "開発マシンを共有し、別デバイスからエージェントセッションを継続できる",
+    "original": "GitHub Environments are generally available"
+  },
+  "date": "2026-12-15",
+  "topic": "VS Code",
+  "status": "ga",
+  "statusEvidence": "GitHub Environments are generally available",
+  "audience": {
+    "who": "VS Codeのエージェントセッションを別のデバイスやCopilotクライアントから続けたい開発者",
+    "change": "ホストの開発マシンをGitHub environmentとして登録し、GitHub Mobileなど別デバイスからセッションを継続できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "ホストでRemote ConnectionsからGitHub Environmentsを選んで登録し、クライアントで同じGitHubアカウントにサインインして接続する"
+  },
+  "panels": [
+    {
+      "id": "setup",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "ホストでAgentsウィンドウのRemote Connections（アンテナアイコン）からGitHub Environmentsを選び登録",
+        "クライアントで同じGitHubアカウントにサインインし、Agents: Manage Remote Environmentsを実行",
+        "ホストの行でConnectを選び、セッション一覧から既存セッションを選んで会話を継続"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "セッションはホスト上で動くため、ホストはオンラインのまま維持する必要がある",
+        "ファイル・ツール・実行はホストに残り、プロジェクトはクライアントにコピーされない",
+        "エディターウィンドウはGitHub environment経由で直接接続できない"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "セッション操作はカタログと履歴保存のためGitHubにミラーされ、会話内容はエンドツーエンド暗号化されない",
+        "Localハーネスのセッションは共有対象外。対応する操作やハーネスはクライアントごとに異なる"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "GitHub environment",
+      "type": "feature",
+      "oneLine": "ホストマシンをGitHubアカウント経由で見つけられるようにする、Copilotクライアント間のエージェントアクセス機能"
+    },
+    {
+      "term": "ホストマシン",
+      "type": "term",
+      "oneLine": "エージェントを実行し、プロジェクト・ツール・セッションを持つマシン"
+    }
+  ],
+  "qa": [
+    {
+      "q": "GitHub environmentsとは何ですか。",
+      "a": "開発マシンを共有し、GitHub Mobileなど別のデバイスからリモートでアクセスしてエージェントセッションを継続できる機能です。VS Code 1.151で一般提供になりました。"
+    },
+    {
+      "q": "接続にはどんな準備が必要ですか。",
+      "a": "ホストマシンをGitHub environmentとして登録し、ホストとクライアントの両方で同じGitHubアカウントにサインインします。クライアントではAgents: Manage Remote Environmentsから接続します。"
+    },
+    {
+      "q": "ホストの電源を切っても続きますか。",
+      "a": "続きません。セッションはホストマシン上で動くため、ホストをオンラインにしておく必要があります。"
+    },
+    {
+      "q": "プロジェクトはクライアントにコピーされますか。",
+      "a": "いいえ。接続してもセッションの移動やプロジェクトのコピーは行われず、ファイル・ツール・実行はホストに残ります。"
+    },
+    {
+      "q": "会話内容の扱いで注意することは。",
+      "a": "GitHub environmentsではセッション操作がカタログと履歴保存のためGitHubにミラーされ、会話内容はエンドツーエンドで暗号化されません。有効化前にリモート接続のセキュリティを確認してください。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151#_github-environments-are-generally-available"
+    },
+    "documents": [
+      {
+        "title": "Run and manage remote agent sessions",
+        "url": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions#_github-environments"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions"
+  ]
+}
