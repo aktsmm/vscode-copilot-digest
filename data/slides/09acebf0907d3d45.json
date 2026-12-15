@@ -1,0 +1,94 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "09acebf0907d3d45",
+  "title": {
+    "ja": "VS Code 1.151 の Programmatic tool calling",
+    "subtitleJa": "短い JavaScript で複数のツール呼び出しをまとめ、モデルとのやり取りを減らす",
+    "original": "Visual Studio Code 1.151: Programmatic tool calling (Preview)"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "Programmatic tool calling (Preview)",
+  "audience": {
+    "who": "VS Code の Copilot で、依存するツール呼び出しの連鎖や大量の出力を扱う開発者",
+    "change": "Copilot が run_program で短い JavaScript を実行し、最終結果だけをモデルに返せる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試す場合は設定 chat.copilot.programmaticToolCalling.enabled をオンにする"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "有料の全 Copilot プランで利用可能。VS Code のほか Copilot アプリ、CLI、SDK でも利用できる",
+        "既定はオフ。設定 `chat.copilot.programmaticToolCalling.enabled` をオンにする",
+        "新規セッションと再開したセッションに適用される"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "動作",
+      "priority": "core",
+      "items": [
+        "run_program ツールで、依存する呼び出しの連鎖・項目ごとのループ・大きな出力の絞り込みを実行",
+        "モデルに戻るのは最終結果のみ。往復とコンテキストの使用量を減らせる",
+        "プログラムは制限された環境でローカル実行。各ツール呼び出しは通常の権限・フック・サンドボックス設定に従う"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "有効な間は run_program が全リクエストに含まれ、わずかなオーバーヘッドが加わる",
+        "1〜2 回で済む検索や、元に戻せない操作を 1 つずつ承認したい作業には不向き"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "run_program",
+      "type": "feature",
+      "oneLine": "Copilot が短い JavaScript プログラムを制限された環境で実行するためのツール"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "GitHub ドキュメントでは、有料の全 Copilot プランで利用できるとされています。"
+    },
+    {
+      "q": "VS Code ではどう有効にしますか。",
+      "a": "設定 chat.copilot.programmaticToolCalling.enabled をオンにします。設定エディターで「programmatic」を検索しても探せます。既定はオフで、新しいセッションと再開したセッションに適用されます。"
+    },
+    {
+      "q": "セキュリティや権限はどうなりますか。",
+      "a": "プログラムはローカルの制限された環境で実行され、プログラム内の各ツール呼び出しにも通常の権限、フック、サンドボックス設定が適用されます。承認前に Run program のプロンプトでコードを読むことが推奨されています。"
+    },
+    {
+      "q": "常にオンにしてよいですか。",
+      "a": "有効な間は run_program が全リクエストに含まれ、小さなオーバーヘッドが加わります。プログラムの恩恵を受ける作業がほとんどない場合は、オフにすることが検討できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151 - Programmatic tool calling (Preview)",
+      "url": "https://code.visualstudio.com/updates/v1_151#_programmatic-tool-calling-preview"
+    },
+    "documents": [
+      {
+        "title": "Programmatic tool calling (GitHub Copilot) - GitHubドキュメント",
+        "url": "https://docs.github.com/ja/copilot/concepts/prompting-and-context/programmatic-tool-calling"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://docs.github.com/ja/copilot/concepts/prompting-and-context/programmatic-tool-calling"
+  ]
+}
