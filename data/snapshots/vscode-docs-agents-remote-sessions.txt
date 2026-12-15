@@ -39,16 +39,10 @@ Open Remote Connections (antenna icon) in the Agents window title bar or the Cha
 Open Remote Connections (antenna icon) in the Agents window title bar or the Chat view input area.
 Choose a connection method to start sharing.
 
-GitHub Environments 
- 
- GitHub environments is in preview and might change before it becomes generally available.
-: Register the host as a GitHub environment for access from supported Copilot clients.
+GitHub Environments: Register the host as a GitHub environment for access from supported Copilot clients.
 Dev Tunnels: Allow remote access from VS Code or the browser-based Agents window.
 Choose a connection method to start sharing.
-GitHub Environments 
- 
- GitHub environments is in preview and might change before it becomes generally available.
-: Register the host as a GitHub environment for access from supported Copilot clients.
+GitHub Environments: Register the host as a GitHub environment for access from supported Copilot clients.
 Dev Tunnels: Allow remote access from VS Code or the browser-based Agents window.
 Complete any sign-in or confirmation prompts.
 Complete any sign-in or confirmation prompts.
@@ -90,6 +84,34 @@ GitHub Environments sharing works independently of session sync
  Open in VS Code Insiders
  
  ), which uploads read-only history. When both are on, they share the same session identity and do not create duplicate entries. For a session listed as read-only through session sync, selecting GitHub Environments in Remote Connections on the same computer makes that existing session continuable remotely while VS Code stays open and the host stays online.
+To create, run, and manage scheduled automations on a connected GitHub environment host, enable 
+ 
+ 
+ chat.automations.githubEnvironments.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ on both the host and client computers. See Manage automations on a GitHub environment (Experimental).
+Editor windows can't connect directly through GitHub environments. When you select Open in Editor in the Agents window on a session with a folder, VS Code offers to also share the host computer through a dev tunnel and opens the remote folder in a desktop editor window.
+Connect to the host in the Agents window and open a session that has a folder.
+Connect to the host in the Agents window and open a session that has a folder.
+Select Open in Editor in the title bar.
+Select Open in Editor in the title bar.
+When prompted to share the host through a dev tunnel, select Share and Open.
+When prompted to share the host through a dev tunnel, select Share and Open.
+If the host doesn't have a Dev Tunnels sign-in for the same GitHub account, select Request Sign-In. On the host computer, select Sign In in the notification (or run Remote Tunnels: Turn on Remote Tunnel Access from the Command Palette with that account), then select Open in Editor again on the client machine.
+If the host doesn't have a Dev Tunnels sign-in for the same GitHub account, select Request Sign-In. On the host computer, select Sign In in the notification (or run Remote Tunnels: Turn on Remote Tunnel Access from the Command Palette with that account), then select Open in Editor again on the client machine.
+The host stays listed once as a GitHub environment on the client, and Remote Connections on the host continues to show GitHub Environments. Because the folder opens in a standard Remote - Tunnels editor window, you can edit, run terminals, test, and debug against the remote files.
+Keep these requirements and limits in mind:
+Host window and sign-in: An open VS Code window on the host computer must start the dev tunnel using that host's own Dev Tunnels sign-in. Credentials don't cross the GitHub environment relay.
+Folder only: Open in Editor opens the remote folder without continuing the agent session in the editor window. Editor chat actions such as Add to Chat from test results or the debug view attach context to a separate chat in that editor window's Chat view, not the original session in the Agents window.
+CLI-shared hosts: Computers shared with code agent host --github-environment don't support starting a dev tunnel from Open in Editor yet.
 H2: Start a remote session
 Start a new remote session to run a task in a project folder on another machine.
 Have the project folder and its required tools available on the host. For GitHub environments or dev tunnels, enable remote access with the antenna button first. You can also start a dev tunnel from the command line.
@@ -116,10 +138,7 @@ Select Dev Tunnels in the Environment picker, choose your account type, then sel
 H2: Use the Agents window in the browser
 Use the browser-based Agents window to access remote sessions from a device with a browser, without installing Visual Studio Code on that device. The agent and its project stay on the host machine.
 Prepare the host using one of these methods (the browser doesn't connect directly over SSH):
-GitHub environments 
- 
- GitHub environments is in preview and might change before it becomes generally available.
-: Enable remote access on the host with GitHub Environments. If it's already registered, you don't need to start a dev tunnel.
+GitHub environments: Enable remote access on the host with GitHub Environments. If it's already registered, you don't need to start a dev tunnel.
 Dev tunnel: Enable Dev Tunnels through Remote Connections, start a tunnel from the command line, or use one that's already running.
 Then, on the device you want to connect from:
 Open the browser-based Agents window.
@@ -189,6 +208,7 @@ The Remote Connections control in the Chat view enables access to the machine ru
 H2: Manage remote connections
 H3: Disconnect or stop sharing
 For an SSH, WSL, or tunnel remote shared as a GitHub environment, you can keep sharing when you disconnect to continue its sessions through that environment.
+If you shared a dev tunnel alongside a GitHub environment through Open in Editor, disconnecting from that environment prompts you to choose Keep Dev Tunnel (disconnect the GitHub environment and continue its sessions through the dev tunnel) or Stop Dev Tunnel (stop the dev tunnel and keep the host shared as a GitHub environment only). On the host, selecting Off in Remote Connections stops both.
 Disconnect a client to end that client's connection. This doesn't stop the host or its running tasks.
 Disconnect a client to end that client's connection. This doesn't stop the host or its running tasks.
 Stop sharing the host by opening Remote Connections on the host and selecting Off. This stops sharing without changing the preferred connection method.
@@ -225,7 +245,7 @@ In the installed Agents window, discovering a machine doesn't connect to it for 
  on, previously connected online environments can reconnect for the same profile and account. Explicitly disconnecting suppresses automatic reconnection until you connect manually again.
 H3: Manage remote environments (Experimental)
 Use the Remote Environments editor in the installed Agents window to find and manage your remote machines in one place. This editor is optional; you don't need to open it to follow the connection steps above.
-You can also create and manage standalone Dev Containers here, on this computer or a connected host. Unlike a connection to an existing machine, each standalone container provides a new workspace with its files in a container volume. See the container engine requirements for Docker and WSL containers.
+You can also create and manage standalone Dev Containers here, on this computer or a connected host. Unlike a connection to an existing machine, each standalone container provides a new workspace with its files in a container volume. See the container engine requirements for Docker, WSL containers, and Apple container.
 The This computer section above Other environments manages how this computer is shared. Choose GitHub Environments (when available), Dev Tunnels, or Off to apply a sharing choice immediately, or select Rename Sharing Name to change the name other clients see. Local sessions continue to run on this computer whether sharing is on or off.
 The Other environments table lists known SSH hosts, dev tunnels, and WSL distributions on Windows. When support for GitHub environments is available and enabled, it also lists your registered machines, including offline ones. These are user-shared machines, not the managed environments used by cloud sessions.
 Remote environment management requires 
@@ -349,6 +369,102 @@ Run agents inside a container on a connected SSH, Tunnel, or WSL host to use its
 For an existing project, select its remote folder and follow Use your project's Dev Container.
 For a fresh workspace without a project configuration, follow Create a container without a project.
 The main Dev Container procedure covers setup, troubleshooting, and the different cleanup behavior of these two choices.
+H3: Use your own models and model routers on remote hosts (Experimental)
+For directly connected remote hosts (such as over SSH, dev tunnels, or WSL), you can make your local BYOK providers and model routers available in remote Copilot sessions:
+BYOK models: Enable 
+ 
+ 
+ chat.agentHost.byokModels.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ 
+ 
+ BYOK models in Agent Host is experimental and might change or be removed.
+ and 
+ 
+ 
+ chat.agentHost.byokModels.directEndpoints.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ to share your BYOK provider groups with local and remote agent hosts. Remote hosts call provider endpoints directly, keep keys in memory only, support Azure providers with your Microsoft account, and receive only models with public HTTPS endpoints (local endpoints such as Ollama on localhost stay local-only). See Bring your own language model key.
+BYOK models: Enable 
+ 
+ 
+ chat.agentHost.byokModels.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ 
+ 
+ BYOK models in Agent Host is experimental and might change or be removed.
+ and 
+ 
+ 
+ chat.agentHost.byokModels.directEndpoints.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ to share your BYOK provider groups with local and remote agent hosts. Remote hosts call provider endpoints directly, keep keys in memory only, support Azure providers with your Microsoft account, and receive only models with public HTTPS endpoints (local endpoints such as Ollama on localhost stay local-only). See Bring your own language model key.
+Model routers: With 
+ 
+ 
+ chat.copilot.modelRouter.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ 
+ 
+ Model routers is in preview and might change before it becomes generally available.
+, VS Code shares your local model routers with directly connected remote hosts (including Dev Containers). Routing runs on the remote host using models available there, and anyone connected to that host can read shared router configurations. Computers shared as GitHub environments don't receive local routers and instead offer routers stored on that machine. See Use model routers on remote agent hosts.
+Model routers: With 
+ 
+ 
+ chat.copilot.modelRouter.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ 
+ 
+ Model routers is in preview and might change before it becomes generally available.
+, VS Code shares your local model routers with directly connected remote hosts (including Dev Containers). Routing runs on the remote host using models available there, and anyone connected to that host can read shared router configurations. Computers shared as GitHub environments don't receive local routers and instead offer routers stored on that machine. See Use model routers on remote agent hosts.
 H3: Preview a remote web app
 In the installed Agents window, use the integrated browser to preview a web app running on a supported session host without forwarding its port. Enable 
  

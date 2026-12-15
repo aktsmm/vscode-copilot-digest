@@ -1,0 +1,280 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15T10:56:32.775Z",
+  "latestRun": {
+    "generatedAt": "2026-12-15T10:56:32.775Z",
+    "newEventsCount": 5,
+    "newEventIds": [
+      "vscode-updates:e8ab638c8bd39861c95250f430cd975c2a38464685373efdad9bbfc8ba1fee59",
+      "vscode-release-notes-1-109:61f81751b921dae19159aa97c23db72ae36ccba581df08f4b73614f437472c23",
+      "vscode-docs-agents-automations:74b271b749f8686cdfcafe35eacde1ad55346f41df0fcd150ef58be9355cad70",
+      "vscode-docs-agents-window:8c11cad61d47e2a319b2eb893d1e94c7c7e2a23bc284127c3e727a60d8407752",
+      "vscode-docs-agents-remote-sessions:115ab4220d2cc87f79b235cf2f3cd806f93db151c3167b53eb28dbcf6afbb357"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": [
+      {
+        "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_152",
+        "sourceId": "vscode-feed",
+        "title": "Visual Studio Code 1.152 (Insiders)",
+        "fallbackMarkers": [
+          "Visual Studio Code 関連の更新。日々の開発フローや agent 利用に効く変更点を確認しておきたい。"
+        ]
+      }
+    ]
+  },
+  "events": [
+    {
+      "eventId": "vscode-updates:e8ab638c8bd39861c95250f430cd975c2a38464685373efdad9bbfc8ba1fee59",
+      "sourceId": "vscode-updates",
+      "sourceName": "VS Code Updates",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-15T10:56:21.344Z",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "title": "VS Code Updates changed",
+      "url": "https://code.visualstudio.com/updates/",
+      "summary": "Detected 1 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 1,
+        "headings": [],
+        "additions": [
+          "1.151"
+        ]
+      },
+      "headings": [
+        "Visual Studio Code 1.150",
+        "Downloads for 1.150.0",
+        "Release highlights",
+        "Agents",
+        "Multi-root workspace support (Experimental)",
+        "Resume agent sessions after VS Code restarts",
+        "Use your own model keys on remote agent hosts (Experimental)",
+        "Model routers on remote agent hosts (Experimental)",
+        "Agent sessions",
+        "Continue sessions on the web or on your phone (Experimental)",
+        "Identify sessions that need follow-up (Preview)",
+        "Inbox priorities (Preview)"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "vscode-release-notes-1-109:61f81751b921dae19159aa97c23db72ae36ccba581df08f4b73614f437472c23",
+      "sourceId": "vscode-release-notes-1-109",
+      "sourceName": "VS Code Release Notes 1.109",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-15T10:56:21.554Z",
+      "publishedAt": "2026-02-04T00:00:00.000Z",
+      "title": "VS Code Release Notes 1.109 changed",
+      "url": "https://code.visualstudio.com/updates/v1_109",
+      "summary": "Detected 1 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 1,
+        "headings": [],
+        "additions": [
+          "1.151"
+        ]
+      },
+      "headings": [
+        "January 2026 (version 1.109)",
+        "Downloads for 1.109.5",
+        "Upcoming events",
+        "Agent Sessions Day",
+        "Chat UX",
+        "Message steering and queueing (Experimental)",
+        "Anthropic models now show thinking tokens",
+        "Mermaid diagrams in chat responses",
+        "Ask Questions tool (Experimental)",
+        "Plan agent",
+        "Context window details",
+        "Inline chat UX revamp (Preview)"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "vscode-docs-agents-remote-sessions:115ab4220d2cc87f79b235cf2f3cd806f93db151c3167b53eb28dbcf6afbb357",
+      "sourceId": "vscode-docs-agents-remote-sessions",
+      "sourceName": "VS Code Docs / Remote agent sessions",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-15T10:56:29.691Z",
+      "publishedAt": "2026-12-15T10:56:29.688Z",
+      "title": "VS Code Docs / Remote agent sessions changed",
+      "url": "https://code.visualstudio.com/docs/agents/run/remote-agent-sessions",
+      "summary": "Detected 31 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 31,
+        "headings": [
+          "Use your own models and model routers on remote hosts (Experimental)"
+        ],
+        "additions": [
+          "GitHub Environments: Register the host as a GitHub environment for access from supported Copilot clients.",
+          "To create, run, and manage scheduled automations on a connected GitHub environment host, enable",
+          "chat.automations.githubEnvironments.enabled",
+          "Open in VS Code",
+          "Open in VS Code Insiders",
+          "on both the host and client computers. See Manage automations on a GitHub environment (Experimental).",
+          "Editor windows can't connect directly through GitHub environments. When you select Open in Editor in the Agents window on a session with a folder, VS Code offers to also share the host computer through a dev tunnel and opens the remote folder in a desktop editor window.",
+          "Connect to the host in the Agents window and open a session that has a folder.",
+          "Select Open in Editor in the title bar.",
+          "When prompted to share the host through a dev tunnel, select Share and Open.",
+          "If the host doesn't have a Dev Tunnels sign-in for the same GitHub account, select Request Sign-In. On the host computer, select Sign In in the notification (or run Remote Tunnels: Turn on Remote Tunnel Access from the Command Palette with that account), then select Open in Editor again on the client machine.",
+          "The host stays listed once as a GitHub environment on the client, and Remote Connections on the host continues to show GitHub Environments. Because the folder opens in a standard Remote - Tunnels editor window, you can edit, run terminals, test, and debug against the remote files.",
+          "Keep these requirements and limits in mind:",
+          "Host window and sign-in: An open VS Code window on the host computer must start the dev tunnel using that host's own Dev Tunnels sign-in. Credentials don't cross the GitHub environment relay.",
+          "Folder only: Open in Editor opens the remote folder without continuing the agent session in the editor window. Editor chat actions such as Add to Chat from test results or the debug view attach context to a separate chat in that editor window's Chat view, not the original session in the Agents window.",
+          "CLI-shared hosts: Computers shared with code agent host --github-environment don't support starting a dev tunnel from Open in Editor yet.",
+          "GitHub environments: Enable remote access on the host with GitHub Environments. If it's already registered, you don't need to start a dev tunnel.",
+          "If you shared a dev tunnel alongside a GitHub environment through Open in Editor, disconnecting from that environment prompts you to choose Keep Dev Tunnel (disconnect the GitHub environment and continue its sessions through the dev tunnel) or Stop Dev Tunnel (stop the dev tunnel and keep the host shared as a GitHub environment only). On the host, selecting Off in Remote Connections stops both.",
+          "You can also create and manage standalone Dev Containers here, on this computer or a connected host. Unlike a connection to an existing machine, each standalone container provides a new workspace with its files in a container volume. See the container engine requirements for Docker, WSL containers, and Apple container.",
+          "H3: Use your own models and model routers on remote hosts (Experimental)",
+          "For directly connected remote hosts (such as over SSH, dev tunnels, or WSL), you can make your local BYOK providers and model routers available in remote Copilot sessions:",
+          "BYOK models: Enable",
+          "chat.agentHost.byokModels.enabled",
+          "BYOK models in Agent Host is experimental and might change or be removed."
+        ]
+      },
+      "headings": [
+        "Run and manage remote agent sessions",
+        "Choose how to connect",
+        "Make a host available for remote access",
+        "Continue an existing remote session",
+        "GitHub environments",
+        "Start a remote session",
+        "Connect via SSH",
+        "Connect via dev tunnel",
+        "Use the Agents window in the browser",
+        "Set up a dev tunnel",
+        "Host management",
+        "Use remote sessions in the Chat view"
+      ],
+      "score": 3
+    },
+    {
+      "eventId": "vscode-docs-agents-automations:74b271b749f8686cdfcafe35eacde1ad55346f41df0fcd150ef58be9355cad70",
+      "sourceId": "vscode-docs-agents-automations",
+      "sourceName": "VS Code Docs / Agent automations",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-15T10:56:26.095Z",
+      "publishedAt": "2026-12-15T10:56:26.089Z",
+      "title": "VS Code Docs / Agent automations changed",
+      "url": "https://code.visualstudio.com/docs/agents/run/automations",
+      "summary": "Detected 32 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 32,
+        "headings": [
+          "Keep an Agent Host server running (Experimental)",
+          "Manage automations on a GitHub environment (Experimental)"
+        ],
+        "additions": [
+          "To create and manage local automations on another computer shared through GitHub environments, see Manage automations on a GitHub environment (Experimental).",
+          "H3: Keep an Agent Host server running (Experimental)",
+          "By default, a standalone or remote Agent Host server, such as a host started with code agent host or an SSH or dev tunnel host, shuts down about five minutes after the last client disconnects. Scheduled automations on that host don't run again until a client reconnects.",
+          "Enable",
+          "chat.automations.runInBackground",
+          "Open in VS Code",
+          "Open in VS Code Insiders",
+          "(off by default) to keep supported Agent Host servers running without a connected client while scheduled work remains:",
+          "The server stays running while automations are enabled on the host and at least one enabled scheduled automation has a next occurrence before its end date, or an automation run is still in progress.",
+          "Disabling or deleting the last scheduled automation, reaching an end date before the next occurrence, or turning off",
+          "lets the server resume normal idle shutdown. Turning off the setting doesn't delete or disable saved automations, and it doesn't stop connected schedules or manual runs.",
+          "Keep the host computer awake and running. This setting keeps an existing Agent Host server alive. It doesn't wake a sleeping computer, restart a stopped host, or keep the desktop VS Code app's local Agent Host running after you quit the application.",
+          "H3: Manage automations on a GitHub environment (Experimental)",
+          "You can create, run, edit, monitor, and delete automations on another computer shared as a GitHub environment. The automations run on the host computer using the host's own credentials, workspaces, and tools.",
+          "To set up remote automation management:",
+          "On both the host computer and the client computer, verify that",
+          "chat.automations.enabled",
+          "is enabled and explicitly set",
+          "chat.automations.githubEnvironments.enabled",
+          "to true. On the host, an explicit true value is required. An experiment rollout alone doesn't opt the host in.",
+          "On the host computer, open the Agents window, share the machine as a GitHub environment, and verify that Automations are turned on in the host's Host Settings.",
+          "On the client computer, sign in with the same GitHub account and connect to the host.",
+          "Add or open a session in the target host folder from the sessions view. The host only grants remote automation access to folders already shared with the client.",
+          "After connecting, the host's automations and run history appear in Automations on the client. Select a host folder as the workspace when creating or duplicating an automation to run it on that host. To keep a standalone host server running for scheduled automations without a connected client, see Keep an Agent Host server running (Experimental)."
+        ]
+      },
+      "headings": [
+        "Create and manage agent automations",
+        "Prerequisites",
+        "Choose where an automation runs",
+        "Create an automation",
+        "Create an automation from chat",
+        "Start from a template",
+        "Run and review an automation",
+        "Set a recurring schedule",
+        "Keep an Agent Host server running (Experimental)",
+        "Set an end date",
+        "Use a cron schedule",
+        "Run on repository events"
+      ],
+      "score": 4
+    },
+    {
+      "eventId": "vscode-docs-agents-window:8c11cad61d47e2a319b2eb893d1e94c7c7e2a23bc284127c3e727a60d8407752",
+      "sourceId": "vscode-docs-agents-window",
+      "sourceName": "VS Code Docs / Agents window",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-15T10:56:29.561Z",
+      "publishedAt": "2026-12-15T10:56:29.561Z",
+      "title": "VS Code Docs / Agents window changed",
+      "url": "https://code.visualstudio.com/docs/agents/run/agents-window",
+      "summary": "Detected 4 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 4,
+        "headings": [],
+        "additions": [
+          "For parallel changes in the same repository, use separate worktrees to keep edits apart. Separate sessions or chats don't automatically isolate files: those using the same folder can edit the same files. Choose tasks that can proceed independently. If one depends on another's result, complete that prerequisite first. For a walkthrough, follow Work on tasks in parallel with agents.",
+          "With New Worktree, edits remain in the separate worktree. Integrate the reviewed branch into your target branch locally, or create a pull request. For a parallel-work example, follow Review and ship the changes.",
+          "Continue in another interface: Select Open in Editor in the title bar to edit or debug alongside a supported project conversation, or select Open in Agents to return. For continuity across apps and devices, use GitHub environments or SSH and dev tunnels. See continue between the Chat view and Agents window for requirements.",
+          "Sessions that use the built-in Codex integration can run in both the Agents window and the main VS Code window. Local harness sessions"
+        ]
+      },
+      "headings": [
+        "Use the Agents window",
+        "Open the Agents window",
+        "Agents window interface overview",
+        "Understand the active session",
+        "Start an agent session",
+        "Choose where an agent makes changes",
+        "Save and resume drafts",
+        "Work across multiple folders and workspaces",
+        "Work in multiple folders in one session",
+        "Create and manage workspaces",
+        "Work with multiple sessions",
+        "Review and finish an agent session"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_152",
+      "sourceId": "vscode-feed",
+      "sourceName": "vscode feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-15T10:56:32.775Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.152 (Insiders)",
+      "url": "https://code.visualstudio.com/updates/v1_152",
+      "summary": "Follow us on LinkedIn, X, Bluesky, Instagram | Follow Insiders Changelog on X or Bluesky Welcome to the 1.152 Insiders release of Visual Studio Code.",
+      "categories": [
+        "copilot"
+      ],
+      "isFutureDated": false,
+      "score": 3,
+      "backfilled": true
+    }
+  ],
+  "errors": []
+}

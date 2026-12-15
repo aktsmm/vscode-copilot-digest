@@ -48,6 +48,7 @@ Automations and cloud automation management are on by default. If Automations is
  . Turning on these settings doesn't grant access to the GitHub service.
 H2: Choose where an automation runs
 You can choose to run an automation locally or in the cloud based on your needs:
+To create and manage local automations on another computer shared through GitHub environments, see Manage automations on a GitHub environment (Experimental).
 GitHub service plans, permissions, billing, security, and supported triggers can change independently of VS Code. Review GitHub Copilot automations before enabling unattended cloud runs.
 Automations start a run when a trigger fires. They are different from cloud sessions, where you start an interactive task and reopen the same session to continue it. Creating a cloud session doesn't create an automation or schedule.
 H2: Create an automation
@@ -158,6 +159,54 @@ Keep the machine that runs the automation awake and its agent available. Agent H
 After an interruption, a missed schedule can trigger a catch-up run. Don't rely on every missed occurrence being replayed.
 An automation runs one session at a time. Another scheduled occurrence doesn't start a parallel run of the same automation.
 Cloud schedules run on GitHub rather than through your local scheduler. You can close the Agents window or turn off your computer without stopping the schedule.
+H3: Keep an Agent Host server running (Experimental)
+By default, a standalone or remote Agent Host server, such as a host started with code agent host or an SSH or dev tunnel host, shuts down about five minutes after the last client disconnects. Scheduled automations on that host don't run again until a client reconnects.
+Enable 
+ 
+ 
+ chat.automations.runInBackground
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ (off by default) to keep supported Agent Host servers running without a connected client while scheduled work remains:
+The server stays running while automations are enabled on the host and at least one enabled scheduled automation has a next occurrence before its end date, or an automation run is still in progress.
+The server stays running while automations are enabled on the host and at least one enabled scheduled automation has a next occurrence before its end date, or an automation run is still in progress.
+Disabling or deleting the last scheduled automation, reaching an end date before the next occurrence, or turning off 
+ 
+ 
+ chat.automations.runInBackground
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ lets the server resume normal idle shutdown. Turning off the setting doesn't delete or disable saved automations, and it doesn't stop connected schedules or manual runs.
+Disabling or deleting the last scheduled automation, reaching an end date before the next occurrence, or turning off 
+ 
+ 
+ chat.automations.runInBackground
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ lets the server resume normal idle shutdown. Turning off the setting doesn't delete or disable saved automations, and it doesn't stop connected schedules or manual runs.
+Keep the host computer awake and running. This setting keeps an existing Agent Host server alive. It doesn't wake a sleeping computer, restart a stopped host, or keep the desktop VS Code app's local Agent Host running after you quit the application.
+Keep the host computer awake and running. This setting keeps an existing Agent Host server alive. It doesn't wake a sleeping computer, restart a stopped host, or keep the desktop VS Code app's local Agent Host running after you quit the application.
 H3: Set an end date
 Set an end date for temporary work, such as a daily release summary that should run for two weeks. End dates are supported for automations on local or remote Agent Hosts, but not GitHub cloud automations.
 Create or edit an automation, and expand Advanced Settings.
@@ -287,6 +336,102 @@ Turning off
  Open in VS Code Insiders
  
  hides cloud automation controls in VS Code, but it doesn't stop schedules or event triggers that are already active on GitHub. Disable or delete those cloud automations before turning off the settings.
+H3: Manage automations on a GitHub environment (Experimental)
+You can create, run, edit, monitor, and delete automations on another computer shared as a GitHub environment. The automations run on the host computer using the host's own credentials, workspaces, and tools.
+To set up remote automation management:
+On both the host computer and the client computer, verify that 
+ 
+ 
+ chat.automations.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ is enabled and explicitly set 
+ 
+ 
+ chat.automations.githubEnvironments.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ to true. On the host, an explicit true value is required. An experiment rollout alone doesn't opt the host in.
+On both the host computer and the client computer, verify that 
+ 
+ 
+ chat.automations.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ is enabled and explicitly set 
+ 
+ 
+ chat.automations.githubEnvironments.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ to true. On the host, an explicit true value is required. An experiment rollout alone doesn't opt the host in.
+On the host computer, open the Agents window, share the machine as a GitHub environment, and verify that Automations are turned on in the host's Host Settings.
+On the host computer, open the Agents window, share the machine as a GitHub environment, and verify that Automations are turned on in the host's Host Settings.
+On the client computer, sign in with the same GitHub account and connect to the host.
+On the client computer, sign in with the same GitHub account and connect to the host.
+Add or open a session in the target host folder from the sessions view. The host only grants remote automation access to folders already shared with the client.
+Add or open a session in the target host folder from the sessions view. The host only grants remote automation access to folders already shared with the client.
+After connecting, the host's automations and run history appear in Automations on the client. Select a host folder as the workspace when creating or duplicating an automation to run it on that host. To keep a standalone host server running for scheduled automations without a connected client, see Keep an Agent Host server running (Experimental).
+Keep these requirements and limits in mind:
+Granted folders only: Workspace-less (Chat) automations and file attachments outside the host's granted folders aren't supported over GitHub environments. Before each scheduled run of a remotely created or edited automation, the host rechecks folder access and records the run as failed if the folder grant was removed.
+New sessions only: Host automations configured to continue a previous session can't be run or edited over a GitHub environment connection. Their run history and Delete action remain available.
+Connection and client opt-out: While the host is disconnected or 
+ 
+ 
+ chat.automations.githubEnvironments.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ is off on the client, the host's automations and history are hidden. They reappear automatically when you reconnect or turn the setting back on.
+Host opt-out: Turning off 
+ 
+ 
+ chat.automations.githubEnvironments.enabled
+ 
+ 
+ 
+ 
+ 
+ 
+ Open in VS Code
+ Open in VS Code Insiders
+ 
+ on the host blocks future remote management and Run now requests, but it doesn't stop schedules already saved on the host. Disable or delete those automations on the host to stop scheduled runs.
+CLI-shared hosts: Computers shared with code agent host --github-environment don't yet have a UI to opt in to host Automations.
 H2: Send a request later
 Use Send Later in the Agents window to start a new task or send a follow-up to an existing conversation at a future time. For tasks that repeat, create an automation instead.
 Enable 
