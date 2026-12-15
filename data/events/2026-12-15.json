@@ -1,29 +1,317 @@
 {
   "date": "2026-12-15",
-  "generatedAt": "2026-12-15T10:56:32.775Z",
+  "generatedAt": "2026-12-15T15:31:11.033Z",
   "latestRun": {
-    "generatedAt": "2026-12-15T10:56:32.775Z",
-    "newEventsCount": 5,
+    "generatedAt": "2026-12-15T15:31:11.033Z",
+    "newEventsCount": 11,
     "newEventIds": [
-      "vscode-updates:e8ab638c8bd39861c95250f430cd975c2a38464685373efdad9bbfc8ba1fee59",
-      "vscode-release-notes-1-109:61f81751b921dae19159aa97c23db72ae36ccba581df08f4b73614f437472c23",
-      "vscode-docs-agents-automations:74b271b749f8686cdfcafe35eacde1ad55346f41df0fcd150ef58be9355cad70",
-      "vscode-docs-agents-window:8c11cad61d47e2a319b2eb893d1e94c7c7e2a23bc284127c3e727a60d8407752",
-      "vscode-docs-agents-remote-sessions:115ab4220d2cc87f79b235cf2f3cd806f93db151c3167b53eb28dbcf6afbb357"
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
+      "vscode-updates:c1057d167d1bf7eec7e7b4dbff40ee79fe69395624c1f91ff6f6862b12277813",
+      "copilot-whats-new:947bda405aa3930f619571d031c609f174e163547bb3d6fc8d5a19e0aea0b309",
+      "vscode-release-notes-1-151:section:32d09d27ef97c9c2f02e8450b1c2fc8480235f2dc0c79a211b4a609e3cbb0ef1",
+      "vscode-release-notes-1-151:section:119d8e45b09142e3a82dafde18f01b422f75e87b0980cfb1155766489bd37eab",
+      "vscode-release-notes-1-151:section:58e24b1aab152eaa968eeff5215c6751ff0eed6cce4d496d380a95d9bf66425e",
+      "vscode-release-notes-1-151:section:eb38b0713b40e94e0c752e4fdcac79f475e674400b0218bd368ec5d9242c3ecf",
+      "vscode-release-notes-1-151:section:eed63bca354831e87fe586aaa1a4847fd0a0d5a451dbfbd85316730ef7401cbe",
+      "vscode-release-notes-1-151:section:f816c93465c25a665f2efee2a4d64322182135a09c8d08de5c80012aa0b8fe14",
+      "vscode-release-notes-1-151:section:ff5dd7f8a83bc490f047f327e3c87bac3d28827d0f3a6e19a6d4f08912d8528b",
+      "vscode-release-notes-1-151:section:f78af4f91fd5ce57270e14a1a3fe7cd6852a1a215323fb32124fd010d5938441"
     ],
     "errorCount": 0,
-    "skippedLowInformationEvents": [
-      {
-        "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_152",
-        "sourceId": "vscode-feed",
-        "title": "Visual Studio Code 1.152 (Insiders)",
-        "fallbackMarkers": [
-          "Visual Studio Code 関連の更新。日々の開発フローや agent 利用に効く変更点を確認しておきたい。"
-        ]
-      }
-    ]
+    "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:947bda405aa3930f619571d031c609f174e163547bb3d6fc8d5a19e0aea0b309",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-15T15:31:08.133Z",
+      "publishedAt": "2026-12-15T15:31:08.129Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.15ReleaseTrigger Dependabot version updates with the REST APISupply Chain Security",
+          "Supply Chain Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-15T15:31:07.364Z",
+      "publishedAt": "2026-12-15T14:31:48.000Z",
+      "title": "Trigger Dependabot version updates with the REST API",
+      "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga/",
+      "summary": "You can now trigger Dependabot version updates using the REST API, including:\nThe post Trigger Dependabot version updates with the REST API appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_152",
+      "sourceId": "vscode-feed",
+      "sourceName": "vscode feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-15T10:56:32.775Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.152 (Insiders)",
+      "url": "https://code.visualstudio.com/updates/v1_152",
+      "summary": "Follow us on LinkedIn, X, Bluesky, Instagram | Follow Insiders Changelog on X or Bluesky Welcome to the 1.152 Insiders release of Visual Studio Code.",
+      "categories": [
+        "copilot"
+      ],
+      "isFutureDated": false,
+      "score": 3,
+      "backfilled": true
+    },
+    {
+      "eventId": "vscode-updates:c1057d167d1bf7eec7e7b4dbff40ee79fe69395624c1f91ff6f6862b12277813",
+      "sourceId": "vscode-updates",
+      "sourceName": "VS Code Updates",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-15T15:31:07.654Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "VS Code Updates changed",
+      "url": "https://code.visualstudio.com/updates/",
+      "summary": "Detected 95 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 95,
+        "headings": [
+          "Visual Studio Code 1.151",
+          "Downloads for 1.151.0",
+          "Agent sessions",
+          "GitHub Environments are generally available",
+          "Automations on GitHub environments (Preview)",
+          "Run scheduled automations with no connected clients (Preview)",
+          "Mark all quick chats as done",
+          "Agents",
+          "Run Dev Containers with Apple container (Experimental)",
+          "Custom agent handoffs in the Agent Host (Experimental)",
+          "Programmatic tool calling (Preview)",
+          "Chat",
+          "Image generation in Copilot is generally available",
+          "Editor experience",
+          "Rust-based WebAssembly diff algorithm enabled by default",
+          "Insert content from the Markdown editor gutter"
+        ],
+        "additions": [
+          "H1: Visual Studio Code 1.151",
+          "Release date: December 15, 2026 Stable",
+          "H2: Downloads for 1.151.0",
+          "This week, keep agent work moving when you switch devices or disconnect, and spend less time writing Markdown syntax.",
+          "GitHub environments are generally available: Share your development machine so you can pick up an agent session from another device or Copilot experience.",
+          "Automations (Preview): Manage recurring tasks remotely or keep scheduled tasks running after all clients disconnect.",
+          "Apple container (Experimental): Run Dev Containers in the Agents window without Docker on Apple silicon Macs.",
+          "Custom agent handoffs (Experimental): Move from planning to implementation without starting a new chat by handing off to another custom agent in an Agent Host session.",
+          "Markdown editor: Insert tables, code blocks, and Mermaid diagrams from the gutter, or edit Mermaid flowcharts directly (Experimental).",
+          "H2: Agent sessions",
+          "H3: GitHub Environments are generally available",
+          "GitHub environments let you share your development machine so you can access it remotely and continue agent sessions from another device, such as with the GitHub Mobile app.",
+          "The sessions run on the host machine, so it must stay online for the remote agent sessions to continue.",
+          "H3: Automations on GitHub environments (Preview)",
+          "chat.automations.githubEnvironments.enabled",
+          "With automations, you can run recurring agent tasks. With GitHub environments, you can now manage automations that are configured and running on a host machine shared as a GitHub environment."
+        ]
+      },
+      "headings": [
+        "Visual Studio Code 1.151",
+        "Downloads for 1.151.0",
+        "Release highlights",
+        "Agent sessions",
+        "GitHub Environments are generally available",
+        "Automations on GitHub environments (Preview)",
+        "Run scheduled automations with no connected clients (Preview)",
+        "Mark all quick chats as done",
+        "Agents",
+        "Run Dev Containers with Apple container (Experimental)",
+        "Custom agent handoffs in the Agent Host (Experimental)",
+        "Programmatic tool calling (Preview)"
+      ],
+      "score": 18
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:32d09d27ef97c9c2f02e8450b1c2fc8480235f2dc0c79a211b4a609e3cbb0ef1",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-15T15:31:10.726Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: GitHub Environments are generally available",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "GitHub environments let you share your development machine so you can access it remotely and continue agent sessions from another device, such as with the GitHub Mobile app. The sessions run on the host machine, so it must stay online for the remote agent sessions to continue.",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "GitHub Environments are generally available",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:119d8e45b09142e3a82dafde18f01b422f75e87b0980cfb1155766489bd37eab",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-15T15:31:10.726Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Automations on GitHub environments (Preview)",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Setting: \n \n \n chat.automations.githubEnvironments.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders With automations, you can run recurring agent tasks. With GitHub environments, you can now manage automations that are configured and running on a host machine shared as a GitHub environment. Start by adding a host folder from the client in the new session view to manage automations for that folder....",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Automations on GitHub environments (Preview)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:58e24b1aab152eaa968eeff5215c6751ff0eed6cce4d496d380a95d9bf66425e",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-15T15:31:10.726Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Run scheduled automations with no connected clients (Preview)",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Setting: \n \n \n chat.automations.runInBackground\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Previously, when a scheduled automation was set to run, you needed to keep a client connected for it to execute. In this update, you no longer need to keep a client connected for scheduled automations to run. When you enable this setting, a host is started with code agent host to handle scheduled automations in...",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Run scheduled automations with no connected clients (Preview)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:eb38b0713b40e94e0c752e4fdcac79f475e674400b0218bd368ec5d9242c3ecf",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-15T15:31:10.726Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Mark all quick chats as done",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Quick chats are handy for one-off questions, but they can pile up in the Chats section of the sessions list. You can now clear them in one step: hover over the Chats header and select Mark All as Done, or right-click the header and select it from the context menu. You can undo the action or restore the chats later from Done. (microsoft/vscode#324483)",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Mark all quick chats as done",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:eed63bca354831e87fe586aaa1a4847fd0a0d5a451dbfbd85316730ef7401cbe",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-15T15:31:10.726Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Run Dev Containers with Apple container (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Settings: \n \n \n chat.agentHost.devContainer.appleContainer.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders\n \n , \n \n \n chat.agentHost.devContainer.containerEngine\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders On Apple silicon Macs running macOS 26 or later, Dev Containers in the Agents window can run with Apple container, Apple's container CLI. This means you don't need Docker on your...",
+      "categories": [
+        "release",
+        "section",
+        "Agents"
+      ],
+      "sectionHeading": "Agents",
+      "sectionTitle": "Run Dev Containers with Apple container (Experimental)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:f816c93465c25a665f2efee2a4d64322182135a09c8d08de5c80012aa0b8fe14",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-15T15:31:10.726Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Custom agent handoffs in the Agent Host (Experimental)",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Setting: \n \n \n chat.agentHost.handoffs.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders With the Local harness, custom agent configurations could define handoffs that transfer conversations between agents, such as from a planner to an implementer. You can now also define handoffs directly in Agent Host-based harnesses to control how conversations transfer between agents. In the custom agent configu...",
+      "categories": [
+        "release",
+        "section",
+        "Agents"
+      ],
+      "sectionHeading": "Agents",
+      "sectionTitle": "Custom agent handoffs in the Agent Host (Experimental)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:ff5dd7f8a83bc490f047f327e3c87bac3d28827d0f3a6e19a6d4f08912d8528b",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-15T15:31:10.726Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Programmatic tool calling (Preview)",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Setting: \n \n \n chat.copilot.programmaticToolCalling.enabled\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders Instead of returning to the model after every tool call, Copilot can now write a short JavaScript program that it runs with the run_program tool to chain dependent calls, loop over items, and filter large outputs. Only the final result goes back to the model, which means fewer round trips and less n...",
+      "categories": [
+        "release",
+        "section",
+        "Agents"
+      ],
+      "sectionHeading": "Agents",
+      "sectionTitle": "Programmatic tool calling (Preview)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:f78af4f91fd5ce57270e14a1a3fe7cd6852a1a215323fb32124fd010d5938441",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-15T15:31:10.726Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Image generation in Copilot is generally available",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Settings: \n \n \n chat.copilot.imageGeneration.model\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders\n \n , \n \n \n chat.copilot.imageGeneration.watermark\n \n \n \n \n \n \n \n \n Open in VS Code\n Open in VS Code Insiders When you need a mockup for a prototype or an illustration for a README, you don't have to switch to a separate tool and import the result. Image generation, introduced as a preview in VS Code 1.144, i...",
+      "categories": [
+        "release",
+        "section",
+        "Chat"
+      ],
+      "sectionHeading": "Chat",
+      "sectionTitle": "Image generation in Copilot is generally available",
+      "score": 4
+    },
     {
       "eventId": "vscode-updates:e8ab638c8bd39861c95250f430cd975c2a38464685373efdad9bbfc8ba1fee59",
       "sourceId": "vscode-updates",
@@ -257,23 +545,6 @@
         "Review and finish an agent session"
       ],
       "score": 2
-    },
-    {
-      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_152",
-      "sourceId": "vscode-feed",
-      "sourceName": "vscode feed",
-      "kind": "feed_entry",
-      "detectedAt": "2026-12-15T10:56:32.775Z",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "title": "Visual Studio Code 1.152 (Insiders)",
-      "url": "https://code.visualstudio.com/updates/v1_152",
-      "summary": "Follow us on LinkedIn, X, Bluesky, Instagram | Follow Insiders Changelog on X or Bluesky Welcome to the 1.152 Insiders release of Visual Studio Code.",
-      "categories": [
-        "copilot"
-      ],
-      "isFutureDated": false,
-      "score": 3,
-      "backfilled": true
     }
   ],
   "errors": []

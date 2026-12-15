@@ -352,10 +352,11 @@
         "https://github.blog/changelog/2026-04-08-github-mobile-research-and-code-with-copilot-cloud-agent-anywhere"
       ],
       "futureSeenIds": [],
-      "lastCheckedAt": "2026-12-15T10:56:19.206Z"
+      "lastCheckedAt": "2026-12-15T15:31:07.289Z"
     },
     "github-changelog-copilot": {
       "seenIds": [
+        "https://github.blog/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
         "https://github.blog/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga",
         "https://github.blog/changelog/2026-12-14-package-firewall-now-supports-pypi-packages",
         "https://github.blog/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
@@ -732,7 +733,7 @@
         "https://github.blog/changelog/2026-04-02-copilot-sdk-in-public-preview"
       ],
       "futureSeenIds": [],
-      "lastCheckedAt": "2026-12-15T10:56:19.228Z"
+      "lastCheckedAt": "2026-12-15T15:31:07.364Z"
     },
     "github-copilot-blog": {
       "seenIds": [
@@ -818,7 +819,7 @@
         "https://github.blog/?p=94179"
       ],
       "futureSeenIds": [],
-      "lastCheckedAt": "2026-12-15T10:56:19.252Z"
+      "lastCheckedAt": "2026-12-15T15:31:07.413Z"
     },
     "vscode-feed": {
       "seenIds": [
@@ -893,26 +894,26 @@
         "https://code.visualstudio.com/updates/v1_152",
         "https://code.visualstudio.com/updates/v1_151"
       ],
-      "lastCheckedAt": "2026-12-15T10:56:21.079Z"
+      "lastCheckedAt": "2026-12-15T15:31:07.522Z"
     },
     "vscode-updates": {
-      "releasePublishedAt": "2026-12-09T00:00:00.000Z",
-      "releaseTitle": "Visual Studio Code 1.150",
-      "snapshotHash": "e8ab638c8bd39861c95250f430cd975c2a38464685373efdad9bbfc8ba1fee59",
-      "lastCheckedAt": "2026-12-15T10:56:21.381Z",
+      "releasePublishedAt": "2026-12-15T00:00:00.000Z",
+      "releaseTitle": "Visual Studio Code 1.151",
+      "snapshotHash": "c1057d167d1bf7eec7e7b4dbff40ee79fe69395624c1f91ff6f6862b12277813",
+      "lastCheckedAt": "2026-12-15T15:31:07.655Z",
       "lastError": "Failed to fetch https://code.visualstudio.com/updates/: 500 Internal Server Error"
     },
     "vscode-release-notes-1-109": {
       "releasePublishedAt": "2026-02-04T00:00:00.000Z",
       "releaseTitle": "January 2026 (version 1.109)",
       "snapshotHash": "61f81751b921dae19159aa97c23db72ae36ccba581df08f4b73614f437472c23",
-      "lastCheckedAt": "2026-12-15T10:56:21.555Z"
+      "lastCheckedAt": "2026-12-15T15:31:07.795Z"
     },
     "copilot-whats-new": {
-      "releasePublishedAt": "2026-12-15T10:56:23.797Z",
+      "releasePublishedAt": "2026-12-15T15:31:08.129Z",
       "releaseTitle": "Changelog",
-      "snapshotHash": "20d44d53f01664d0d1e4f70a296bbaa0ee3beafe7d4cf62095144369c75d5674",
-      "lastCheckedAt": "2026-12-15T10:56:23.800Z",
+      "snapshotHash": "947bda405aa3930f619571d031c609f174e163547bb3d6fc8d5a19e0aea0b309",
+      "lastCheckedAt": "2026-12-15T15:31:08.136Z",
       "lastError": "Failed to fetch https://github.com/features/copilot/whats-new: 504 Gateway Timeout"
     },
     "publickey": {
@@ -936,7 +937,7 @@
         "tag:www.publickey1.jp,2026://2.8527"
       ],
       "futureSeenIds": [],
-      "lastCheckedAt": "2026-12-15T10:56:24.014Z",
+      "lastCheckedAt": "2026-12-15T15:31:08.514Z",
       "lastError": "Failed to fetch https://www.publickey1.jp/atom.xml: 403 Forbidden"
     },
     "vscode-release-notes-1-115": {
@@ -1102,38 +1103,38 @@
       "lastCheckedAt": "2026-07-21T15:22:00.037Z"
     },
     "docs-github-copilot": {
-      "releasePublishedAt": "2026-12-15T10:56:24.156Z",
+      "releasePublishedAt": "2026-12-15T15:31:08.664Z",
       "releaseTitle": "GitHub Copilot documentation",
       "snapshotHash": "198e688a72e67996c2fb14d202feeef99b857296f4aae036c1dc1f24ae46022e",
-      "lastCheckedAt": "2026-12-15T10:56:24.156Z",
+      "lastCheckedAt": "2026-12-15T15:31:08.664Z",
       "snapshotVersion": 2
     },
     "docs-github-cloud-agent": {
-      "releasePublishedAt": "2026-12-15T10:56:24.213Z",
+      "releasePublishedAt": "2026-12-15T15:31:08.755Z",
       "releaseTitle": "GitHub Copilot cloud agent",
       "snapshotHash": "ca7e81839dc4919e59c3761de26c1445ddc72c59c867121b1aaea643850f1cab",
-      "lastCheckedAt": "2026-12-15T10:56:24.213Z",
+      "lastCheckedAt": "2026-12-15T15:31:08.756Z",
       "snapshotVersion": 2
     },
     "docs-github-copilot-howtos": {
-      "releasePublishedAt": "2026-12-15T10:56:25.473Z",
+      "releasePublishedAt": "2026-12-15T15:31:08.872Z",
       "releaseTitle": "How-tos for GitHub Copilot",
       "snapshotHash": "22b5b6c1c7f9f353dbcd8e892a2a6e8c38f101257b8ca2888a63c93892fb3ca0",
-      "lastCheckedAt": "2026-12-15T10:56:25.475Z",
+      "lastCheckedAt": "2026-12-15T15:31:08.872Z",
       "snapshotVersion": 2
     },
     "docs-github-copilot-concepts": {
-      "releasePublishedAt": "2026-12-15T10:56:25.519Z",
+      "releasePublishedAt": "2026-12-15T15:31:09.452Z",
       "releaseTitle": "Concepts for GitHub Copilot",
       "snapshotHash": "3bb569a40d9eb8cd1d356e7afb38f0597d3a47936e7b62d1b533a490155b2878",
-      "lastCheckedAt": "2026-12-15T10:56:25.519Z",
+      "lastCheckedAt": "2026-12-15T15:31:09.453Z",
       "snapshotVersion": 2
     },
     "docs-github-copilot-reference": {
-      "releasePublishedAt": "2026-12-15T10:56:25.559Z",
+      "releasePublishedAt": "2026-12-15T15:31:09.839Z",
       "releaseTitle": "Reference for GitHub Copilot",
       "snapshotHash": "7fc1a5f5a5abc9edda203db3d34d9d9ed7e7bede0a57fe36c4e7f3aa7dab5933",
-      "lastCheckedAt": "2026-12-15T10:56:25.593Z",
+      "lastCheckedAt": "2026-12-15T15:31:09.840Z",
       "snapshotVersion": 2
     },
     "vscode-release-notes-1-127": {
@@ -1349,34 +1350,34 @@
       "lastCheckedAt": "2026-11-18T02:59:01.473Z"
     },
     "vscode-docs-agents-nav": {
-      "releasePublishedAt": "2026-12-15T10:56:25.960Z",
+      "releasePublishedAt": "2026-12-15T15:31:09.919Z",
       "releaseTitle": "VS Code Docs / Agents (new pages)",
       "snapshotHash": "5104834057fb60d83c21a4ea47e9a51e02ba397ee3808b60a1a1044e0dbb4f7b",
-      "lastCheckedAt": "2026-12-15T10:56:25.962Z"
+      "lastCheckedAt": "2026-12-15T15:31:09.919Z"
     },
     "vscode-docs-agents-automations": {
-      "releasePublishedAt": "2026-12-15T10:56:26.089Z",
+      "releasePublishedAt": "2026-12-15T15:31:10.113Z",
       "releaseTitle": "Create and manage agent automations",
       "snapshotHash": "74b271b749f8686cdfcafe35eacde1ad55346f41df0fcd150ef58be9355cad70",
-      "lastCheckedAt": "2026-12-15T10:56:26.095Z"
+      "lastCheckedAt": "2026-12-15T15:31:10.113Z"
     },
     "vscode-docs-agents-window": {
-      "releasePublishedAt": "2026-12-15T10:56:29.561Z",
+      "releasePublishedAt": "2026-12-15T15:31:10.227Z",
       "releaseTitle": "Use the Agents window",
       "snapshotHash": "8c11cad61d47e2a319b2eb893d1e94c7c7e2a23bc284127c3e727a60d8407752",
-      "lastCheckedAt": "2026-12-15T10:56:29.562Z"
+      "lastCheckedAt": "2026-12-15T15:31:10.227Z"
     },
     "vscode-docs-agents-remote-sessions": {
-      "releasePublishedAt": "2026-12-15T10:56:29.688Z",
+      "releasePublishedAt": "2026-12-15T15:31:10.313Z",
       "releaseTitle": "Run and manage remote agent sessions",
       "snapshotHash": "115ab4220d2cc87f79b235cf2f3cd806f93db151c3167b53eb28dbcf6afbb357",
-      "lastCheckedAt": "2026-12-15T10:56:29.691Z"
+      "lastCheckedAt": "2026-12-15T15:31:10.313Z"
     },
     "vscode-docs-agents-cheat-sheet": {
-      "releasePublishedAt": "2026-12-15T10:56:29.790Z",
+      "releasePublishedAt": "2026-12-15T15:31:10.667Z",
       "releaseTitle": "AI features cheat sheet",
       "snapshotHash": "d653a540865f1de2564dcae962135de0b3bc6d8d74ab2317ba8d4f9f89ec7d9f",
-      "lastCheckedAt": "2026-12-15T10:56:29.790Z"
+      "lastCheckedAt": "2026-12-15T15:31:10.667Z"
     },
     "vscode-release-notes-1-143": {
       "sectionHashes": {
@@ -1456,7 +1457,7 @@
       "releasePublishedAt": "2026-11-18T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.147",
       "snapshotHash": "1431a5a05cbdcfd1169402c58cb4c5a92675e85669e80b1502fb60f9043f1fff",
-      "lastCheckedAt": "2026-12-15T10:56:32.637Z"
+      "lastCheckedAt": "2026-12-15T15:31:11.024Z"
     },
     "vscode-release-notes-1-148": {
       "sectionHashes": {
@@ -1472,7 +1473,7 @@
       "releasePublishedAt": "2026-11-25T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.148",
       "snapshotHash": "95b10150d628f5554bbe25d9d2ba302ce72552c84ebd816176e6d65103bbb199",
-      "lastCheckedAt": "2026-12-15T10:56:32.517Z"
+      "lastCheckedAt": "2026-12-15T15:31:10.951Z"
     },
     "vscode-release-notes-1-149": {
       "sectionHashes": {
@@ -1488,7 +1489,7 @@
       "releasePublishedAt": "2026-12-02T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.149",
       "snapshotHash": "8833ab5b36529b10e3c1de14d5bc71d5744f78fa64504a4bbbbc19a317557a8f",
-      "lastCheckedAt": "2026-12-15T10:56:32.415Z"
+      "lastCheckedAt": "2026-12-15T15:31:10.880Z"
     },
     "vscode-release-notes-1-150": {
       "sectionHashes": {
@@ -1504,7 +1505,23 @@
       "releasePublishedAt": "2026-12-09T00:00:00.000Z",
       "releaseTitle": "Visual Studio Code 1.150",
       "snapshotHash": "e8ab638c8bd39861c95250f430cd975c2a38464685373efdad9bbfc8ba1fee59",
-      "lastCheckedAt": "2026-12-15T10:56:30.070Z"
+      "lastCheckedAt": "2026-12-15T15:31:10.810Z"
+    },
+    "vscode-release-notes-1-151": {
+      "sectionHashes": {
+        "vscode-release-notes-1-151:Agent sessions:GitHub Environments are generally available": "32d09d27ef97c9c2f02e8450b1c2fc8480235f2dc0c79a211b4a609e3cbb0ef1",
+        "vscode-release-notes-1-151:Agent sessions:Automations on GitHub environments (Preview)": "119d8e45b09142e3a82dafde18f01b422f75e87b0980cfb1155766489bd37eab",
+        "vscode-release-notes-1-151:Agent sessions:Run scheduled automations with no connected clients (Preview)": "58e24b1aab152eaa968eeff5215c6751ff0eed6cce4d496d380a95d9bf66425e",
+        "vscode-release-notes-1-151:Agent sessions:Mark all quick chats as done": "eb38b0713b40e94e0c752e4fdcac79f475e674400b0218bd368ec5d9242c3ecf",
+        "vscode-release-notes-1-151:Agents:Run Dev Containers with Apple container (Experimental)": "eed63bca354831e87fe586aaa1a4847fd0a0d5a451dbfbd85316730ef7401cbe",
+        "vscode-release-notes-1-151:Agents:Custom agent handoffs in the Agent Host (Experimental)": "f816c93465c25a665f2efee2a4d64322182135a09c8d08de5c80012aa0b8fe14",
+        "vscode-release-notes-1-151:Agents:Programmatic tool calling (Preview)": "ff5dd7f8a83bc490f047f327e3c87bac3d28827d0f3a6e19a6d4f08912d8528b",
+        "vscode-release-notes-1-151:Chat:Image generation in Copilot is generally available": "f78af4f91fd5ce57270e14a1a3fe7cd6852a1a215323fb32124fd010d5938441"
+      },
+      "releasePublishedAt": "2026-12-15T00:00:00.000Z",
+      "releaseTitle": "Visual Studio Code 1.151",
+      "snapshotHash": "c1057d167d1bf7eec7e7b4dbff40ee79fe69395624c1f91ff6f6862b12277813",
+      "lastCheckedAt": "2026-12-15T15:31:10.726Z"
     }
   }
 }
