@@ -1,0 +1,95 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "d71259c76250b9ee",
+  "title": {
+    "ja": "GitHub Copilotの5モデル、12月14日に廃止",
+    "subtitleJa": "Claude Fable 5など5モデルを廃止済み。Kimi K3は12月18日に廃止予定",
+    "original": "GitHub Copilot models deprecated on December 14, 2026"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "retirement",
+  "statusEvidence": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences",
+  "audience": {
+    "who": "廃止対象モデルをワークフローや連携で指定している開発者と、組織のCopilot管理者",
+    "change": "5モデルが2026年12月14日に廃止され、Kimi K3も2026年12月18日に廃止される",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "対象モデルを使うワークフローや連携を、対応する後継モデルへ切り替える",
+    "deadline": "2026-12-18"
+  },
+  "timeline": [
+    {
+      "when": "2026-12-14",
+      "label": "5モデルを廃止"
+    },
+    {
+      "when": "2026-12-18",
+      "label": "Kimi K3を廃止予定"
+    }
+  ],
+  "panels": [
+    {
+      "id": "models",
+      "heading": "対象モデルと後継",
+      "priority": "core",
+      "items": [
+        "Claude Fable 5 は Claude Fable 5.2、Claude Haiku 4.5 は Claude Haiku 5.5 へ",
+        "Gemini 3.8 Flash は Gemini 4 Hydrogen、Gemini 4 Argon は Gemini 4 Carbon へ",
+        "Grok 4.6 は Grok 4.7 へ移行"
+      ]
+    },
+    {
+      "id": "admin-action",
+      "heading": "切り替えの準備",
+      "priority": "core",
+      "items": [
+        "後継モデルはBusiness／Enterpriseで既定有効（管理者が無効化した場合を除く）",
+        "必要な場合、管理者はCopilot設定のモデルポリシーで後継モデルを有効にする",
+        "有効化後、後継モデルは対応体験のモデルピッカーに表示される"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Claude Haiku 4.5は年額プランの個人加入者が引き続き利用可能",
+        "廃止モデルを削除する操作は不要"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "どの体験でモデルが廃止されますか？",
+      "a": "Copilot Chat、インライン編集、askとagentモード、コード補完を含む、ほとんどのGitHub Copilot体験で廃止されます。"
+    },
+    {
+      "q": "Claude Haiku 4.5は使えなくなりますか？",
+      "a": "年額プランの個人GitHub Copilot加入者は、Claude Haiku 4.5を引き続き利用できます。"
+    },
+    {
+      "q": "Kimi K3はいつ廃止されますか？",
+      "a": "事前告知にも含まれていたKimi K3は、2026年12月18日に廃止される予定です。"
+    },
+    {
+      "q": "後継モデルを使うには何をすればよいですか？",
+      "a": "後継モデルはBusinessとEnterpriseで既定で有効です。管理者が既定アクセスを無効にした場合は、Copilot設定のモデルポリシーで有効にします。"
+    },
+    {
+      "q": "廃止モデルを手動で削除する必要はありますか？",
+      "a": "廃止されたモデルを削除する操作は不要です。モデルを指定しているワークフローや連携は、対応する後継モデルへ更新してください。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Copilot models deprecated on December 14, 2026 - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/"
+  ]
+}
