@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "8ad938bbb2dacf35",
+  "title": {
+    "ja": "GitHub Noodles の技術プレビュー開始",
+    "subtitleJa": "人とエージェントが計画・決定・試作を共有する作業空間が、招待制で提供開始",
+    "original": "GitHub Noodles is in technical preview"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "Meet GitHub Noodles, now in technical preview by invitation.",
+  "audience": {
+    "who": "人とコーディングエージェントで計画や意思決定を共有したい開発チーム",
+    "change": "ノート・試作・ホワイトボード・決定事項・チェックリストをリポジトリの隣の noodle にまとめられる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "利用したい場合はウェイトリストに参加する。組織はオーナーが組織単位でアクセスを申請する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "招待制の技術プレビュー。ウェイトリストから申請し、承認されるとメールで連絡",
+        "組織は Organization オーナーがアクセスを申請。参加しても利用できるとは限らない",
+        "Noodles 内の Copilot 機能は GitHub AI Credits を消費し、別の Copilot プランが必要な場合がある"
+      ]
+    },
+    {
+      "id": "features",
+      "heading": "noodle の中身",
+      "priority": "core",
+      "items": [
+        "決定事項を担当者・期限・理由つきで計画や試作の隣に記録",
+        "クリックして試せる HTML プロトタイプと、インラインコメント付き Markdown ページ",
+        "チェックリストの項目を GitHub Issue にし、マージ済み PR まで追跡"
+      ]
+    },
+    {
+      "id": "agents",
+      "heading": "エージェント連携",
+      "priority": "core",
+      "items": [
+        "ブラウザでは Noodles の Copilot がページの下書き・レビュー・改善を支援",
+        "ローカルのエージェントは Noodles プラグイン（MCP サーバー含む）で接続し、進捗を noodle に投稿"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "noodle",
+      "type": "feature",
+      "oneLine": "人とコーディングエージェントが共同で使う、GitHub 上の生きた作業空間"
+    }
+  ],
+  "qa": [
+    {
+      "q": "誰でもすぐ使えますか？",
+      "a": "いいえ。招待制の技術プレビューです。ウェイトリストで申請し、承認された場合のみメールで連絡が来ます。参加しても利用できるとは限りません。"
+    },
+    {
+      "q": "組織で使うにはどうしますか？",
+      "a": "Organization オーナーが組織としてアクセスを申請できます。個人は自分用にウェイトリストへ参加します。"
+    },
+    {
+      "q": "料金はかかりますか？",
+      "a": "Noodles 内の Copilot 機能は GitHub AI Credits を消費し、AI クレジットを有効にした別の Copilot プランが必要な場合があります。"
+    },
+    {
+      "q": "ローカルのエージェントから使えますか？",
+      "a": "はい。MCP サーバー、ツール、スキルを含む Noodles プラグインで接続すると、エージェントがワークスペースを読み、タスクを拾い、進捗を noodle に投稿できます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Noodles is in technical preview - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview/"
+  ]
+}
