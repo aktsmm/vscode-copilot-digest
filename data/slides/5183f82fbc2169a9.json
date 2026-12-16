@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "5183f82fbc2169a9",
+  "title": {
+    "ja": "Enterprise チームの上限が 15,000 人に拡大",
+    "subtitleJa": "既定の上限が 5,000 人から 15,000 人へ。特別な例外申請は不要",
+    "original": "Enterprise teams now support up to 15,000 members"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "GitHub Enterprise Cloud で Enterprise チームを管理し、Copilot シートを割り当てる管理者",
+    "change": "すべての Enterprise チームで、既定のメンバー上限が 5,000 人から 15,000 人に増えた",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "no",
+    "summary": "大きなグループを複数のチームに分割せず、1 つのチームで管理できる"
+  },
+  "panels": [
+    {
+      "id": "where-and-plans",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub Enterprise Cloud のすべての Enterprise チームが対象",
+        "既定の上限が 5,000 人から 15,000 人へ 3 倍に。特別な例外は不要",
+        "Copilot シートの割り当てやアクセス管理を、より大きなグループにまとめて行える"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Enterprise の [People] > [Enterprise teams] を開く",
+        "[Create Enterprise team] で新規作成、または既存チームで [Add members] を選ぶ"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "detail",
+      "items": [
+        "1 チームを割り当てられる Organization は最大 1,000 のまま",
+        "Enterprise 全体で作成できるチームは最大 2,500"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Enterprise teams", "type": "feature", "oneLine": "ユーザーをチームにまとめ、ライセンス管理を簡素化する Enterprise 単位の仕組み。" }
+  ],
+  "qa": [
+    {
+      "q": "上限はいくつになりましたか。",
+      "a": "GitHub Enterprise Cloud のすべての Enterprise チームで、既定の上限が 5,000 人から 15,000 人に 3 倍になりました。特別な例外は不要です。"
+    },
+    {
+      "q": "Organization への割り当て数も増えましたか。",
+      "a": "変わりません。1 チームを割り当てられる Organization は引き続き最大 1,000 です。"
+    },
+    {
+      "q": "もっと多くのメンバーを持つチームは作れますか。",
+      "a": "記事では、Organization への割り当て数が少なくなる代わりに、より高いメンバー上限のチームを作れるパブリック プレビューが別途予定されているとしています。"
+    },
+    {
+      "q": "チームの作成やメンバー追加はどこで行いますか。",
+      "a": "Enterprise の [People] の左サイドバーにある [Enterprise teams] から、[Create Enterprise team] で作成、または [Add members] でメンバーを追加します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Enterprise teams now support up to 15,000 members - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/"
+    },
+    "documents": [
+      {
+        "title": "Creating enterprise teams - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-users-in-your-enterprise/create-enterprise-teams"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+    "https://docs.github.com/enterprise-cloud@latest/admin/managing-accounts-and-repositories/managing-users-in-your-enterprise/create-enterprise-teams"
+  ]
+}
