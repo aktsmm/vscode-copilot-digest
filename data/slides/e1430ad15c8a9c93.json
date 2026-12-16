@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "e1430ad15c8a9c93",
+  "title": {
+    "ja": "Copilot Fusion、コーディング エージェントの試算エネルギーを分析",
+    "subtitleJa": "Terminal-Bench 4.1 で、次点より 1 回あたり 41% 少ない（試算）エネルギーで実行",
+    "original": "How GitHub Copilot Fusion can save energy on coding agent tasks"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot Fusion の導入を検討している開発者・管理者",
+    "change": "Microsoft の AI for Good Lab との分析で、Fusion Max は次点より低コスト・低エネルギーと試算された",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "モデル ピッカーで Fusion を選び、自チームの繰り返しタスクで試す"
+  },
+  "panels": [
+    {
+      "id": "results",
+      "heading": "分析結果",
+      "priority": "core",
+      "items": [
+        "Fusion Max は 330 回中 235 回成功（71.2%）、1 回あたり平均 $6.02、試算 471 Wh",
+        "次点の Opus 5.5 Max と Claude Code は 217 回成功（65.8%）、$14.30、試算 800 Wh",
+        "コストは 58% 低く、1 回あたりの試算エネルギーは 41% 少ない"
+      ]
+    },
+    {
+      "id": "how-it-works",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "モデル ピッカーで Copilot Fusion を選ぶ",
+        "日常のコーディングは Fusion Standard、難しい変更は Fusion High、深い推論は Fusion Max",
+        "管理者はアクセスと既定値を管理できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "エネルギーはトークン使用量からの試算で、個人の消費電力の実測ではない",
+        "最良のオープンウェイト モデルは 197 回成功（59.7%）で、試算 258 Wh と低い"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Terminal-Bench 4.1", "type": "term", "oneLine": "タスクごとの自動テストで、エージェントがタスクを完了できたかを判定するベンチマーク。" },
+    { "term": "カスケード", "type": "term", "oneLine": "効率的なモデルが下書きし、2 つ目のモデルが採否を判断する方式。" }
+  ],
+  "suggestions": [
+    "繰り返しのタスクで、テスト通過率、レビューの手間、1 回あたりのコストを記録して比べる"
+  ],
+  "qa": [
+    {
+      "q": "この数字は実測値ですか。",
+      "a": "いいえ。トークン使用量に基づくモデル化した試算で、個々の開発者の消費電力を測ったものではありません。次点を 800 Wh としたとき、削減幅は 1 回あたり 36% から 46% と試算されています。"
+    },
+    {
+      "q": "Copilot Fusion はどのモデルを使うのですか。",
+      "a": "全タスクで同じモデルを選ぶのではなく、Fusion がどのモデルをいつ呼ぶかを判断します。1 つのモデルで済む場合もあれば、2 つ目のモデルが確認する場合もあります。"
+    },
+    {
+      "q": "どのレベルから試せばよいですか。",
+      "a": "モデル ピッカーで選びます。日常のコーディングには Fusion Standard、難しい変更には Fusion High、深い推論が必要なタスクには Fusion Max が案内されています。"
+    },
+    {
+      "q": "削減の要因は何ですか。",
+      "a": "Fusion Max は次点より 1 回あたりのトークンが 56% 少なく、出力の約 3 分の 2 を低コストのモデルが書いています。試算上の削減の約 3 分の 2 はモデルの組み合わせによるものです。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+  ]
+}
