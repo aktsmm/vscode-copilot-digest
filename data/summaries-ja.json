@@ -5469,5 +5469,143 @@
       "CLI は copilot -p の --decision オプション（boolean か選択式）で呼び出す",
       "標準入力を共有コンテキストにし、テキストか JSONL で出力。全プランで利用可"
     ]
+  },
+  "d71259c76250b9ee": {
+    "title": "Claude Fable 5など5モデルがCopilotで廃止に",
+    "summary": "2026年12月14日付で、Claude Fable 5、Claude Haiku 4.5、Gemini 3.8 Flash、Gemini 4 Argon、Grok 4.6がCopilot Chat、インライン編集、askとagentモード、コード補完の大半で廃止された。Kimi K3は12月18日に廃止予定。",
+    "why": "廃止モデルをワークフローや連携で使っている場合、推奨の代替モデルへ切り替える必要がある。",
+    "points": [
+      "代替: Fable 5.2、Haiku 5.5、Gemini 4 Hydrogen、Gemini 4 Carbon、Grok 4.7",
+      "Claude Haiku 4.5は年額プランの個人契約者には引き続き利用可能",
+      "代替モデルはBusiness/Enterpriseで既定有効、管理者がモデルポリシーで調整",
+      "Kimi K3の廃止は2026年12月18日"
+    ]
+  },
+  "2887519e3c9f418e": {
+    "title": "プルリクエストにArtifactsタブがパブリックプレビューで登場",
+    "summary": "プルリクエストに、人やアプリ、エージェントが分析結果やデモを添付できるArtifactsタブが追加された。MarkdownまたはHTMLで、HTMLは対話的な表示も可能。各artifactは特定のコミットに紐づけられ、エージェントも読み取れる。",
+    "why": "レビュー担当者は、差分だけでなく画像や比較レポートなどの根拠をPR上で確認できるようになる。",
+    "points": [
+      "形式はMarkdown（画像・動画を含められる）かHTML",
+      "コミット単位で紐づけ、どの版の説明かが分かる",
+      "例: 画面のBefore/After、性能分析、アーキテクチャ図、コードツアー",
+      "Copilot code reviewも概要をartifactとして公開"
+    ]
+  },
+  "51c0420261df07a9": {
+    "title": "VS Code 1.151でクラウドセッションのポート転送を試用可能に",
+    "summary": "VS Code 1.151のプレビュー機能で、クラウドセッション上で動くWebアプリやAPIを、ローカルへチェックアウトやステージング環境へのデプロイなしに試せる。Copilotに起動とポート転送を依頼するか、自分で転送する。",
+    "why": "クラウドで作業中のエージェントの成果物を、手元の環境を汚さずブラウザで動作確認したい人向け。",
+    "points": [
+      "AgentsウィンドウのPortsパネルかエディターのAgent Portsパネルで「Forward a Port」を選びポート番号を入力",
+      "「Open in Browser」で開き、アドレスのコピーや転送停止も可能",
+      "転送アドレスは非公開で、GitHubにサインインした本人だけがアクセス可能"
+    ]
+  },
+  "8ad938bbb2dacf35": {
+    "title": "GitHub Noodlesが招待制の技術プレビューを開始",
+    "summary": "人とコーディングエージェントが共同作業するワークスペース「noodle」が技術プレビューとして登場。メモ、HTMLプロトタイプ、ホワイトボード、決定事項、チェックリストをリポジトリの隣で管理し、チェックリストはGitHub Issueにできる。",
+    "why": "計画や意思決定の経緯をエージェントと共有したいチームは、ウェイトリストへの参加や組織での申請を検討できる。",
+    "points": [
+      "決定事項に担当者・期限・理由を記録できる",
+      "ブラウザではCopilot、ローカルではMCPサーバー付きのNoodlesプラグインでエージェントを連携",
+      "利用は招待制で、ウェイトリスト参加は承認を保証しない",
+      "Copilot機能はGitHub AI Creditsを消費し、別途Copilotプランが必要な場合がある"
+    ]
+  },
+  "a6d52623019df53f": {
+    "title": "VS Code 1.151のクラウドセッションでコンピューター操作が可能に",
+    "summary": "VS Code 1.151のプレビューで、Copilotがクラウドセッション内でデスクトップアプリとブラウザを操作できるようになった。クラウドのサンドボックス内でアプリの実行、テスト、デバッグを行い、手元のPCのアプリやファイルには触れない。",
+    "why": "手元で環境構築せずに、エージェントによるアプリの動作確認を任せたい開発者が対象になる。",
+    "points": [
+      "Agentsウィンドウの「Desktop」を開くと操作の様子を確認できる",
+      "例: TODOアプリを開き、タスクを追加して完了にする",
+      "操作はクラウドサンドボックス内に限定される"
+    ]
+  },
+  "bf6b1659f65c7861": {
+    "title": "Copilotのクラウドセッションでコンピューター操作が利用可能に",
+    "summary": "Copilotがクラウドのサンドボックス内でデスクトップアプリを直接操作し、プリインストールのブラウザを使えるようになった。アプリの実行、テスト、デバッグを手元の環境構築なしで行え、動作のスクリーンショットや動画も共有される。",
+    "why": "変更後の見た目や挙動を、エージェントが残す画像や動画で確認したいレビュー担当者に役立つ。",
+    "points": [
+      "対象はGitHub Copilot app、Visual Studio Code、github.com、GitHub Mobile",
+      "クラウドセッションに対応するCopilotの画面で利用可能",
+      "スクリーンショットと動画でやり取りを後から確認できる"
+    ]
+  },
+  "77c3c283318ab9d4": {
+    "title": "GitHub Enterprise Cloudのデータ所在地にインドとブラジルが追加",
+    "summary": "データレジデンシー対応のGitHub Enterprise Cloudが、ブラジルとインドで一般提供となった。コードとリポジトリデータの保存先として、既存のEU、米国、オーストラリア、日本に加えて選べる。一部データはリージョン外で処理される場合がある。",
+    "why": "データの保管場所に要件がある企業は、インドやブラジルでの利用開始を営業窓口に相談できる。",
+    "points": [
+      "利用開始はGitHubの営業チームへの問い合わせから",
+      "GitHub Codespacesのブラジル対応は近日対応予定",
+      "インドとブラジルでのCopilotのリージョン内処理は未対応"
+    ]
+  },
+  "ceff02a730a65534": {
+    "title": "GitHub Enterprise Server 3.23が一般提供に",
+    "summary": "GitHub Enterprise Server 3.23が利用可能になった。ProjectsのビューでOR、AND、括弧を組み合わせたフィルターが使え、GHES上のAI秘密情報検出（パブリックプレビュー）はGPU不要で閉域環境でも動く。Dependabotは新バージョンを3日待ってからPRを作成する。",
+    "why": "GHESを運用する管理者は、アップグレード時にこれらの新機能と既定の挙動変更を把握しておく必要がある。",
+    "points": [
+      "例: (status:Done OR status:Todo) is:issue のようにフィルターを記述",
+      "AI秘密情報検出はSecret Protection利用時、アプライアンスのCPUで動作",
+      "悪意あるパッケージ検出がPyPI、Maven、RubyGems、NuGet、Go、Rust、Composerにも拡大",
+      "Dependabotのバージョン更新PRは公開後3日待機、セキュリティ更新は即時"
+    ]
+  },
+  "02fd53cd50909177": {
+    "title": "Agent Mergeがレビュー指摘やコードスキャン警告の自動修正に対応",
+    "summary": "クラウド版Agent Mergeが、Copilotコードレビューや人のレビュー、GitHub Advanced Securityのコードスキャン警告にも自動で対応するようになった。PRポリシーにより、リポジトリや組織単位でPRごとの有効化も不要にできる。",
+    "why": "PRのマージ待ちを減らしたい開発者や管理者は、対応させる範囲を選んで有効化できる。",
+    "points": [
+      "従来のActions失敗とマージ競合の修正に加え、レビューとコードスキャン警告を処理",
+      "マージボックスの「Watch and fix」から試し、ユーザー設定で全PRに有効化も可能",
+      "利用料金はPRを開いたユーザーに課金され、Copilotライセンスのないユーザーやボットは自動対象外",
+      "全有料Copilotプランで利用可能"
+    ]
+  },
+  "e1430ad15c8a9c93": {
+    "title": "Copilot FusionはTerminal-Bench 4.1で試算エネルギー消費41%減",
+    "summary": "Microsoft AI for Good Labとの分析で、Copilot Fusion Maxは次点のOpus 5.5 Max（Claude Code）より1回あたりの試算エネルギーが41%少なく、コストは58%低かった。330回の試行中235回（71.2%）で成功した。",
+    "why": "コーディングエージェントのコストやエネルギー効率を比較検討する際の、公開された測定結果として参考になる。",
+    "points": [
+      "Terminal-Bench 4.1の66タスクを各5回、計330回で評価",
+      "Fusion Maxは1回あたり平均6.02ドル、試算471Wh",
+      "次点は成功217回（65.8%）、14.30ドル、試算800Wh",
+      "エネルギーはトークン使用量からの試算で、実測ではない"
+    ]
+  },
+  "02f8a2c0a3452ab0": {
+    "title": "Copilotコードレビューの5機能が一般提供に、Adaptiveは30%割引",
+    "summary": "Copilotコードレビューの Adaptive、Max、Secret Protection AI Scan、依存関係の脆弱性、ライセンス準拠が一般提供となった。Adaptiveでの自動レビューは12月31日まで30%割引になり、2027年1月14日に既定の強度がBalancedからAdaptiveへ変わる。",
+    "why": "管理者は、既定強度の変更とAI credits消費の増加に備え、必要なら強度設定を見直したい。",
+    "points": [
+      "割引は12月15日から31日23:59（太平洋時間）までに実行されるAdaptiveの自動レビューが対象",
+      "Balancedを維持するには設定で強度としてBalancedを選ぶ",
+      "Secret Protection AI Scan、依存関係の脆弱性、ライセンス準拠は既定でオフ",
+      "プレビュー時の設定は、プレビュー機能を無効にした組織でも適用される"
+    ]
+  },
+  "2c869848a53dcf22": {
+    "title": "Copilot Automationsにコピー、リンク共有、artifacts対応が追加",
+    "summary": "Copilot Automationsを、書き込み権限のある別リポジトリへコピーしたり、リンクで共有したりできるようになった。IssueやPRのartifactsの読み書きと、Change branchツールによるブランチ切り替えにも対応した。",
+    "why": "チームで作ったautomationを複数リポジトリで使い回したい人や、PRの検証結果を自動で添付したい人に向く。",
+    "points": [
+      "共有リンクは作成時点のスナップショットで、変更後は新しいリンクが必要",
+      "追加ツール: Read/Write issue artifacts、Read/Write PR artifacts、Change branch",
+      "プライベートおよびinternalリポジトリの全有料Copilotプランで利用可能"
+    ]
+  },
+  "628fd5e50f67be4d": {
+    "title": "Kimi K3.1 ProがGitHub Copilotで一般提供に",
+    "summary": "Moonshot AIのオープンウェイトモデルKimi K3.1 Proが、Copilotで一般提供となった。Fireworks AIでホストされ、使用量はGitHub AI Creditsで計上される。Copilot BusinessとEnterpriseでは既定でオフ。",
+    "why": "BusinessやEnterpriseの管理者は、組織のセキュリティ要件を確認したうえでポリシーから有効化する必要がある。",
+    "points": [
+      "対象はPro、Pro+、Max、Business、Enterpriseの使用量ベース課金プラン",
+      "プレミアムリクエスト方式の年額契約には含まれない",
+      "選択可能: VS Code、Visual Studio、Copilot CLI、cloud agent、JetBrains、Xcode、Eclipseなど",
+      "順次展開のため、表示されない場合は後日再確認"
+    ]
   }
 }
