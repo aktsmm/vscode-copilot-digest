@@ -1,0 +1,92 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "bf6b1659f65c7861",
+  "title": {
+    "ja": "Copilot のクラウド セッションで、コンピューター使用に対応",
+    "subtitleJa": "クラウド サンドボックスでアプリを実行・テスト・デバッグし、画面や動画で確認できる",
+    "original": "GitHub Copilot now supports computer use in cloud sessions"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot のクラウド セッションで、自分のマシンに環境を作らずアプリを動かして確認したい開発者",
+    "change": "Copilot がクラウドのサンドボックス上で、デスクトップ アプリとブラウザーを操作できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "クラウド セッションでは既定で有効。企業で無効にしている場合は使えない"
+  },
+  "panels": [
+    {
+      "id": "where-and-how",
+      "heading": "使える場所と動作",
+      "priority": "core",
+      "items": [
+        "対応: Copilot アプリ、Visual Studio Code、github.com、GitHub Mobile のクラウド セッション",
+        "サンドボックスは GitHub がホストする分離された Linux 環境で、デスクトップとブラウザーを備える",
+        "アプリの実行・テスト・デバッグを、手元に環境を作らずに依頼できる",
+        "操作のスクリーンショットや動画を共有でき、変更の見た目と動作を確認できる"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "クラウド セッションでは既定で有効。ローカル セッションでは既定で無効",
+        "操作の対象はサンドボックス内のみで、自分のコンピューター上のアプリやファイルは対象外",
+        "企業が無効にしている場合は、クラウド セッションでも使えない",
+        "ドキュメントでは、コンピューター使用は公開プレビューで変更される場合があるとされている"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "誤ったコントロールの選択や入力位置の誤りが起こりうるため、結果を確認する",
+        "Copilot アプリでは、サンドボックスのデスクトップを見ながら操作を引き継げる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "コンピューター使用", "type": "feature", "oneLine": "Copilot がデスクトップ アプリを読み取り、クリックや入力で操作する機能。" },
+    { "term": "クラウド サンドボックス", "type": "term", "oneLine": "GitHub がホストする、デスクトップとブラウザーを備えた分離 Linux 環境。" }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Copilot now supports computer use in cloud sessions - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+    },
+    "documents": [
+      {
+        "title": "About computer use in GitHub Copilot - GitHub Docs",
+        "url": "https://docs.github.com/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+    "https://docs.github.com/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/computer-use"
+  ],
+  "qa": [
+    {
+      "q": "どの画面から使えますか？",
+      "a": "クラウド セッションに対応する Copilot アプリ、Visual Studio Code、github.com、GitHub Mobile で使えます。"
+    },
+    {
+      "q": "自分のマシンのアプリも操作されますか？",
+      "a": "いいえ。クラウド セッションでは GitHub のクラウド サンドボックス内のアプリだけを操作し、手元のアプリやファイルには触れません。"
+    },
+    {
+      "q": "有効にする設定は必要ですか？",
+      "a": "クラウド セッションでは既定で有効です。ただし企業で無効にしている場合は、クラウド セッションでも使えません。"
+    },
+    {
+      "q": "操作の内容はどう確認できますか？",
+      "a": "Copilot が操作のスクリーンショットや動画を共有します。Copilot アプリではサンドボックスのデスクトップを見ながら、操作を引き継ぐこともできます。"
+    }
+  ]
+}
