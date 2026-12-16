@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16T01:24:36.622Z",
+  "latestRun": {
+    "generatedAt": "2026-12-16T01:24:36.622Z",
+    "newEventsCount": 24,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "github-changelog:https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "github-changelog:https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "github-changelog:https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+      "github-changelog:https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "github-changelog:https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+      "github-changelog:https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
+      "github-copilot-blog:https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "vscode-feed:https://code.visualstudio.com/updates/v1_151",
+      "vscode-updates:d0561494abc28a8f228b39c638b64fc234bc63235ca67587c88484c8459b8fd7",
+      "copilot-whats-new:65fce5fd1b1ea772c6dee55692de0bf75e37c0ca5d57389d584e56cf5e71d78c",
+      "docs-github-copilot-howtos:f1b46da106a53812a543971e2106a101dff4e5b2acc7b34c9998d1667986c366",
+      "vscode-release-notes-1-151:section:28593f01828bfe5781ffa6908ba1cf52de72dc80e6b1b7d44aa424cf0f27692a",
+      "vscode-release-notes-1-151:section:f76c9b58c78634702f66853f747330c76f14610d9823c5646123be8c01570c12"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:65fce5fd1b1ea772c6dee55692de0bf75e37c0ca5d57389d584e56cf5e71d78c",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-16T01:24:34.792Z",
+      "publishedAt": "2026-12-16T01:24:34.788Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 19 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 19,
+        "headings": [],
+        "additions": [
+          "DEC.15RetiredGitHub Copilot models deprecated on December 14, 2026Copilot",
+          "Copilot",
+          "DEC.15ImprovementKimi K3.1 Pro is now available in GitHub CopilotCopilot",
+          "DEC.15ReleaseGitHub Enterprise Cloud with data residency in India and Brazil is generally availableEnterprise Management Tools",
+          "Enterprise Management Tools",
+          "DEC.15ReleaseGitHub Enterprise Server 3.23 is now generally availableEnterprise Management Tools",
+          "DEC.15ReleaseGitHub Copilot now supports computer use in cloud sessionsCopilot",
+          "DEC.15ReleasePull request artifacts are now in public previewCollaboration Tools",
+          "Collaboration Tools",
+          "DEC.15ImprovementAgent Merge in the cloud adds review fixes and easier rolloutCopilot",
+          "DEC.15ImprovementCopilot Automations: easier sharing and new toolsCopilot",
+          "DEC.15ImprovementCopilot code review: Max, Adaptive, security scans generally available, new 30% off discount×CopilotApplication SecuritySupply Chain Security… +2",
+          "×",
+          "Application Security",
+          "Supply Chain Security",
+          "… +2"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.092Z",
+      "publishedAt": "2026-12-15T21:59:30.000Z",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…\nThe post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T21:59:30.000Z",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku…\nThe post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.092Z",
+      "publishedAt": "2026-12-15T21:31:11.000Z",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.\nThe post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T21:31:11.000Z",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.\nThe post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T21:10:27.000Z",
+      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+      "summary": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository…\nThe post GitHub Enterprise Cloud with data residency in India and Brazil is generally available appeared first on The G...",
+      "categories": [
+        "Release",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T20:55:08.000Z",
+      "title": "GitHub Enterprise Server 3.23 is now generally available",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/",
+      "summary": "GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. Here are a few highlights in the 3.23 release:\nThe post GitHub Enterprise Server 3.23 is now generally available appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
+    {
+      "eventId": "vscode-feed:https://code.visualstudio.com/updates/v1_151",
+      "sourceId": "vscode-feed",
+      "sourceName": "VS Code Feed",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.179Z",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Learn what's new in Visual Studio Code 1.151\n Read the full article",
+      "categories": [
+        "release"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.148Z",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1.\nThe post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "sustainability"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.092Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nThe post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.092Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nThe post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.092Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nThe post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.092Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "summary": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…\nThe post Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount appeared first o...",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Application Security",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.092Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "GitHub Noodles is in technical preview",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+      "summary": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nThe post GitHub Noodles is in technical preview appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Collaboration Tools",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine.\nThe post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "Pull request artifacts are now in public preview",
+      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n…\nThe post Pull request artifacts are now in public preview appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Collaboration Tools"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
+      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+      "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and…\nThe post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches.\nThe post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
+      "summary": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut…\nThe post Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount appeared first o...",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Application Security",
+        "Supply Chain Security"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T01:24:34.118Z",
+      "publishedAt": "2026-12-15T15:42:40.000Z",
+      "title": "GitHub Noodles is in technical preview",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
+      "summary": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together.\nThe post GitHub Noodles is in technical preview appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Collaboration Tools",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "vscode-updates:d0561494abc28a8f228b39c638b64fc234bc63235ca67587c88484c8459b8fd7",
+      "sourceId": "vscode-updates",
+      "sourceName": "VS Code Updates",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-16T01:24:34.385Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "VS Code Updates changed",
+      "url": "https://code.visualstudio.com/updates/",
+      "summary": "Detected 7 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 7,
+        "headings": [
+          "Computer use in cloud sessions (Preview)",
+          "Forward ports from cloud sessions (Preview)"
+        ],
+        "additions": [
+          "H3: Computer use in cloud sessions (Preview)",
+          "Copilot can now interact with desktop applications and a browser in cloud sessions. It can run, test, and debug your app inside the cloud sandbox without accessing applications or files on your computer.",
+          "Open Desktop in the Agents window to follow along. For example, ask Copilot to open a to-do app, add a task, and mark it complete.",
+          "H3: Forward ports from cloud sessions (Preview)",
+          "You can now try a web app or API running in a cloud session without checking out the code locally or deploying it to a staging environment.",
+          "Ask Copilot to start your app and forward its port, or forward it yourself. In the Ports panel in the Agents window or the Agent Ports panel in the editor, select Forward a Port and enter the port number.",
+          "Select Open in Browser to try your app. You can also copy the forwarded address or stop forwarding the port from the panel. The address is private and only accessible to you when you're signed in with your GitHub account."
+        ]
+      },
+      "headings": [
+        "Visual Studio Code 1.151",
+        "Downloads for 1.151.0",
+        "Release highlights",
+        "Agent sessions",
+        "GitHub Environments are generally available",
+        "Automations on GitHub environments (Preview)",
+        "Run scheduled automations with no connected clients (Preview)",
+        "Mark all quick chats as done",
+        "Computer use in cloud sessions (Preview)",
+        "Forward ports from cloud sessions (Preview)",
+        "Agents",
+        "Run Dev Containers with Apple container (Experimental)"
+      ],
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:28593f01828bfe5781ffa6908ba1cf52de72dc80e6b1b7d44aa424cf0f27692a",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-16T01:24:36.405Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Computer use in cloud sessions (Preview)",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "Copilot can now interact with desktop applications and a browser in cloud sessions. It can run, test, and debug your app inside the cloud sandbox without accessing applications or files on your computer. Open Desktop in the Agents window to follow along. For example, ask Copilot to open a to-do app, add a task, and mark it complete.",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Computer use in cloud sessions (Preview)",
+      "score": 4
+    },
+    {
+      "eventId": "vscode-release-notes-1-151:section:f76c9b58c78634702f66853f747330c76f14610d9823c5646123be8c01570c12",
+      "sourceId": "vscode-release-notes-1-151",
+      "sourceName": "VS Code Release Notes 1.151",
+      "kind": "vscode_release_note_section",
+      "detectedAt": "2026-12-16T01:24:36.405Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "Visual Studio Code 1.151: Forward ports from cloud sessions (Preview)",
+      "url": "https://code.visualstudio.com/updates/v1_151",
+      "summary": "You can now try a web app or API running in a cloud session without checking out the code locally or deploying it to a staging environment. Ask Copilot to start your app and forward its port, or forward it yourself. In the Ports panel in the Agents window or the Agent Ports panel in the editor, select Forward a Port and enter the port number. Select Open in Browser to try your app. You can also copy the forwarded ad...",
+      "categories": [
+        "release",
+        "section",
+        "Agent sessions"
+      ],
+      "sectionHeading": "Agent sessions",
+      "sectionTitle": "Forward ports from cloud sessions (Preview)",
+      "score": 4
+    },
+    {
+      "eventId": "docs-github-copilot-howtos:f1b46da106a53812a543971e2106a101dff4e5b2acc7b34c9998d1667986c366",
+      "sourceId": "docs-github-copilot-howtos",
+      "sourceName": "GitHub Docs / Copilot how-tos",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-16T01:24:35.351Z",
+      "publishedAt": "2026-12-16T01:24:35.351Z",
+      "title": "GitHub Docs / Copilot how-tos changed",
+      "url": "https://docs.github.com/en/copilot/how-tos",
+      "summary": "Detected 3 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 3,
+        "headings": [],
+        "additions": [
+          "Inspecting and testing Copilot's work in a cloud sandbox",
+          "Requesting an agentic code review in the GitHub Copilot app",
+          "Scan for secrets in an on-demand security review"
+        ]
+      },
+      "headings": [
+        "How-tos for GitHub Copilot"
+      ],
+      "score": 2
+    }
+  ],
+  "errors": []
+}
