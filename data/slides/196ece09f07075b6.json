@@ -1,0 +1,80 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "196ece09f07075b6",
+  "title": {
+    "ja": "シークレットスキャン、DatadogとSiemensの検出対象を追加",
+    "subtitleJa": "Datadog v2アプリケーションキーとSiemensコードトークンを検出してアラート通知",
+    "original": "Secret scanning adds detectors for Datadog and Siemens"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "リポジトリでシークレットスキャンを利用する開発者とセキュリティ管理者",
+    "change": "Datadog v2アプリケーションキーとSiemensコードトークンがリポジトリ内で見つかると、アラートが通知される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "no",
+    "summary": "追加の操作は不要。新しい検出対象のアラートが出た場合は内容を確認する"
+  },
+  "panels": [
+    {
+      "id": "detectors",
+      "heading": "追加された検出対象",
+      "priority": "core",
+      "items": [
+        "Datadog：シークレットタイプ datadog_app_key（v2アプリケーションキー）",
+        "Siemens：シークレットタイプ siemens_code_token（コードトークン）"
+      ]
+    },
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "パブリックリポジトリでは無料で利用可能",
+        "組織所有のプライベート／インターナルリポジトリはGitHub Secret Protectionで利用可能"
+      ]
+    },
+    {
+      "id": "alerts",
+      "heading": "アラートの種類",
+      "priority": "detail",
+      "items": [
+        "パートナーアラート：パブリックリポジトリで見つかった場合に発行元へ通知",
+        "ユーザーアラート：自分のリポジトリで見つかった場合に利用者へ通知"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "パートナーアラート",
+      "type": "term",
+      "oneLine": "パートナープログラムを通じ、パブリックリポジトリで見つかったシークレットを発行元に知らせる通知"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Secret scanning adds detectors for Datadog and Siemens - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/"
+    }
+  },
+  "qa": [
+    {
+      "q": "どのシークレットが新しく検出されますか？",
+      "a": "Datadog v2アプリケーションキー（datadog_app_key）とSiemensコードトークン（siemens_code_token）です。"
+    },
+    {
+      "q": "どのリポジトリで使えますか？",
+      "a": "パブリックリポジトリでは無料です。組織所有のプライベートおよびインターナルリポジトリでは、GitHub Secret Protectionで利用できます。"
+    },
+    {
+      "q": "パートナーアラートとユーザーアラートの違いは？",
+      "a": "パートナーアラートは、パブリックリポジトリで見つかったシークレットを発行元に知らせます。ユーザーアラートは、自分のリポジトリでシークレットが見つかったときに利用者へ知らせます。"
+    }
+  ],
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/"
+  ]
+}
