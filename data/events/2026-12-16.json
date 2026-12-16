@@ -1,39 +1,113 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T01:24:36.622Z",
+  "generatedAt": "2026-12-16T06:44:04.230Z",
   "latestRun": {
-    "generatedAt": "2026-12-16T01:24:36.622Z",
-    "newEventsCount": 24,
+    "generatedAt": "2026-12-16T06:44:04.230Z",
+    "newEventsCount": 4,
     "newEventIds": [
-      "github-changelog:https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "github-changelog:https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
-      "github-changelog:https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "github-changelog:https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-      "github-changelog:https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
-      "github-changelog:https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-      "github-changelog:https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-github-noodles-in-technical-preview",
-      "github-copilot-blog:https://github.blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-      "vscode-feed:https://code.visualstudio.com/updates/v1_151",
-      "vscode-updates:d0561494abc28a8f228b39c638b64fc234bc63235ca67587c88484c8459b8fd7",
-      "copilot-whats-new:65fce5fd1b1ea772c6dee55692de0bf75e37c0ca5d57389d584e56cf5e71d78c",
-      "docs-github-copilot-howtos:f1b46da106a53812a543971e2106a101dff4e5b2acc7b34c9998d1667986c366",
-      "vscode-release-notes-1-151:section:28593f01828bfe5781ffa6908ba1cf52de72dc80e6b1b7d44aa424cf0f27692a",
-      "vscode-release-notes-1-151:section:f76c9b58c78634702f66853f747330c76f14610d9823c5646123be8c01570c12"
+      "github-changelog:https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "copilot-whats-new:001ff22c8edd2fee4dcd0b724ea9e59041e9dbe8a133c901aeb0572e24840d23"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:001ff22c8edd2fee4dcd0b724ea9e59041e9dbe8a133c901aeb0572e24840d23",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-16T06:44:01.530Z",
+      "publishedAt": "2026-12-16T06:44:01.527Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 6 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 6,
+        "headings": [],
+        "additions": [
+          "DEC.16ImprovementSecret scanning adds detectors for Datadog and SiemensApplication Security",
+          "Application Security",
+          "DEC.16ReleaseOn-demand secret scanning expands to VS Code Chat×CopilotApplication Security… +1",
+          "×",
+          "Copilot",
+          "… +1"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T06:44:00.695Z",
+      "publishedAt": "2026-12-16T02:20:04.000Z",
+      "title": "Secret scanning adds detectors for Datadog and Siemens",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+      "summary": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories.\nThe post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T06:44:00.661Z",
+      "publishedAt": "2026-12-16T02:12:13.000Z",
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…\nThe post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T06:44:00.695Z",
+      "publishedAt": "2026-12-16T02:12:13.000Z",
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in…\nThe post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
     {
       "eventId": "copilot-whats-new:65fce5fd1b1ea772c6dee55692de0bf75e37c0ca5d57389d584e56cf5e71d78c",
       "sourceId": "copilot-whats-new",
