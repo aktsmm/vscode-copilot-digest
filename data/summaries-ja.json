@@ -5629,5 +5629,26 @@
       "組織所有のプライベート／内部リポジトリは GitHub Secret Protection が必要",
       "公開リポジトリで見つかった場合は発行元にも通知される"
     ]
+  },
+  "4227f905ace00767": {
+    "title": "GHESのメーター制ライセンスをREST APIで取得可能に",
+    "summary": "GitHub Enterpriseのオーナーが、最新のメーター制GitHub Enterprise Serverライセンスを REST API でダウンロードできるようになった。Webサイトを開いたりライセンス参照を指定したりせず、取得を自動化できる。",
+    "why": "GHESのライセンス更新を自動化したい企業の管理者は、このAPIの利用を検討するとよい。",
+    "points": [
+      "github.com と ghe.com で利用できる",
+      "利用可能: Enterpriseオーナー、課金マネージャー、billing-read/write権限を付与したユーザー",
+      "既存のライセンスファイルを取得するだけで、新規作成や更新は行わない"
+    ]
+  },
+  "dd31dade8a2b66d0": {
+    "title": "AI Scanを週次で自動実行、リポジトリ設定とAPIで有効化",
+    "summary": "AI Scan for repositories を、デフォルトブランチに対して毎週自動実行できるようになった(パブリックプレビュー)。リポジトリ設定またはREST APIで有効化でき、手動で起動しなくてもスキャンを継続できる。",
+    "why": "定期的な脆弱性スキャンを自動化したいGitHub Team/Enterprise Cloudの管理者向けの更新。",
+    "points": [
+      "対象は GitHub Team と Enterprise Cloud。GHESは非対応",
+      "REST APIでは scheduled_repository_scan を enabled/disabled に設定",
+      "週次スキャンは週内で分散され、初回は即時に走らない場合がある",
+      "スキャンごとにCode Security AIクレジットとActionsの分を消費"
+    ]
   }
 }
