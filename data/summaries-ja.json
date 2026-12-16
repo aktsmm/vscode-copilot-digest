@@ -5607,5 +5607,27 @@
       "選択可能: VS Code、Visual Studio、Copilot CLI、cloud agent、JetBrains、Xcode、Eclipseなど",
       "順次展開のため、表示されない場合は後日再確認"
     ]
+  },
+  "b4d984e4568a0dca": {
+    "title": "VS Code Chatの/security-reviewでシークレット検出が試せる",
+    "summary": "オンデマンドのシークレットスキャンが、VS Code Chat の Copilot harness セッションにも対応した。VS Code 1.149 のパブリックプレビューで /security-review が専用モデルを使い、パスワードのような形式が不定の認証情報も検出する。2027年1月29日まではオプトインで、以降は既定で実行される。",
+    "why": "VS Code で /security-review を使う開発者は、設定を有効にして試し、1月29日以降の既定実行と AI Credits 消費に備える。",
+    "points": [
+      "設定 chat.copilot.securityReview.secretDetection.enabled を有効にして /security-review を実行",
+      "新規セッションと再開セッションに適用され、組織でプレビュー機能の許可が必要",
+      "2027年1月29日から Copilot CLI・Copilot アプリ・VS Code Chat などで既定実行",
+      "1回あたり約2〜10 AI Credits（約0.02〜0.10ドル）の目安で、対象はレビュー対象の変更のみ"
+    ]
+  },
+  "196ece09f07075b6": {
+    "title": "シークレットスキャンにDatadogとSiemensの検出が追加",
+    "summary": "シークレットスキャンが、Datadog v2 のアプリケーションキーと Siemens のコードトークンを検出してアラートを出すようになった。シークレットタイプは datadog_app_key と siemens_code_token。パートナーアラートは発行元に、ユーザーアラートはリポジトリの所有者に通知される。",
+    "why": "Datadog や Siemens の認証情報を扱うリポジトリの管理者は、新しいアラートが出た際に失効と再発行を行う。",
+    "points": [
+      "追加された種別は datadog_app_key と siemens_code_token",
+      "パブリックリポジトリでは無料で利用できる",
+      "組織所有のプライベート／内部リポジトリは GitHub Secret Protection が必要",
+      "公開リポジトリで見つかった場合は発行元にも通知される"
+    ]
   }
 }
