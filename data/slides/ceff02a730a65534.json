@@ -1,0 +1,89 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ceff02a730a65534",
+  "title": {
+    "ja": "GitHub Enterprise Server 3.23、一般提供開始",
+    "subtitleJa": "Projectsの複合フィルター、オフラインのAIシークレット検出、Dependabotの3日クールダウンなどを追加",
+    "original": "GitHub Enterprise Server 3.23 is now generally available"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "GitHub Enterprise Server 3.23 is now generally available",
+  "audience": {
+    "who": "GitHub Enterprise Serverの管理者と、GHESを利用する開発者",
+    "change": "GHES 3.23で、Projectsのフィルター、シークレット検出、Dependabot、Actionsキャッシュ保護などが拡充される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "アップグレードを検討する。OAuthアプリのトークン期限を必須にする前に全クライアントをリフレッシュトークン対応にする"
+  },
+  "panels": [
+    {
+      "id": "highlights",
+      "heading": "主な追加機能",
+      "priority": "core",
+      "items": [
+        "Projectsのビューで論理OR、明示的なAND、括弧によるグループ化が可能。例: (status:Done OR status:Todo) is:issue",
+        "Secret Protection利用時、GPU・外部LLM・外部接続なしでAIによるシークレット検出が可能（パブリックプレビュー）",
+        "Advisory Databaseで、npmに加えPyPI・Maven・RubyGems・NuGet・Go・Rust・Composerの悪意あるパッケージを特定",
+        "GHESクラスターで、Redisプライマリを専用ノードへ移動可能"
+      ]
+    },
+    {
+      "id": "security",
+      "heading": "セキュリティ強化",
+      "priority": "core",
+      "items": [
+        "Dependabotは既定で、公開から3日以上経過したバージョンのバージョン更新PRを作成。セキュリティ更新PRはすぐに作成",
+        "Actionsでpull_request_target・issue_comment・フォークPRのworkflow_runなどは、既定ブランチ実行時にキャッシュが読み取り専用",
+        "信頼できるワークフローは読み書きの両方が可能"
+      ]
+    },
+    {
+      "id": "notes",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "OAuthアプリのトークン期限（8時間）は既存アプリではオプトインで、パブリックプレビュー",
+        "必須化の前に、全クライアントでリフレッシュトークンの要求・保存・利用に対応させる"
+      ]
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Enterprise Server 3.23 is now generally available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-github-enterprise-server-3-23-ga/"
+  ],
+  "glossary": [
+    {
+      "term": "GHES",
+      "type": "product",
+      "oneLine": "GitHub Enterprise Server。自社環境で運用するGitHubのアプライアンス"
+    }
+  ],
+  "qa": [
+    {
+      "q": "AIシークレット検出を使うのに必要なものは？",
+      "a": "GitHub Secret Protectionを利用していることが条件です。GPU、ホスト型LLM、外部接続は不要で、アプライアンスのCPU上でモデルが動作します。パブリックプレビューで、変更される可能性があります。"
+    },
+    {
+      "q": "Dependabotの挙動はどう変わる？",
+      "a": "既定では、パッケージのバージョンがレジストリで3日以上公開されてからバージョン更新PRを作成します。セキュリティ更新PRはすぐに作成されます。"
+    },
+    {
+      "q": "OAuthアプリのトークン期限は必須になる？",
+      "a": "既存アプリではオプトインで、新規アプリでは既定です。アクセストークンは8時間で失効します。必須にする前に全クライアントをリフレッシュトークン対応にしてください。パブリックプレビューです。"
+    },
+    {
+      "q": "Actionsのキャッシュ保護で何が変わる？",
+      "a": "信頼できないイベントで起動し既定ブランチから実行されるワークフローは、キャッシュの復元のみ可能で保存はできません。信頼できるワークフローは読み書き可能です。"
+    }
+  ]
+}
