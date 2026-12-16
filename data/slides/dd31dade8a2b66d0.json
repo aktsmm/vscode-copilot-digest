@@ -1,0 +1,99 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "dd31dade8a2b66d0",
+  "title": {
+    "ja": "AI Scan for repositories に週次スケジュール実行",
+    "subtitleJa": "デフォルトブランチを毎週自動で AI スキャン。リポジトリ設定または REST API で有効化",
+    "original": "Weekly scheduled AI scans for repositories"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Platform",
+  "status": "preview",
+  "statusEvidence": "Weekly scheduled AI Scan for repositories is in public preview for GitHub Team and GitHub Enterprise Cloud.",
+  "audience": {
+    "who": "AI Scan for repositories を有効にしているリポジトリの管理者・セキュリティマネージャー",
+    "change": "手動で開始しなくても、デフォルトブランチのスキャンを毎週自動実行できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "週次スキャンが必要なリポジトリで、設定または REST API からスケジュールを有効にする"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub Team と GitHub Enterprise Cloud でパブリックプレビュー",
+        "GitHub Enterprise Server では利用不可",
+        "AI Scan for repositories の有効化後に、管理者とセキュリティマネージャーが設定できる"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "リポジトリ設定で週次スケジュールをオンにする",
+        "REST API では scheduled_repository_scan を enabled / disabled に設定",
+        "初回スキャンは週内に分散され、すぐには実行されない。以降は同じ曜日・時刻に実行",
+        "早く結果が必要なら、アラート一覧から単一リポジトリ、または組織一覧で最大 20 件を手動実行"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "スケジュール実行でも手動実行でも、Code Security AI credits と GitHub-hosted runner の Actions 分を消費",
+        "手動スキャンの実行中に週次の時刻が来ると、その週次スキャンはスキップされる"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "AI Scan for repositories",
+      "type": "feature",
+      "oneLine": "デフォルトブランチのセキュリティ脆弱性を AI で検出し、コードスキャンのアラートに追加する機能"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか。",
+      "a": "GitHub Team と GitHub Enterprise Cloud でパブリックプレビューです。GitHub Enterprise Server では利用できません。"
+    },
+    {
+      "q": "誰が週次スケジュールを有効にできますか。",
+      "a": "AI Scan for repositories を有効にした後、リポジトリ管理者とセキュリティマネージャーがリポジトリ設定でオンにできます。週次スキャンは既定ではオフです。"
+    },
+    {
+      "q": "API で設定できますか。",
+      "a": "リポジトリ単位の AI Scan REST API で、AI Scan の有効化を更新する際に scheduled_repository_scan を enabled または disabled に設定します。"
+    },
+    {
+      "q": "手動スキャンとの関係は。",
+      "a": "手動スキャンは週次スケジュールを変更しません。手動スキャンの実行中に週次スキャンの時刻が来た場合、その週次スキャンはスキップされます。"
+    },
+    {
+      "q": "費用はかかりますか。",
+      "a": "スケジュール実行でも手動実行でも、Code Security AI credits と GitHub-hosted runner 上の GitHub Actions 分を消費します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Weekly scheduled AI scans for repositories - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/"
+    },
+    "documents": [
+      {
+        "title": "AI Scan for a repository's backlog - GitHub Docs",
+        "url": "https://docs.github.com/code-security/concepts/code-scanning/ai-scan-for-repositories"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+    "https://docs.github.com/code-security/concepts/code-scanning/ai-scan-for-repositories"
+  ]
+}
