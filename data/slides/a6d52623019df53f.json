@@ -1,0 +1,94 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "a6d52623019df53f",
+  "title": {
+    "ja": "VS Code 1.151: クラウドセッションでの Computer use",
+    "subtitleJa": "クラウドサンドボックス内でデスクトップアプリとブラウザーを Copilot が操作し、アプリを実行・テスト・デバッグ",
+    "original": "Computer use in cloud sessions (Preview)"
+  },
+  "date": "2026-12-16",
+  "topic": "VS Code",
+  "status": "preview",
+  "statusEvidence": "## Computer use in cloud sessions (Preview)",
+  "audience": {
+    "who": "VS Code のクラウドセッションでエージェントにアプリを動かして検証させたい開発者",
+    "change": "Copilot がクラウドサンドボックス内でデスクトップアプリとブラウザーを操作し、自分の PC に触れずにアプリを実行・テスト・デバッグできる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Agents ウィンドウで Desktop を開き、Copilot の操作を確認する。表示されない場合は設定を有効にする"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Agents ウィンドウのセッションアクティビティバーで Desktop を選び、操作の様子を確認する",
+        "エディターウィンドウでは、アクティブなクラウドセッションのチャット入力欄上の Desktop ボタンを使う",
+        "Desktop タブは閲覧専用で開く。対応環境では Interact with Desktop で入力も送れる"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "Desktop ビューアーはデスクトップ版 VS Code が必要で、ブラウザー版では使えない",
+        "デスクトッププレビューに対応したクラウド環境が必要",
+        "出ない場合は `sessions.sessionDesktop.enabled` と `chat.agentHost.cloudSandbox.portForwarding.enabled` を有効化"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "操作はクラウドサンドボックス内で完結し、手元のアプリやファイルにはアクセスしない",
+        "`chat.agentHost.computerUse.enabled` はローカルの computer use 用で、この機能には不要"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Computer use",
+      "type": "feature",
+      "oneLine": "Copilot がデスクトップアプリやブラウザーを操作して、アプリの実行・テスト・デバッグを行う機能"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Computer use は自分の PC のアプリやファイルを操作しますか。",
+      "a": "いいえ。クラウドセッションでは、操作はクラウドサンドボックス内で行われ、手元のアプリやファイルにはアクセスしません。"
+    },
+    {
+      "q": "Desktop はどこから開きますか。",
+      "a": "Agents ウィンドウではセッションアクティビティバーの Desktop を選びます。エディターウィンドウでは、アクティブなクラウドセッションのチャット入力欄の上にある Desktop ボタンを使います。"
+    },
+    {
+      "q": "Desktop が表示されないときはどうしますか。",
+      "a": "デスクトップ版 VS Code を使っていることを確認し、sessions.sessionDesktop.enabled と chat.agentHost.cloudSandbox.portForwarding.enabled を有効にします。"
+    },
+    {
+      "q": "自分でデスクトップを操作できますか。",
+      "a": "Desktop タブは閲覧専用で開きます。クラウド環境がデスクトップ操作に対応していれば、Interact with Desktop でキーボードとマウスの入力を送れます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151#_computer-use-in-cloud-sessions-preview"
+    },
+    "documents": [
+      {
+        "title": "Run agent sessions in the cloud",
+        "url": "https://code.visualstudio.com/docs/agents/run/cloud-sandbox-sessions"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://code.visualstudio.com/docs/agents/run/cloud-sandbox-sessions"
+  ]
+}
