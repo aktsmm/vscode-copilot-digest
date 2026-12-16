@@ -1,0 +1,97 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "7e782466285d6271",
+  "title": {
+    "ja": "GitHub Copilot アプリで MCP Apps が利用可能に",
+    "subtitleJa": "MCP サーバーの対話型ビューを、会話内またはサイドパネルで操作できるパブリックプレビュー",
+    "original": "MCP Apps in the GitHub Copilot app"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.",
+  "audience": {
+    "who": "GitHub Copilot アプリで MCP サーバーを接続して使う開発者",
+    "change": "ツールが返すチャートやフォームなどの対話型ビューを、会話内で直接操作できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "MCP App を提供する MCP サーバーを接続して試す"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "MCP App を提供する MCP サーバーを接続すると、ツールが返すビューを操作できる",
+        "会話内で直接操作するか、対応ビューをセッションのサイドパネルで開いて表示し続けられる",
+        "例: Datadog MCP サーバーで遅延チャート、Excalidraw MCP サーバーでアーキテクチャ図"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "別途のセットアップは不要。接続した MCP サーバーが提供し、MCP Apps 設定が有効なときに使える",
+        "対話型ビューのないツールは従来どおり動作する"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "パブリックプレビューで、仕様が変更される可能性がある",
+        "無効化: アプリ設定の Experimental で Sessions の MCP Apps をオフにして再起動"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "MCP Apps",
+      "type": "feature",
+      "oneLine": "対応 MCP サーバーがチャートやダッシュボードなどの対話型コンテンツを表示する仕組み"
+    }
+  ],
+  "qa": [
+    {
+      "q": "MCP Apps を使うのに特別な設定は必要ですか？",
+      "a": "別途のセットアップは不要です。MCP App を提供する MCP サーバーを接続し、MCP Apps 設定が有効であれば使えます。"
+    },
+    {
+      "q": "対話型ビューがないツールはどうなりますか？",
+      "a": "対話型ビューを提供しないツールは、従来どおり動作します。"
+    },
+    {
+      "q": "ビューはどこで操作できますか？",
+      "a": "会話内で直接操作できます。Open in side panel ボタンがある場合は、セッションのサイドパネルで開いて、チャットを続けながら表示し続けられます。"
+    },
+    {
+      "q": "MCP Apps を無効にするには？",
+      "a": "アプリ設定を開き、Experimental の Sessions で MCP Apps をオフにして、アプリを再起動します。"
+    },
+    {
+      "q": "正式版ですか？",
+      "a": "いいえ。パブリックプレビューで、仕様は変更される可能性があります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "MCP Apps in the GitHub Copilot app - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/"
+    },
+    "documents": [
+      {
+        "title": "Customizing the GitHub Copilot app - GitHub Docs",
+        "url": "https://docs.github.com/copilot/how-tos/github-copilot-app/customize-github-copilot-app"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+    "https://docs.github.com/copilot/how-tos/github-copilot-app/customize-github-copilot-app"
+  ]
+}
