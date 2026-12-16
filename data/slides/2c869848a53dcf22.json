@@ -1,0 +1,99 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "2c869848a53dcf22",
+  "title": {
+    "ja": "Copilot Automations、コピー・リンク共有と新ツールに対応",
+    "subtitleJa": "リポジトリ間のコピーとリンク共有が可能に。Issue・PR の成果物とブランチ切替のツールも追加",
+    "original": "Copilot Automations: easier sharing and new tools"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot cloud agent の Automations を使うチームと開発者",
+    "change": "Automations を他リポジトリへコピー・リンク共有でき、Issue/PR の成果物とブランチ切替も扱える",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "使い回したい Automation は共有し、必要なら成果物・ブランチ用のツールを追加する"
+  },
+  "panels": [
+    {
+      "id": "sharing",
+      "heading": "コピーと共有",
+      "priority": "core",
+      "items": [
+        "書き込み権限のある別リポジトリへ、Automation を直接コピーできる",
+        "共有リンクで、他の人が自分のリポジトリへインポートできる",
+        "コピー・共有ともに、トリガー、ツール、プロンプトが保持される"
+      ]
+    },
+    {
+      "id": "new-tools",
+      "heading": "追加されたツール",
+      "priority": "core",
+      "items": [
+        "成果物: Read/Write issue artifacts、Read/Write PR artifacts を追加すると、Issue や PR に結果を添付できる",
+        "ブランチ: Change branch ツールで、実行中にブランチを切り替えられる",
+        "例: bug ラベルの Issue を再現して手順を添付、レビュー準備完了の PR をブラウザーでテストして動画を添付"
+      ]
+    },
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "プライベート/内部リポジトリの、すべての有料 Copilot プランで利用可能",
+        "作成・管理は、github.com の Agents タブ、Copilot アプリの Automations タブ、VS Code の Agents ウィンドウの Automations タブから"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "共有リンクは作成時点のスナップショット。後の変更を共有するには新しいリンクが必要",
+        "既定では実行は 1 つのブランチに固定。PR 起点は PR のブランチ、それ以外は既定ブランチから作る新規ブランチ"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Automations", "type": "feature", "oneLine": "プロンプト、トリガー、ツールを組み合わせ、Copilot がクラウドで自律実行するワークフロー。" },
+    { "term": "Change branch", "type": "feature", "oneLine": "Automation がブランチを切り替えられるようにするツール。" }
+  ],
+  "suggestions": [
+    "定期実行の Automation に Change branch を付け、長期の PR を複数回の実行で更新し続ける"
+  ],
+  "qa": [
+    {
+      "q": "どのプランとリポジトリで使えますか？",
+      "a": "プライベートおよび内部リポジトリで、すべての有料 Copilot プランで利用できます。"
+    },
+    {
+      "q": "Automation を別のリポジトリに移すには？",
+      "a": "書き込み権限のあるリポジトリへ直接コピーするか、共有リンクを作成して相手が自分のリポジトリにインポートします。トリガー、ツール、プロンプトは保持されます。"
+    },
+    {
+      "q": "共有後に Automation を変更したら相手にも反映されますか？",
+      "a": "反映されません。リンクは作成時点のスナップショットなので、変更後は新しいリンクを生成して共有し直す必要があります。"
+    },
+    {
+      "q": "Issue や PR に結果を残すにはどうしますか？",
+      "a": "Read issue artifacts、Write issue artifacts、Read PR artifacts、Write PR artifacts のいずれかを Automation に追加します。"
+    },
+    {
+      "q": "実行中にブランチを切り替えられますか？",
+      "a": "Change branch ツールを追加すると可能です。既定では実行は 1 つのブランチに固定されています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Copilot Automations: easier sharing and new tools - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/"
+  ]
+}
