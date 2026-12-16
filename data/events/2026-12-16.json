@@ -1,14 +1,97 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T09:32:34.976Z",
+  "generatedAt": "2026-12-16T16:10:17.668Z",
   "latestRun": {
-    "generatedAt": "2026-12-16T09:32:34.976Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-16T16:10:17.668Z",
+    "newEventsCount": 3,
+    "newEventIds": [
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "copilot-whats-new:c043512ec6d1c5bf735dd78a8be8553485f0743a1f29b8765172fcab698bd0bd"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:c043512ec6d1c5bf735dd78a8be8553485f0743a1f29b8765172fcab698bd0bd",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-16T16:10:11.590Z",
+      "publishedAt": "2026-12-16T16:10:11.584Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 8 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 8,
+        "headings": [],
+        "additions": [
+          "DEC.16ReleaseDownload GitHub Enterprise Server licenses with the REST API×EnterpriseEnterprise Management ToolsAccount Management… +2",
+          "×",
+          "Enterprise",
+          "Enterprise Management Tools",
+          "Account Management",
+          "… +2",
+          "DEC.16ReleaseWeekly scheduled AI scans for repositoriesApplication Security",
+          "Application Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T16:10:06.794Z",
+      "publishedAt": "2026-12-16T14:49:35.000Z",
+      "title": "Download GitHub Enterprise Server licenses with the REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+      "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying…\nThe post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Enterprise",
+        "Enterprise Management Tools",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T16:10:06.794Z",
+      "publishedAt": "2026-12-16T11:50:25.000Z",
+      "title": "Weekly scheduled AI scans for repositories",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "summary": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings…\nThe post Weekly scheduled AI scans for repositories appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
     {
       "eventId": "copilot-whats-new:001ff22c8edd2fee4dcd0b724ea9e59041e9dbe8a133c901aeb0572e24840d23",
       "sourceId": "copilot-whats-new",
