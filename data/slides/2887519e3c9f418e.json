@@ -1,0 +1,97 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "2887519e3c9f418e",
+  "title": {
+    "ja": "プルリクエストに Artifacts タブがパブリックプレビュー",
+    "subtitleJa": "分析・デモ・レポートを Markdown / HTML でプルリクエストに添付し、コミットに紐付けられる",
+    "original": "Pull request artifacts are now in public preview"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Platform",
+  "status": "preview",
+  "statusEvidence": "Pull request artifacts are now available in public preview.",
+  "audience": {
+    "who": "github.com でプルリクエストをレビューする開発者と、証拠を添付する人・アプリ・エージェント",
+    "change": "プルリクエスト専用の Artifacts タブに、分析やデモなどの成果物をまとめて置ける",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Feature preview で「Pull Request Artifacts」を有効にし、Artifacts タブを試す"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.com で全ユーザーがパブリックプレビューとして利用可能",
+        "Feature preview タブで「Pull Request Artifacts」を有効にする",
+        "有効化後、プルリクエストの Artifacts タブで共有された内容を確認する"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "REST API: `PUT /repos/{owner}/{repo}/pulls/{pr_number}/artifacts/{name}` で作成・更新",
+        "GitHub CLI: `gh-pr-artifact` 拡張機能の `gh pr-artifact` で公開",
+        "GitHub MCP Server v2.3.0 以降で `pull_request_artifacts` 機能を有効にすると、エージェントが読み書きできる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "プレビューを有効にしても、レポートは自動では作成されない",
+        "コミットに紐付く場合は、どの版を指すかを確認してから結論を使う"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Artifacts",
+      "type": "feature",
+      "oneLine": "プルリクエストに添付する Markdown または HTML の文書。画像や動画も含められる"
+    }
+  ],
+  "suggestions": [
+    "Actions やエージェントで、変更前後のスクリーンショットやコードツアーを自動添付する"
+  ],
+  "qa": [
+    {
+      "q": "Artifacts とは何ですか",
+      "a": "プルリクエストに添付する Markdown または HTML の文書です。Markdown には画像や動画を含められ、HTML はインタラクティブにもできます。特定のコミットに紐付けることもできます。"
+    },
+    {
+      "q": "どう有効にしますか",
+      "a": "github.com のプロフィールメニューから Feature preview を開き、「Pull Request Artifacts」を有効にします。有効化後、プルリクエストの Artifacts タブで確認できます。"
+    },
+    {
+      "q": "どうやって公開しますか",
+      "a": "REST API、GitHub CLI の gh-pr-artifact 拡張機能、GitHub MCP Server 経由のエージェントで公開できます。GitHub Actions やエージェント型ワークフローからも公開できます。"
+    },
+    {
+      "q": "有効にすればレポートが自動で作られますか",
+      "a": "いいえ。Artifacts タブに表示されるのは、人やツールが公開した内容です。プレビューを有効にしただけではレポートは作成されません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Pull request artifacts are now in public preview - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview/"
+    },
+    "documents": [
+      {
+        "title": "Adding artifacts to a pull request - GitHub Docs",
+        "url": "https://docs.github.com/pull-requests/how-tos/review-pull-requests/adding-artifacts-to-a-pull-request"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+    "https://docs.github.com/pull-requests/how-tos/review-pull-requests/adding-artifacts-to-a-pull-request"
+  ]
+}
