@@ -1,0 +1,94 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "51c0420261df07a9",
+  "title": {
+    "ja": "クラウドセッションのポート転送（Preview）",
+    "subtitleJa": "クラウド上で動くアプリや API を、ローカルに取得せずブラウザーで試せる",
+    "original": "Forward ports from cloud sessions (Preview)"
+  },
+  "date": "2026-12-16",
+  "topic": "VS Code",
+  "status": "preview",
+  "statusEvidence": "Forward ports from cloud sessions (Preview)",
+  "audience": {
+    "who": "VS Code のクラウドセッションでエージェントにアプリを動かさせる開発者",
+    "change": "コードをローカルに取得したりステージング環境へデプロイしたりせず、クラウド上の Web アプリや API を試せる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Ports パネルでポートを転送する。パネルが出ない場合は設定を有効にする"
+  },
+  "panels": [
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Copilot にアプリの起動とポート転送を依頼するか、自分で転送する",
+        "Agents ウィンドウは Ports パネル、エディターは Agent Ports パネルで Forward a Port を選び、ポート番号（1〜65535）を入力",
+        "Open in Browser で動作確認。転送アドレスのコピーや転送停止も行を操作して行う"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "転送アドレスは非公開で、GitHub アカウントでサインインした本人だけがアクセスできる",
+        "パネルが自動表示されない場合は `chat.agentHost.cloudSandbox.portForwarding.enabled` を有効化",
+        "利用可否はアカウントと組織による"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Stop Forwarding Port は転送だけを止め、クラウド側のサーバーは停止しない",
+        "エージェントが後から転送したポートは Refresh で表示する"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "クラウドセッション",
+      "type": "term",
+      "oneLine": "管理されたクラウド環境でエージェントを実行し、手元のマシンを起動し続けずに作業できる仕組み"
+    }
+  ],
+  "qa": [
+    {
+      "q": "誰でもアドレスにアクセスできますか",
+      "a": "いいえ。転送アドレスは非公開で、GitHub アカウントでサインインした本人だけがアクセスできます。"
+    },
+    {
+      "q": "パネルが表示されない場合は",
+      "a": "設定 chat.agentHost.cloudSandbox.portForwarding.enabled を有効にします。利用可否はアカウントと組織にも依存します。"
+    },
+    {
+      "q": "転送を止めるとサーバーも止まりますか",
+      "a": "いいえ。Stop Forwarding Port は転送を止めるだけで、クラウド側で待ち受けているサーバーは止まりません。"
+    },
+    {
+      "q": "エージェントが転送したポートが見えません",
+      "a": "転送済みポートはセッションを開くときに読み込まれるため、パネルの Refresh を選ぶと表示されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Visual Studio Code 1.151",
+      "url": "https://code.visualstudio.com/updates/v1_151#_forward-ports-from-cloud-sessions-preview"
+    },
+    "documents": [
+      {
+        "title": "Run agent sessions in the cloud",
+        "url": "https://code.visualstudio.com/docs/agents/run/cloud-sandbox-sessions"
+      }
+    ]
+  },
+  "evidence": [
+    "https://code.visualstudio.com/updates/v1_151",
+    "https://code.visualstudio.com/docs/agents/run/cloud-sandbox-sessions"
+  ]
+}
