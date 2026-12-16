@@ -1,0 +1,95 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "02fd53cd50909177",
+  "title": {
+    "ja": "クラウドの Agent Merge、レビュー指摘への自動対応と組織単位の自動有効化に対応",
+    "subtitleJa": "レビューとコード スキャン アラートを自動修正。ポリシーで全 PR に自動有効化できる",
+    "original": "Agent Merge in the cloud adds review fixes and easier rollout"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "クラウドの Agent Merge でプル リクエストを早くマージしたい開発者、リポジトリ管理者、組織オーナー",
+    "change": "レビュー指摘とコード スキャン アラートも自動で修正でき、ポリシーで PR ごとの操作なしに有効化できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すには PR のマージ ボックスで「Watch and fix」を選び、修正させる内容を指定する"
+  },
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "クラウドの Agent Merge は、有料の GitHub Copilot プランすべてで利用できる",
+        "新たに Copilot code review・人間のレビュー・GitHub Advanced Security のコード スキャン アラートに自動対応する",
+        "従来の Actions ワークフロー失敗の修正とマージ コンフリクト解消も引き続き対象"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "PR のマージ ボックスで「Watch and fix」をクリックし、Copilot に直させる内容を選ぶ",
+        "ユーザー設定で、自分が開くすべての PR に有効化できる",
+        "リポジトリ管理者は PR ポリシーで、対象の全 PR に有効化できる",
+        "組織オーナーは 1 つのポリシーで複数リポジトリに適用でき、名前やプロパティでも指定できる"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "detail",
+      "items": [
+        "利用料金は PR を開いたユーザーに請求される",
+        "Copilot ライセンスのないユーザー（ボットを含む）の PR は自動では対象にならない",
+        "フォークからの PR とスタック PR は非対応"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Agent Merge", "type": "feature", "oneLine": "Copilot が PR を監視し、マージを妨げる問題を自動で修正する機能。" }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "クラウドの Agent Merge は、有料の GitHub Copilot プランすべてで利用できます。組織や Enterprise から Copilot の提供を受けている場合は、そのポリシーでクラウドの利用が許可されている必要があります。"
+    },
+    {
+      "q": "どうやって有効にしますか？",
+      "a": "PR のマージ ボックスで「Watch and fix」をクリックし、直させる内容を選びます。ユーザー設定の Copilot > Cloud で、自分が作る PR に自動で有効化することもできます。"
+    },
+    {
+      "q": "組織全体に展開できますか？",
+      "a": "できます。リポジトリ管理者は自分のリポジトリの対象 PR に、組織オーナーは 1 つのポリシーで複数のリポジトリに有効化できます。対象はリポジトリの選択、名前、プロパティで指定できます。"
+    },
+    {
+      "q": "料金は誰に請求されますか？",
+      "a": "Agent Merge の利用は、PR を開いたユーザーに請求されます。Copilot ライセンスのないユーザー（ボットを含む）が開いた PR は自動では対象になりません。"
+    },
+    {
+      "q": "使えない PR はありますか？",
+      "a": "Agent Merge はスタック PR とフォークから開いた PR には対応していません。また、リポジトリの Enable automations の Copilot ポリシーが有効である必要があります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Agent Merge in the cloud adds review fixes and easier rollout - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/"
+    },
+    "documents": [
+      {
+        "title": "Getting pull requests ready to merge with Agent Merge - GitHub Docs",
+        "url": "https://docs.github.com/copilot/how-tos/copilot-on-github/use-copilot-agents/watch-and-fix-pull-requests"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
+    "https://docs.github.com/copilot/how-tos/copilot-on-github/use-copilot-agents/watch-and-fix-pull-requests"
+  ]
+}
