@@ -1,0 +1,93 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "b4d984e4568a0dca",
+  "title": {
+    "ja": "オンデマンドのシークレット スキャンが VS Code Chat に対応",
+    "subtitleJa": "/security-review で、形式のないパスワードなどの認証情報も検出。2027-01-29 から既定で有効",
+    "original": "On-demand secret scanning expands to VS Code Chat"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "In the VS Code 1.149 public preview, /security-review can use GitHub’s purpose-built secret detection model",
+  "audience": {
+    "who": "VS Code Chat の Copilot harness セッションで /security-review を使う開発者",
+    "change": "設定を有効にすると、/security-review がシークレット検出モデルでパスワードなどを検出する",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すなら設定を有効にして /security-review を実行する。消費する AI Credits の目安も把握する",
+    "deadline": "2027-01-29"
+  },
+  "timeline": [
+    { "when": "2026-12-15", "label": "VS Code 1.149 のパブリック プレビューで利用可能" },
+    { "when": "2027-01-29", "label": "security-review で既定で実行される" }
+  ],
+  "panels": [
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "VS Code の設定で chat.copilot.securityReview.secretDetection.enabled を有効にする",
+        "Copilot harness セッションで /security-review を実行する",
+        "設定は新規セッションと再開したセッションの両方に適用される"
+      ]
+    },
+    {
+      "id": "scope",
+      "heading": "使える場所と前提",
+      "priority": "core",
+      "items": [
+        "対象は VS Code 1.149 のパブリック プレビュー。組織がプレビュー機能を許可している必要がある",
+        "Copilot CLI、Copilot アプリ、対応する Copilot SDK 連携にも対応済み",
+        "2027-01-29 以降は、これらの場所で security-review を依頼すると既定で実行される"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "スキャン対象はレビュー対象の変更で、リポジトリの履歴や無関係なチャット要求は対象外",
+        "Secret Protection AI Credits を消費する。1 回あたり 2〜10 AI Credits（0.02〜0.10 USD）が目安"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "/security-review", "type": "feature", "oneLine": "Copilot にセキュリティ レビューを依頼するコマンド。" },
+    { "term": "Secret Protection AI Credits", "type": "term", "oneLine": "シークレット スキャンの実行で消費される AI Credits。" }
+  ],
+  "qa": [
+    {
+      "q": "どうやって有効にしますか？",
+      "a": "VS Code の設定で chat.copilot.securityReview.secretDetection.enabled を有効にし、Copilot harness セッションで /security-review を実行します。新規セッションと再開したセッションに適用されます。"
+    },
+    {
+      "q": "いつまでオプトインですか？",
+      "a": "2027 年 1 月 29 日までは任意で有効にする方式です。同日以降は、Copilot CLI、Copilot アプリ、VS Code Chat の Copilot harness セッション、対応する SDK 連携で security-review 時に既定で実行されます。"
+    },
+    {
+      "q": "何を検出しますか？対象範囲は？",
+      "a": "形式が決まっていないパスワードなどの認証情報も、専用の検出モデルで探します。対象はレビュー中の変更で、リポジトリの履歴や無関係なチャット要求は対象外です。"
+    },
+    {
+      "q": "追加の消費はありますか？",
+      "a": "Secret Protection AI Credits を消費します。VS Code Chat などのオンデマンド security-review では 1 回あたり 2〜10 AI Credits（0.02〜0.10 USD）が目安で、実際の消費は変動します。"
+    },
+    {
+      "q": "組織の制限はありますか？",
+      "a": "現在は VS Code 1.149 のパブリック プレビューのため、組織がプレビュー機能を許可している必要があります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "On-demand secret scanning expands to VS Code Chat - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/"
+  ]
+}
