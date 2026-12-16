@@ -1,0 +1,84 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "77c3c283318ab9d4",
+  "title": {
+    "ja": "データレジデンシー対応のGitHub Enterprise Cloud、インドとブラジルで一般提供",
+    "subtitleJa": "コードとリポジトリデータの保存先にインドとブラジルを選べる",
+    "original": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Platform",
+  "status": "ga",
+  "statusEvidence": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available",
+  "audience": {
+    "who": "GitHub Enterprise Cloudでデータの保存地域を選びたい企業の管理者",
+    "change": "既存のEU・米国・オーストラリア・日本に加え、インドとブラジルが保存地域に加わる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "info",
+    "summary": "利用を希望する場合は、GitHubの営業チームに問い合わせる"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub Enterprise Cloudのデータレジデンシーで、インドとブラジルが利用可能",
+        "既存の地域はEU、米国、オーストラリア、日本",
+        "開始方法は、営業チームへの問い合わせ"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "一部のデータはリージョン外で処理される場合がある",
+        "未提供: GitHub Codespaces（ブラジル）は近日提供予定",
+        "未提供: Copilotのリージョン内処理（ブラジル・インド）"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "GitHub Enterprise Cloud",
+      "type": "product",
+      "oneLine": "GitHub Enterpriseのマルチテナント型SaaS提供形態"
+    }
+  ],
+  "qa": [
+    {
+      "q": "どの地域でデータレジデンシーを選べますか？",
+      "a": "インドとブラジルが加わり、既存のEU、米国、オーストラリア、日本と合わせて選べます。"
+    },
+    {
+      "q": "どう始めればよいですか？",
+      "a": "GitHubの営業チームに問い合わせて開始します。詳細はデータレジデンシーのドキュメントにあります。"
+    },
+    {
+      "q": "すべてのデータが指定地域に留まりますか？",
+      "a": "いいえ。一部のデータはリージョン外で処理される場合があります。詳細は保存に関するドキュメントに記載されています。"
+    },
+    {
+      "q": "CodespacesやCopilotも対象ですか？",
+      "a": "いずれも未提供です。Codespaces（ブラジル）は近日提供予定で、Copilotのリージョン内処理（ブラジル・インド）は未提供です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/"
+    },
+    "documents": [
+      {
+        "title": "About storage of your data with data residency - GitHub Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/admin/data-residency/about-storage-of-your-data-with-data-residency"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/"
+  ]
+}
