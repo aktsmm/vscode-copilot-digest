@@ -1,0 +1,93 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "8b3ae0f2ad6b9568",
+  "title": {
+    "ja": "GitHub Copilot Evals でスキルを評価して改善する手順",
+    "subtitleJa": "日常のタスクを eval にし、スキルの合否確認・修正・モデル比較まで進める",
+    "original": "How to use evals to make GitHub Copilot more effective"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot のスキルで繰り返しのタスクを処理していて、品質を確かめたい開発者",
+    "change": "チャットで eval を作成・実行・確認でき、結果をもとにスキルの修正やモデル比較ができる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "使っているスキルがあれば、GitHub Copilot Evals で eval を作って実行してみる"
+  },
+  "panels": [
+    {
+      "id": "how-it-works",
+      "heading": "使い方の流れ",
+      "priority": "core",
+      "items": [
+        "繰り返すタスクを選び、成功条件を含むジョブ記述を Copilot に書かせる",
+        "チャットで eval を作る。刺激（テスト ケース）と、合否を決めるグレーダーで構成される",
+        "eval を実行して失敗を確認し、スキルと eval のどちらを直すか判断して 1 つずつ改善する"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "VS Code 拡張機能、VS Code Agents、Visual Studio、GitHub Copilot アプリ、Copilot CLI で利用できる",
+        "ローカルのプロジェクト フォルダーを開いて信頼し、スキルと eval をそこに保存する",
+        "実行と AI モデルによる採点は AI クレジットを消費する。既定では承認なしに実行されない"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "1 回の合格では不十分。繰り返し実行して一貫性を確認する",
+        "グレーダーを弱めたり、テスト入力の詳細をスキルへ写していないか確認する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "eval", "type": "feature", "oneLine": "タスクを実行し、結果を期待する内容と比較して確認する仕組み。" },
+    { "term": "グレーダー", "type": "feature", "oneLine": "結果が基準を満たすかを判定する規則。" },
+    { "term": "Vally", "type": "product", "oneLine": "GitHub Copilot Evals が eval の実行に使うツール。" }
+  ],
+  "suggestions": [
+    "モデルごとにグレーダーの合否・所要時間・トークン数・コストを比べて選ぶ",
+    "GitHub Actions の Evals Action で、対応するプル リクエスト時に eval を実行できる"
+  ],
+  "references": {
+    "source": {
+      "title": "How to use evals to make GitHub Copilot more effective - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+  ],
+  "qa": [
+    {
+      "q": "eval とは何ですか。",
+      "a": "タスクを実行し、結果を期待する内容と比較して、スキルがあらゆる入力やモデルで仕事を正しくこなすかを確かめる仕組みです。"
+    },
+    {
+      "q": "どのツールで使えますか。",
+      "a": "VS Code 拡張機能、VS Code Agents、Visual Studio、GitHub Copilot アプリ、Copilot CLI です。導入は GitHub Copilot Evals の入門ガイドに従います。"
+    },
+    {
+      "q": "費用はかかりますか。",
+      "a": "eval の実行と、AI モデルが結果を判定するグレーダーは Copilot の AI クレジットを消費します。既定では承認なしに実行されません。"
+    },
+    {
+      "q": "eval は何で構成されますか。",
+      "a": "テスト ケースにあたる刺激と、各刺激の下に置かれ結果が基準を満たすか判定するグレーダーで構成され、プロジェクトに保存されます。"
+    },
+    {
+      "q": "1 回合格すれば十分ですか。",
+      "a": "AI の出力は変動するため不十分です。複数回実行して一貫して合格するか確認し、失敗したら原因がスキルか eval かを見直します。"
+    }
+  ]
+}
