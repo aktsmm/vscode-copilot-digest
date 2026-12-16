@@ -1,0 +1,87 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "4227f905ace00767",
+  "title": {
+    "ja": "GitHub Enterprise Server のライセンスを REST API でダウンロード",
+    "subtitleJa": "従量課金ライセンスの最新ファイルを、Web を開かずに API で取得できる",
+    "original": "Download GitHub Enterprise Server licenses with the REST API"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "従量課金（metered）の GitHub Enterprise Server ライセンスを管理する Enterprise の管理者",
+    "change": "最新のライセンス ファイルを、Web サイトやライセンス参照なしで REST API から取得できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "ライセンス取得を自動化したい場合は、ライセンス用 REST API を利用する"
+  },
+  "panels": [
+    {
+      "id": "where-and-who",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.com と ghe.com で利用できる",
+        "対象は従量課金（metered）ライセンスを使う Enterprise",
+        "Enterprise owner、billing manager、カスタム権限 billing-read / billing-write を付与されたユーザーが使える"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "REST API で、最新の従量課金 GitHub Enterprise Server ライセンスをダウンロードする",
+        "エンドポイントの詳細は、ライセンス用 REST API のドキュメントで確認する"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "既存のライセンス ファイルをダウンロードするだけで、ライセンスの作成や更新はしない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "metered", "type": "feature", "oneLine": "従量課金モデルのライセンス課金。" }
+  ],
+  "qa": [
+    {
+      "q": "誰がこの API を使えますか。",
+      "a": "Enterprise owner、billing manager、カスタム権限の billing-read または billing-write を付与されたユーザーです。github.com と ghe.com で使えます。"
+    },
+    {
+      "q": "API でライセンスを更新・作成できますか。",
+      "a": "できません。API は既存のライセンス ファイルをダウンロードするだけで、ライセンスの作成や更新はしません。"
+    },
+    {
+      "q": "どのライセンスが対象ですか。",
+      "a": "従量課金（metered）ライセンスを使う Enterprise の最新ライセンス ファイルです。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Download GitHub Enterprise Server licenses with the REST API - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga/"
+    },
+    "documents": [
+      {
+        "title": "Downloading your license for GitHub Enterprise - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/billing/how-tos/manage-server-licenses/download-your-license"
+      },
+      {
+        "title": "Licensing - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/rest/enterprise-admin/licensing"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga/",
+    "https://docs.github.com/enterprise-cloud@latest/billing/how-tos/manage-server-licenses/download-your-license"
+  ]
+}
