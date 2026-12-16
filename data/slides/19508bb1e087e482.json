@@ -1,0 +1,96 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "19508bb1e087e482",
+  "title": {
+    "ja": "Code scanning アラートを REST API で agentic autofix に割り当て",
+    "subtitleJa": "POST 1 回で最大 25 件のアラートを 1 つの agentic autofix セッションに渡せる",
+    "original": "Assign code scanning alerts to agentic autofix via REST API"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "agentic autofix を使う GitHub Code Security / Advanced Security の利用者",
+    "change": "アラート一覧での Copilot への割り当てと同じ操作を、REST API で自動化できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "自動化したい場合、エンドポイントに alert_numbers を指定して POST する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub Code Security / GitHub Advanced Security の顧客が対象",
+        "GitHub Enterprise Cloud（データ所在地指定を含む）で利用でき、Enterprise Server では使えない"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "POST /repos/{owner}/{repo}/code-scanning/agentic-autofixes を呼ぶ",
+        "alert_numbers 配列に、同じリポジトリのアラート番号を最大 25 件指定する",
+        "202 Accepted は、セッションがキューに入ったことを示す"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "リポジトリへの書き込み権限と code scanning アラートの管理権限が必要",
+        "対象リポジトリで agentic autofix が有効であること"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "処理は非同期で、成功応答は修正完了ではなくキュー投入を意味する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "agentic autofix", "type": "feature", "oneLine": "選択した code scanning アラートを Copilot に割り当てて修正を試みる機能。" }
+  ],
+  "qa": [
+    {
+      "q": "一度に何件のアラートを割り当てられますか。",
+      "a": "同じリポジトリのアラートを最大 25 件まで、1 つの agentic autofix セッションに割り当てられます。"
+    },
+    {
+      "q": "どのプランで使えますか。",
+      "a": "GitHub Code Security と GitHub Advanced Security の顧客が、データ所在地指定を含む GitHub Enterprise Cloud で利用できます。Enterprise Server では使えません。"
+    },
+    {
+      "q": "API を使うのに必要な権限は何ですか。",
+      "a": "リポジトリへの書き込み権限と code scanning アラートの管理権限、および対象リポジトリで agentic autofix が有効であることが必要です。"
+    },
+    {
+      "q": "202 が返ればアラートは修正済みですか。",
+      "a": "いいえ。202 Accepted はセッションがキューに入ったことを示すだけで、修正は非同期に実行されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Assign code scanning alerts to agentic autofix via REST API - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/"
+    },
+    "documents": [
+      {
+        "title": "REST API endpoints for code scanning - GitHub Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/rest/code-scanning/code-scanning"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+    "https://docs.github.com/enterprise-cloud@latest/rest/code-scanning/code-scanning"
+  ]
+}
