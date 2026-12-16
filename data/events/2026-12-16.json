@@ -1,18 +1,186 @@
 {
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T16:10:17.668Z",
+  "generatedAt": "2026-12-16T21:52:32.238Z",
   "latestRun": {
-    "generatedAt": "2026-12-16T16:10:17.668Z",
-    "newEventsCount": 3,
+    "generatedAt": "2026-12-16T21:52:32.238Z",
+    "newEventsCount": 8,
     "newEventIds": [
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-ghes-metered-license-apis-ga",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview",
-      "copilot-whats-new:c043512ec6d1c5bf735dd78a8be8553485f0743a1f29b8765172fcab698bd0bd"
+      "github-changelog:https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "github-changelog:https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+      "github-copilot-blog:https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
+      "copilot-whats-new:db375138ad7f286d063bfee60ba00a3e856dc0d43c2d09fc8d99f281f3fadcc4"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:db375138ad7f286d063bfee60ba00a3e856dc0d43c2d09fc8d99f281f3fadcc4",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-16T21:52:26.805Z",
+      "publishedAt": "2026-12-16T21:52:26.799Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 7 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 7,
+        "headings": [],
+        "additions": [
+          "DEC.16ImprovementEnterprise teams now support up to 15,000 membersEnterprise Management Tools",
+          "Enterprise Management Tools",
+          "DEC.16ImprovementAssign code scanning alerts to agentic autofix via REST APIApplication Security",
+          "Application Security",
+          "DEC.16ReleaseMCP Apps in the GitHub Copilot appCopilot",
+          "Copilot",
+          "DEC.16ImprovementNew IP ranges for GitHub Enterprise ImporterEnterprise Management Tools"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T21:52:26.159Z",
+      "publishedAt": "2026-12-16T21:24:56.000Z",
+      "title": "Enterprise teams now support up to 15,000 members",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00…\nThe post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T21:52:26.191Z",
+      "publishedAt": "2026-12-16T21:24:56.000Z",
+      "title": "Enterprise teams now support up to 15,000 members",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00…\nThe post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T21:52:26.192Z",
+      "publishedAt": "2026-12-16T19:42:21.000Z",
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting…\nThe post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/how-to-use-evals-to-make-github-copilot-more-effective",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T21:52:26.252Z",
+      "publishedAt": "2026-12-16T17:31:44.000Z",
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "VS Code",
+        "AI agents"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T21:52:26.160Z",
+      "publishedAt": "2026-12-16T16:50:08.000Z",
+      "title": "MCP Apps in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.\nThe post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T21:52:26.192Z",
+      "publishedAt": "2026-12-16T16:50:08.000Z",
+      "title": "MCP Apps in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview.\nThe post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-16T21:52:26.192Z",
+      "publishedAt": "2026-12-16T16:11:41.000Z",
+      "title": "New IP ranges for GitHub Enterprise Importer",
+      "url": "https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+      "summary": "If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new outbound IP ranges as part of an infrastructure transition:\nThe post New IP ranges for GitHub Enterprise Importer appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Enterprise Management Tools"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
     {
       "eventId": "copilot-whats-new:c043512ec6d1c5bf735dd78a8be8553485f0743a1f29b8765172fcab698bd0bd",
       "sourceId": "copilot-whats-new",
