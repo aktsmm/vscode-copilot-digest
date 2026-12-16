@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "628fd5e50f67be4d",
+  "title": {
+    "ja": "Kimi K3.1 Pro が GitHub Copilot で一般提供に",
+    "subtitleJa": "Moonshot AI のオープンウェイト モデルを、主要な IDE や CLI のモデル選択で使える",
+    "original": "Kimi K3.1 Pro is now available in GitHub Copilot"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot.",
+  "audience": {
+    "who": "使用量ベースの課金の Copilot プランで、複数ステップのコーディングにモデルを使い分けたい開発者と管理者",
+    "change": "Kimi K3.1 Pro を Copilot のモデルとして選べる。Business / Enterprise は既定で無効",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Business / Enterprise の管理者は、利用させる場合にポリシー設定でモデルを有効にする"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Copilot Pro、Pro+、Max、Business、Enterprise の使用量ベース課金のプランに順次提供",
+        "VS Code、Visual Studio、Copilot CLI、クラウド エージェント、github.com、モバイル、JetBrains、Xcode、Eclipse ほか",
+        "モデルが表示されない場合は、ロールアウトの継続を待つ"
+      ]
+    },
+    {
+      "id": "enable",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "Business / Enterprise では既定で無効。Copilot のポリシー設定で有効にする",
+        "プレミアム リクエストを使う年間サブスクリプションには含まれない",
+        "利用量は Moonshot AI のトークン単価で GitHub AI Credits として計測される"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "有効化の前に、組織のセキュリティ、コンプライアンス、データ ガバナンスの要件に照らして確認する",
+        "モデルは Fireworks AI 上でホストされる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "オープンウェイト モデル", "type": "term", "oneLine": "Kimi K3.1 Pro は Moonshot AI のオープンウェイト モデルとして紹介されている。" },
+    { "term": "GitHub AI Credits", "type": "term", "oneLine": "Copilot の使用量を計測する単位。モデルごとのトークン単価で消費される。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/"
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "Copilot Pro、Pro+、Max、Business、Enterprise のうち、使用量ベースの課金のプランです。プレミアム リクエストを使う年間サブスクリプションには含まれません。順次ロールアウト中です。"
+    },
+    {
+      "q": "どこで選べますか？",
+      "a": "VS Code、Visual Studio、Copilot CLI、クラウド エージェント、Copilot アプリ、github.com、GitHub Mobile、JetBrains IDE、Xcode、Eclipse で選択できます。"
+    },
+    {
+      "q": "Business / Enterprise ではすぐ使えますか？",
+      "a": "既定では無効です。Copilot のポリシー設定でモデルを有効にすると、チームで使えるようになります。"
+    },
+    {
+      "q": "有効にする前に何を確認すべきですか？",
+      "a": "オープンウェイト モデルのため、組織のセキュリティ、コンプライアンス、データ ガバナンスの要件に照らして確認することが案内されています。"
+    },
+    {
+      "q": "課金はどうなりますか？",
+      "a": "GitHub AI Credits で、Moonshot AI のトークン単価に基づいて計測されます。詳細は GitHub Copilot のモデル料金のページで確認できます。"
+    }
+  ]
+}
