@@ -1,0 +1,89 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "50d42373b66ad04a",
+  "title": {
+    "ja": "GitHub Enterprise Importer の新しい送信 IP 範囲 6 件の追加",
+    "subtitleJa": "移行の許可リストに 6 つの送信 IP 範囲を追加。2027-01-15 以降は必須",
+    "original": "New IP ranges for GitHub Enterprise Importer"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "GitHub Enterprise Cloud への移行で、許可リストを設定している管理者",
+    "change": "インフラ移行に伴い、新しい送信 IP 範囲 6 件を許可リストに加える必要がある",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "次の移行までに、新しい範囲を該当する許可リストへ追加する",
+    "deadline": "2027-01-15"
+  },
+  "timeline": [
+    { "when": "2026-12-16", "label": "新しい IP 範囲を発表" },
+    { "when": "2027-01-15", "label": "新しい範囲が必須になる" }
+  ],
+  "panels": [
+    {
+      "id": "ranges",
+      "heading": "追加する IP 範囲",
+      "priority": "core",
+      "items": [
+        "新規 1〜3 件目: 9.234.106.48/28、9.234.98.160/28、9.234.98.176/28",
+        "新規 4〜6 件目: 9.234.105.0/28、172.170.1.32/28、40.78.161.32/28",
+        "最新の一覧は Meta REST API 応答の github_enterprise_importer フィールドで確認できる"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "移行元・移行先の組織、または移行用 blob ストレージへのアクセスを制限している場合が対象",
+        "許可リストは移行の開始時に確認され、古いままだと移行がブロックされうる",
+        "移行中は既存の範囲を残す。古い範囲は 2027-01-15 以降に廃止予定"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "GitHub Enterprise Importer", "type": "product", "oneLine": "GitHub 製品間でリポジトリや組織を移行するためのツール。" }
+  ],
+  "qa": [
+    {
+      "q": "誰が対応する必要がありますか。",
+      "a": "GitHub Enterprise Cloud への移行で許可リストを設定している場合です。移行元や移行先の組織、または移行用の blob ストレージへのアクセスを制限しているときが該当します。"
+    },
+    {
+      "q": "いつまでに対応すればよいですか。",
+      "a": "新しい範囲は 2027-01-15 以降に必須になります。次の移行の前に、該当する許可リストへ追加してください。"
+    },
+    {
+      "q": "古い IP 範囲は削除してよいですか。",
+      "a": "移行期間中は既存の移行用範囲を残してください。GitHub は 2027-01-15 以降に古い範囲を廃止する予定です。"
+    },
+    {
+      "q": "対応しないとどうなりますか。",
+      "a": "GitHub Enterprise Importer は移行開始時に許可リストを確認します。許可リストが古いままだと、移行がブロックされることがあります。"
+    },
+    {
+      "q": "最新の IP 範囲はどこで確認できますか。",
+      "a": "Meta REST API の応答にある github_enterprise_importer フィールドに、現在の範囲の一覧があります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "New IP ranges for GitHub Enterprise Importer - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/"
+    },
+    "documents": [
+      {
+        "title": "Managing access for a migration between GitHub products - GitHub Docs",
+        "url": "https://docs.github.com/migrations/using-github-enterprise-importer/migrating-between-github-products/managing-access-for-a-migration-between-github-products"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/",
+    "https://docs.github.com/migrations/using-github-enterprise-importer/migrating-between-github-products/managing-access-for-a-migration-between-github-products"
+  ]
+}
