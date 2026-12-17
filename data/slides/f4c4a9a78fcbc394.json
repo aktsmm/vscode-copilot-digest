@@ -1,0 +1,111 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "f4c4a9a78fcbc394",
+  "title": {
+    "ja": "クラウドの Copilot を dotfiles でカスタマイズ",
+    "subtitleJa": "個人のスキル・カスタム エージェント・指示を dotfiles 経由でクラウド セッションに持ち込める",
+    "original": "Customize GitHub Copilot in the cloud with dotfiles"
+  },
+  "date": "2026-12-17",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "個人のスキルやカスタム エージェントをクラウド セッションでも使いたい開発者",
+    "change": "dotfiles の .copilot ディレクトリが、どのクライアントのクラウド セッションにも反映される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "dotfiles リポジトリを選び、クラウド設定で「Sync your customizations to the cloud」を有効にする"
+  },
+  "beforeAfter": {
+    "before": "~/.copilot のカスタマイズはローカルのみ。リポジトリ定義のものは個人用でなく、そのリポジトリでのみ有効",
+    "after": "dotfiles の .copilot が github.com や GitHub Mobile などのクラウド セッションで使える"
+  },
+  "panels": [
+    {
+      "id": "where-and-plans",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "github.com と GitHub Enterprise Cloud で利用可能",
+        "GitHub Enterprise Server は 3.25 で対応予定",
+        "github.com、GitHub Mobile など、どのクライアントで始めたクラウド セッションにも反映"
+      ]
+    },
+    {
+      "id": "how-to-use",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "個人用の dotfiles リポジトリを作成、または既存のものを使う",
+        "Copilot in the cloud の設定で dotfiles リポジトリを選び、Sync your customizations to the cloud を有効にする",
+        "同期された内容は Customize ページの「インストール済み」タブで確認できる"
+      ]
+    },
+    {
+      "id": "constraints",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "リポジトリのルートに .copilot ディレクトリが必要。なければ dotfiles はインストールされない",
+        "構成はローカルの .copilot と同じ。指示は copilot-instructions.md、スキルは skills/、エージェントは agents/",
+        "クラウド サンドボックスのみ対象。GitHub Actions で実行するセッションには適用されない"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "リポジトリの選択は Codespaces と共有され、変更すると Codespaces 側の設定も変わる",
+        "シークレットや資格情報はコミットしない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "dotfiles", "type": "term", "oneLine": "個人用の設定ファイルを置くリポジトリ。Codespaces の dotfiles と同じものを使う。" },
+    { "term": "Installed タブ", "type": "feature", "oneLine": "Customize ページで、同期した個人のスキルとカスタム エージェントを確認する場所。" }
+  ],
+  "suggestions": [
+    "ローカルの Copilot セッションで、ドキュメントのプロンプトを実行して dotfiles を準備する"
+  ],
+  "qa": [
+    {
+      "q": "どこで使えますか。",
+      "a": "github.com と GitHub Enterprise Cloud で利用できます。GitHub Enterprise Server は 3.25 で対応予定です。"
+    },
+    {
+      "q": "どうやって有効にしますか。",
+      "a": "dotfiles リポジトリを用意し、Copilot in the cloud の設定でそのリポジトリを選んで、Sync your customizations to the cloud を有効にします。"
+    },
+    {
+      "q": "何が同期されますか。",
+      "a": "個人のスキル、カスタム エージェント、カスタム指示です。ローカルの .copilot と同じフォルダ構造で、dotfiles リポジトリの .copilot に置きます。"
+    },
+    {
+      "q": "GitHub Actions のセッションにも適用されますか。",
+      "a": "適用されません。dotfiles のパーソナル化はクラウド サンドボックスでのみ機能します。"
+    },
+    {
+      "q": "Codespaces の設定に影響しますか。",
+      "a": "dotfiles リポジトリの選択は Codespaces と共有されるため、クラウド セッション用に変更すると Codespaces 側の設定も変わります。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Customize GitHub Copilot in the cloud with dotfiles - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/"
+    },
+    "documents": [
+      {
+        "title": "クラウド セッションのパーソナライズ - GitHubドキュメント",
+        "url": "https://docs.github.com/ja/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/personalize-cloud-sessions"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+    "https://docs.github.com/ja/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/personalize-cloud-sessions"
+  ]
+}
