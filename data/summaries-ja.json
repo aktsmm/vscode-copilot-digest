@@ -5703,5 +5703,26 @@
       "最新の一覧はMeta REST APIのgithub_enterprise_importerフィールドで確認",
       "移行中は既存の範囲も残す。旧範囲は2027年1月15日以降に廃止予定"
     ]
+  },
+  "0593a1cc36645125": {
+    "title": "Xcode 27.3でGitHub Copilotが一般提供に",
+    "summary": "Xcode 27.3で、ベータ版Xcodeを入れなくてもXcode標準のコーディングアシスタントからGitHub Copilotを直接使えるようになった。エージェント機能でコードの作成、コードベースの調査、複数ファイルの変更ができる。既存のGitHub Copilot for Xcode拡張機能も別の選択肢として引き続き使える。",
+    "why": "Xcodeで開発するチームは、27.3へ更新すれば拡張機能なしでCopilotを利用できる。",
+    "points": [
+      "Xcode 27.3へ更新し、Xcode > Settings > Intelligenceで設定する",
+      "すべてのCopilotプランが対象",
+      "従来のGitHub Copilot for Xcode拡張機能も引き続き利用可能"
+    ]
+  },
+  "e00047b08f5ec22d": {
+    "title": "GitHub CLI 2.108、新規ログインで有効期限付きトークンが既定に",
+    "summary": "GitHub CLI 2.108から、gh auth loginのOAuthデバイスフローでサインインすると、短命のOAuthアクセストークンが既定で発行される。トークンは必要時に自動更新され、漏えい時に悪用できる期間を短くできる。既存の認証情報は自動では切り替わらない。",
+    "why": "既存ユーザーはgh auth logout後に再ログインして切り替え、トークンを保存するスクリプトは取得方法を見直す。",
+    "points": [
+      "切り替えはgh auth logoutの後にgh auth loginを実行",
+      "Git over HTTPSではgh auth setup-gitを設定し、Git 2.46以降を推奨",
+      "スクリプトはトークンを保存せず、都度gh auth tokenで取得する",
+      "無効化はgh auth login --no-expiringか設定expiring_credentialsをdisabledに"
+    ]
   }
 }
