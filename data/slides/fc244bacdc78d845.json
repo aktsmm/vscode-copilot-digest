@@ -1,0 +1,83 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "fc244bacdc78d845",
+  "title": {
+    "ja": "シークレット リスク評価に、エンタープライズの公開漏えい件数を表示",
+    "subtitleJa": "GitHub Secret Protection がなくても、公開モニタリングが検出した漏えい数を確認できる",
+    "original": "Secret risk assessments now show enterprise public leaks"
+  },
+  "date": "2026-12-17",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "This feature is generally available to GitHub Enterprise Cloud customers",
+  "audience": {
+    "who": "GitHub Enterprise Cloud のエンタープライズ管理者",
+    "change": "組織のシークレット リスク評価で、親エンタープライズに帰属する公開漏えいシークレット数が見える",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "無料のシークレット リスク評価を実行し、公開漏えいの状況を把握する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub Enterprise Cloud のお客様に一般提供",
+        "GitHub Secret Protection を有効にしていないエンタープライズでも表示される",
+        "GitHub の公開モニタリングがエンタープライズに帰属させたシークレットの数を表示"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "組織のシークレット リスク評価で、親エンタープライズの公開漏えいシークレット数を確認",
+        "無料のシークレット リスク評価を実行して、露出状況を把握し次の対応を決める"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "detail",
+      "items": [
+        "公開モニタリングのデータを見るには、エンタープライズ レベルの権限が必要",
+        "組織管理者とセキュリティ マネージャーは評価を閲覧できるが、この件数は権限なしでは見えない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "公開モニタリング", "type": "feature", "oneLine": "GitHub が公開されたシークレットの漏えいを監視する仕組み。" },
+    { "term": "シークレット リスク評価", "type": "feature", "oneLine": "シークレットに関する露出状況を把握するための評価。" }
+  ],
+  "qa": [
+    {
+      "q": "どのプランが対象ですか。",
+      "a": "GitHub Enterprise Cloud のお客様に一般提供されています。GitHub Secret Protection を有効にしていないエンタープライズでも、公開漏えいの件数を確認できます。"
+    },
+    {
+      "q": "誰がこの件数を見られますか。",
+      "a": "エンタープライズ管理者が、組織のシークレット リスク評価で親エンタープライズの件数を確認できます。組織管理者とセキュリティ マネージャーは評価を閲覧できますが、公開モニタリングのデータにはエンタープライズ レベルの権限が必要です。"
+    },
+    {
+      "q": "何の件数が表示されますか。",
+      "a": "GitHub の公開モニタリングが、エンタープライズに帰属させた漏えいシークレットの数です。露出状況を把握し、次の対応を決める材料になります。"
+    },
+    {
+      "q": "まず何をすればよいですか。",
+      "a": "無料のシークレット リスク評価を実行して、露出状況を確認します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Secret risk assessments now show enterprise public leaks - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/"
+  ]
+}
