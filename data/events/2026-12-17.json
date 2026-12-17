@@ -1,14 +1,134 @@
 {
   "date": "2026-12-17",
-  "generatedAt": "2026-12-17T11:48:34.144Z",
+  "generatedAt": "2026-12-17T18:34:15.693Z",
   "latestRun": {
-    "generatedAt": "2026-12-17T11:48:34.144Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-17T18:34:15.693Z",
+    "newEventsCount": 7,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "copilot-whats-new:e7d1275004725700f311001a5866c1165f05028352d80492fc6a9abfebb7cdec",
+      "vscode-docs-agents-nav:05d5c9f5bcbd9e86fb4e57d96606dd1ccc6173f935dc524a24afa53d3615a9b8",
+      "vscode-docs-agents-automations:8fdc0dbf6b3ddccc0583413a9c356e6f4d631ecc3d659162ef9c206bdc974665"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:e7d1275004725700f311001a5866c1165f05028352d80492fc6a9abfebb7cdec",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-17T18:34:04.752Z",
+      "publishedAt": "2026-12-17T18:34:04.745Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 8 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 8,
+        "headings": [],
+        "additions": [
+          "DEC.17ReleaseCustomize GitHub Copilot in the cloud with dotfilesCopilot",
+          "Copilot",
+          "DEC.17ImprovementSecret risk assessments now show enterprise public leaksApplication Security",
+          "Application Security",
+          "DEC.17ImprovementGitHub Code Quality checks billing before you enable it×Application SecurityAccount Management… +1",
+          "×",
+          "Account Management",
+          "… +1"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-17T18:34:04.136Z",
+      "publishedAt": "2026-12-17T17:45:23.000Z",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…\nThe post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-17T18:34:04.154Z",
+      "publishedAt": "2026-12-17T17:45:23.000Z",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi…\nThe post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-17T18:34:04.154Z",
+      "publishedAt": "2026-12-17T16:46:51.000Z",
+      "title": "Secret risk assessments now show enterprise public leaks",
+      "url": "https://blog.github.com/changelog/2026-12-17-secret-risk-assessments-show-enterprise-public-leaks/",
+      "summary": "You can now see how many secrets GitHub public monitoring has attributed to your enterprise in a secret risk assessment, even if your enterprise doesn't have GitHub Secret Protection. This feature is…\nThe post Secret risk assessments now show enterprise public leaks appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-17T18:34:04.154Z",
+      "publishedAt": "2026-12-17T16:20:31.000Z",
+      "title": "GitHub Code Quality checks billing before you enable it",
+      "url": "https://blog.github.com/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+      "summary": "On GitHub Team and GitHub Enterprise Cloud, you now need billing set up for your organization or enterprise to enable GitHub Code Quality on private or internal repositories. This check leaves existi…\nThe post GitHub Code Quality checks billing before you enable it appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
     {
       "eventId": "copilot-whats-new:c31ba942dd28e57b7b33937af98b064b2880d9da556566e3cdc1cffda9c921ac",
       "sourceId": "copilot-whats-new",
@@ -104,6 +224,66 @@
       ],
       "isFutureDated": false,
       "score": 0
+    },
+    {
+      "eventId": "vscode-docs-agents-automations:8fdc0dbf6b3ddccc0583413a9c356e6f4d631ecc3d659162ef9c206bdc974665",
+      "sourceId": "vscode-docs-agents-automations",
+      "sourceName": "VS Code Docs / Agent automations",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-17T18:34:06.518Z",
+      "publishedAt": "2026-12-17T18:34:06.518Z",
+      "title": "VS Code Docs / Agent automations changed",
+      "url": "https://code.visualstudio.com/docs/agents/run/automations",
+      "summary": "Detected 1 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 1,
+        "headings": [],
+        "additions": [
+          "This article explains how to choose between local and cloud automations, and how to create, monitor, and safely manage them. To understand how automations differ from interactive sessions, Autopilot mode, and hooks, see Understand agent automations."
+        ]
+      },
+      "headings": [
+        "Create and manage agent automations",
+        "Prerequisites",
+        "Choose where an automation runs",
+        "Create an automation",
+        "Create an automation from chat",
+        "Start from a template",
+        "Run and review an automation",
+        "Set a recurring schedule",
+        "Keep an Agent Host server running (Experimental)",
+        "Set an end date",
+        "Use a cron schedule",
+        "Run on repository events"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "vscode-docs-agents-nav:05d5c9f5bcbd9e86fb4e57d96606dd1ccc6173f935dc524a24afa53d3615a9b8",
+      "sourceId": "vscode-docs-agents-nav",
+      "sourceName": "VS Code Docs / Agents (new pages)",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-17T18:34:06.472Z",
+      "publishedAt": "2026-12-17T18:34:06.472Z",
+      "title": "VS Code Docs / Agents (new pages) changed",
+      "url": "https://code.visualstudio.com/docs/agents/overview",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "Language Models",
+          "Automations"
+        ]
+      },
+      "headings": [],
+      "score": 2
     }
   ],
   "errors": []
