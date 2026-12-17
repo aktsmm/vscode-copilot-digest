@@ -1,0 +1,91 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "e00047b08f5ec22d",
+  "title": {
+    "ja": "GitHub CLI、新規サインインで有効期限付きトークンが既定に",
+    "subtitleJa": "CLI 2.108以降、gh auth loginのOAuthデバイスフローで短命トークンを自動発行",
+    "original": "GitHub CLI: Expiring tokens by default for new sign-ins"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "gh auth loginでブラウザのOAuthデバイスフローを使ってサインインするGitHub CLI利用者",
+    "change": "新規サインインでは短期間のOAuthアクセストークンが既定になり、CLIが必要に応じて自動更新する",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "既存の認証は自動では変わらない。gh auth logoutの後にgh auth loginで再サインインして切り替える"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所と対象",
+      "priority": "core",
+      "items": [
+        "GitHub CLI 2.108以降。ブラウザのOAuthデバイスフローによる新規サインインが対象",
+        "github.com、ghe.com、GitHub Enterprise Server 3.23以降で利用可能",
+        "GHESの旧バージョンでは、非有効期限のトークンにフォールバックする"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "切り替えとGit連携",
+      "priority": "core",
+      "items": [
+        "既存の認証情報は自動では変わらない。gh auth logout、gh auth loginの順に実行して切り替える",
+        "--expiringフラグは不要になった（非推奨）",
+        "Git over HTTPSではgh auth setup-gitで認証ヘルパーに設定。Git 2.46以降を推奨"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "スクリプトや拡張機能はトークンをキャッシュせず、必要時にgh auth tokenで取得する",
+        "自分で指定したトークンは影響を受けない",
+        "非有効期限が必要ならgh auth login --no-expiring、または設定expiring_credentialsをdisabledにする"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "gh auth setup-git",
+      "type": "feature",
+      "oneLine": "GitHub CLIをGitの認証ヘルパーとして設定し、Gitのトークン更新を可能にするコマンド"
+    }
+  ],
+  "qa": [
+    {
+      "q": "すでにサインイン済みの場合、トークンは自動で切り替わりますか。",
+      "a": "いいえ。既存の認証情報は自動では変わりません。gh auth logoutでサインアウトし、gh auth loginで再サインインすると有効期限付きトークンに切り替わります。"
+    },
+    {
+      "q": "どのバージョンと環境で使えますか。",
+      "a": "GitHub CLI 2.108以降で、github.com、ghe.com、GitHub Enterprise Server 3.23以降が対象です。GHESの旧バージョンでは非有効期限のトークンにフォールバックします。"
+    },
+    {
+      "q": "有効期限なしのトークンを使い続けたい場合は。",
+      "a": "gh auth login --no-expiringを使うか、GitHub CLIの設定でexpiring_credentialsをdisabledにします。--expiringフラグは非推奨になりました。"
+    },
+    {
+      "q": "スクリプトや拡張機能で影響はありますか。",
+      "a": "トークンを保存して使い回すと、CLIが更新しても古いコピーは更新されません。必要になるたびにgh auth tokenで取得してください。"
+    },
+    {
+      "q": "GitをHTTPSで使う場合は何が必要ですか。",
+      "a": "gh auth setup-gitでGitHub CLIを認証ヘルパーに設定します。キャッシュ系ヘルパーに保存させないため、Git 2.46以降を推奨しています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/"
+  ]
+}
