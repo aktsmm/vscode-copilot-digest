@@ -1,0 +1,74 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "40de93bbeec50194",
+  "title": {
+    "ja": "GitHub Code Quality、有効化の前に課金設定を確認",
+    "subtitleJa": "private / internal リポジトリで有効化するには、Team・Enterprise Cloud の課金設定が必要に",
+    "original": "GitHub Code Quality checks billing before you enable it"
+  },
+  "date": "2026-12-17",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "private / internal リポジトリで GitHub Code Quality を有効にする組織・Enterprise の管理者",
+    "change": "課金が未設定だと有効化できない。GitHub Free では CodeQL スキャンがスキップされる",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "有効化がブロックされたら、課金設定を確認してからもう一度有効化する"
+  },
+  "panels": [
+    {
+      "id": "plans",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub Team / Enterprise Cloud: private・internal で有効化するには課金設定が必要",
+        "GitHub Free: private・internal リポジトリの CodeQL スキャンはスキップされる",
+        "組織所有の public リポジトリは、有料プランや課金設定なしで有効化できる"
+      ]
+    },
+    {
+      "id": "behavior",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "課金のチェックで既存の設定は変わらない",
+        "Free でも、有料プランへ upgrade するか public にすれば同じ設定でスキャンを再開できる",
+        "組織単位で有効化すると、課金チェックに通らないリポジトリはスキップされる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "ブロックされた場合、新規の有効化だけが止まり、有効化済みの設定はそのまま"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Code Quality", "type": "feature", "oneLine": "PR とデフォルト ブランチで品質の問題を検出・修正・報告する機能。" }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Code Quality checks billing before you enable it - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/"
+    },
+    "documents": [
+      { "title": "Enabling GitHub Code Quality - GitHub Docs", "url": "https://docs.github.com/code-security/how-tos/maintain-quality-code/enable-code-quality" }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-17-billing-prerequisites-for-enabling-code-quality-ga/",
+    "https://docs.github.com/code-security/how-tos/maintain-quality-code/enable-code-quality"
+  ],
+  "qa": [
+    { "q": "どのプランで課金設定が必要ですか?", "a": "GitHub Team と GitHub Enterprise Cloud で、private または internal リポジトリに Code Quality を有効にするとき、組織または Enterprise の課金設定が必要です。" },
+    { "q": "GitHub Free ではどうなりますか?", "a": "private / internal リポジトリでは CodeQL スキャンがスキップされます。組織を有料プランにするか、リポジトリを public にすると、同じ設定でスキャンを再開できます。" },
+    { "q": "既存の設定は変わりますか?", "a": "このチェックで既存の設定は変わりません。ブロックされるのは新規の有効化です。" },
+    { "q": "ブロックされたときはどうしますか?", "a": "課金設定を確認し、もう一度 Code Quality の有効化を試します。" },
+    { "q": "public リポジトリでも課金が必要ですか?", "a": "組織所有の public リポジトリは、有料プランや課金設定がなくても Code Quality を有効にできます。" }
+  ]
+}
