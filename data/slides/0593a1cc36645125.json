@@ -1,0 +1,79 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "0593a1cc36645125",
+  "title": {
+    "ja": "GitHub Copilot in Xcode、Xcode 27.3で一般提供開始",
+    "subtitleJa": "ベータ版Xcodeなしで、標準のコーディングアシスタントからCopilotを利用できる",
+    "original": "GitHub Copilot is now generally available in Xcode"
+  },
+  "date": "2026-12-16",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "GitHub Copilot is now generally available in Xcode",
+  "audience": {
+    "who": "Xcodeで開発するGitHub Copilotの利用者（すべてのCopilotプラン）",
+    "change": "Xcode 27.3の組み込みコーディングアシスタントで、ベータ版なしにCopilotを使える",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Xcode 27.3に更新し、Xcode > Settings > IntelligenceでGitHub Copilotを設定する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Xcode 27.3の組み込みコーディングアシスタントでCopilotを利用可能",
+        "ベータ版のXcodeをインストールする必要はない",
+        "すべてのCopilotプランに対応"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Xcode 27.3に更新する",
+        "Xcode > Settings > Intelligence でGitHub Copilotを設定する",
+        "コードの作成、コードベースの探索、複数ファイルにまたがる変更にCopilotのエージェント機能を使える"
+      ]
+    },
+    {
+      "id": "notes",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "既存のGitHub Copilot for Xcode拡張機能も別の選択肢として引き続き利用可能"
+      ]
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Copilot is now generally available in Xcode - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+  ],
+  "qa": [
+    {
+      "q": "どのCopilotプランで使えますか？",
+      "a": "記事では、すべてのCopilotプランに対応するとされています。"
+    },
+    {
+      "q": "使い始めるには何が必要ですか？",
+      "a": "Xcode 27.3に更新し、Xcode > Settings > IntelligenceでGitHub Copilotを設定します。ベータ版のXcodeをインストールする必要はありません。"
+    },
+    {
+      "q": "既存のGitHub Copilot for Xcode拡張機能はどうなりますか？",
+      "a": "既存の拡張機能は、別の選択肢として引き続き利用できます。"
+    },
+    {
+      "q": "フィードバックはどこに送ればよいですか？",
+      "a": "GitHub Copilot for Xcodeリポジトリ、またはApple Feedback Assistantで共有できます。"
+    }
+  ]
+}
