@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T01:50:58.246Z",
+  "latestRun": {
+    "generatedAt": "2026-12-17T01:50:58.246Z",
+    "newEventsCount": 4,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "copilot-whats-new:c31ba942dd28e57b7b33937af98b064b2880d9da556566e3cdc1cffda9c921ac"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:c31ba942dd28e57b7b33937af98b064b2880d9da556566e3cdc1cffda9c921ac",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-17T01:50:52.303Z",
+      "publishedAt": "2026-12-17T01:50:52.297Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 8 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 8,
+        "headings": [],
+        "additions": [
+          "DEC.17ReleaseGitHub Copilot is now generally available in XcodeCopilot",
+          "Copilot",
+          "DEC.16ImprovementGitHub CLI: Expiring tokens by default for new sign-ins×Application SecurityClient AppsAccount Management… +2",
+          "×",
+          "Application Security",
+          "Client Apps",
+          "Account Management",
+          "… +2"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-17T01:50:51.386Z",
+      "publishedAt": "2026-12-17T01:09:56.000Z",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nThe post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-17T01:50:51.446Z",
+      "publishedAt": "2026-12-17T01:09:56.000Z",
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int…\nThe post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-17T01:50:51.446Z",
+      "publishedAt": "2026-12-16T21:58:26.000Z",
+      "title": "GitHub CLI: Expiring tokens by default for new sign-ins",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/",
+      "summary": "Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your browser, GitHub CLI will request short-lived OAuth access tokens by default. Since October, y…\nThe post GitHub CLI: Expiring tokens by default for new sign-ins appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security",
+        "Client Apps",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    }
+  ],
+  "errors": []
+}
