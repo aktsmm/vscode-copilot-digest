@@ -5724,5 +5724,38 @@
       "スクリプトはトークンを保存せず、都度gh auth tokenで取得する",
       "無効化はgh auth login --no-expiringか設定expiring_credentialsをdisabledに"
     ]
+  },
+  "f4c4a9a78fcbc394": {
+    "title": "dotfilesの個人設定をCopilotクラウドで利用可能に",
+    "summary": "個人用のスキル、カスタムエージェント、カスタム指示をdotfilesリポジトリの.copilotディレクトリに置くと、Copilot in the cloudのセッションで使えるようになった。github.comやGitHub Mobileなど、どのクライアントから開始しても同じ設定が反映される。",
+    "why": "ローカルの~/.copilotにある個人設定をクラウドセッションでも使いたい開発者は、dotfilesへの同期を有効にする。",
+    "points": [
+      "dotfilesリポジトリの.copilotはローカルと同じフォルダ構成にする",
+      "Copilot in the cloud設定でdotfilesを選び「Sync your customizations to the cloud」を有効化",
+      "同期した内容はCustomizeページのInstalledタブに表示される",
+      "github.comとGitHub Enterprise Cloudで提供中、Enterprise Server 3.25で対応予定"
+    ]
+  },
+  "40de93bbeec50194": {
+    "title": "Code Quality有効化に課金設定が必須に",
+    "summary": "GitHub TeamとGitHub Enterprise Cloudで、プライベートまたは内部リポジトリのGitHub Code Qualityを有効にするには、組織またはエンタープライズの課金設定が必要になった。既存の設定は変更されない。GitHub Freeでは同種のリポジトリでCodeQLスキャンがスキップされる。",
+    "why": "有料プランで新たにCode Qualityを有効にする管理者は、先に課金設定を済ませておく必要がある。",
+    "points": [
+      "対象はプライベート・内部リポジトリでの新規有効化",
+      "GitHub FreeではCodeQLスキャンがスキップされる",
+      "有料プランへ移行するかリポジトリを公開にすると同じ設定でスキャン再開",
+      "有効化できないときは課金設定を確認して再試行する"
+    ]
+  },
+  "fc244bacdc78d845": {
+    "title": "シークレットリスク評価に企業の公開漏えい数を表示",
+    "summary": "シークレットリスク評価で、GitHubのパブリックモニタリングがエンタープライズに紐づけた漏えいシークレット数を確認できるようになった。GitHub Secret Protectionを使っていなくても表示され、GitHub Enterprise Cloud向けに一般提供されている。",
+    "why": "Enterprise Cloudの管理者は、自社の公開漏えい状況を把握して次の対応を決めるのに使える。",
+    "points": [
+      "GitHub Enterprise Cloudのお客様向けに一般提供",
+      "組織のリスク評価に親エンタープライズの漏えい数が表示される",
+      "閲覧にはエンタープライズ管理者の権限が必要",
+      "組織管理者とセキュリティマネージャーは評価自体は閲覧できるが公開監視データは不可"
+    ]
   }
 }
