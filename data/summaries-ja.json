@@ -5812,5 +5812,38 @@
       "その日にバージョンが見えなければ null か省略され、過去分の補完はない",
       "View Copilot Metrics 権限と Copilot usage metrics ポリシーの有効化が必要"
     ]
+  },
+  "7ff01e4a273d7e4b": {
+    "title": "GitHub MobileのCopilotを単独のポリシーで制御可能に",
+    "summary": "Copilot in GitHub Mobile の利用可否を、エンタープライズ設定から個別に制御できるポリシーが一般提供になった。従来は Copilot in the cloud ポリシーが GitHub.com とモバイルをまとめて管理していたが、モバイル設定はその配下のサブポリシーになった。",
+    "why": "Copilot Business / Enterprise の管理者は、モバイルだけ無効にしたい場合にAI controlsの設定を見直す。",
+    "points": [
+      "Copilot in the cloud のサブポリシーとして提供される",
+      "オフにするまで親ポリシーの値を引き継ぐ",
+      "モバイルのみ無効にして GitHub.com では使い続けられる",
+      "対象は Copilot Business と Copilot Enterprise の管理者"
+    ]
+  },
+  "335585030f1da7f4": {
+    "title": "CodeQLのカスタムクエリをCode Scanningに追加する手順",
+    "summary": "Code Scanning の advanced setup でCodeQLワークフローを設定し、クエリスイートやカスタムクエリを追加する方法の解説。codeql-config.yml の使い方、ビルドモードの選択、不要フォルダの除外、Copilotでクエリやモデルを作る例を扱う。",
+    "why": "デフォルト設定で拾えない自社コード固有のバグを検出したいセキュリティ担当者向けの手順。",
+    "points": [
+      "クエリスイートは default、security-extended、security-and-quality の3種",
+      "init アクションの packs や config-file で外部パックや設定ファイルを指定",
+      "build-mode: manual では filter-sarif で dist や build などの結果を除外",
+      "VS Code の CodeQL Starter Workspace でクエリを作成・検証できる"
+    ]
+  },
+  "35182766d781e081": {
+    "title": "AI Scanが弱い暗号とPQC移行対象のアラートを検出（プレビュー）",
+    "summary": "GitHub code scanning の AI Scan が、弱い暗号の利用と、将来のポスト量子暗号（PQC）移行で見直しが必要な従来型暗号の利用をアラートにするようになった。パブリックプレビューで、AI Scan を使うリポジトリでは既定で有効。",
+    "why": "暗号の利用箇所を洗い出して置換やPQC移行を計画したいリポジトリ管理者は、code scanning のアラートで優先順位を付ける。",
+    "points": [
+      "各アラートは該当コード、検出理由、推奨対応を示す",
+      "完全な暗号インベントリやコンプライアンス評価ではない",
+      "公開リポジトリ、または Code Security か Advanced Security の private/internal リポジトリが対象",
+      "GHES では利用不可。Copilot ライセンスは不要だが、Code Security AI クレジットと Actions 分を消費"
+    ]
   }
 }
