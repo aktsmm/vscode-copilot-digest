@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-18T00:50:56.971Z",
+  "latestRun": {
+    "generatedAt": "2026-12-18T00:50:56.971Z",
+    "newEventsCount": 4,
+    "newEventIds": [
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "github-copilot-blog:https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "copilot-whats-new:95833ca390160a3d35f2004d61594df8c479cd3ddd945a655bd999bcfc36f5ed"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:95833ca390160a3d35f2004d61594df8c479cd3ddd945a655bd999bcfc36f5ed",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-18T00:50:51.842Z",
+      "publishedAt": "2026-12-18T00:50:51.836Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 4 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 4,
+        "headings": [],
+        "additions": [
+          "DEC.17ImprovementList GitHub Code Quality findings with the GitHub MCP serverApplication Security",
+          "Application Security",
+          "DEC.17ImprovementRerun checks and manage reviews from pull request OverviewCollaboration Tools",
+          "Collaboration Tools"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T00:50:51.370Z",
+      "publishedAt": "2026-12-17T23:34:10.000Z",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable.\nThe post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot",
+        "AI",
+        "AI models",
+        "code review",
+        "automation"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T00:50:51.334Z",
+      "publishedAt": "2026-12-17T21:38:38.000Z",
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first.\nThe post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T00:50:51.334Z",
+      "publishedAt": "2026-12-17T20:17:50.000Z",
+      "title": "Rerun checks and manage reviews from pull request Overview",
+      "url": "https://blog.github.com/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/",
+      "summary": "You can now rerun failed checks and manage reviews more easily from the new pull request Overview page.\nThe post Rerun checks and manage reviews from pull request Overview appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Collaboration Tools"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    }
+  ],
+  "errors": []
+}
