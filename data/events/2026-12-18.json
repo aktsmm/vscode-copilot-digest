@@ -1,20 +1,131 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T11:29:14.741Z",
+  "generatedAt": "2026-12-18T18:16:51.197Z",
   "latestRun": {
-    "generatedAt": "2026-12-18T11:29:14.741Z",
+    "generatedAt": "2026-12-18T18:16:51.197Z",
     "newEventsCount": 5,
     "newEventIds": [
-      "github-changelog:https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "github-changelog:https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "copilot-whats-new:9fdf5da589e787568c242985089b28fee9591945f7809e9d7f9bce281fba5841"
+      "github-changelog:https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "github-copilot-blog:https://github.blog/adding-custom-codeql-queries-to-code-scanning",
+      "copilot-whats-new:1d715958cc3a8f732340ea96379861bfeb0fd3698db41bb2af2fe64d0100069b"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:1d715958cc3a8f732340ea96379861bfeb0fd3698db41bb2af2fe64d0100069b",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-18T18:16:45.940Z",
+      "publishedAt": "2026-12-18T18:16:45.936Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 7 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 7,
+        "headings": [],
+        "additions": [
+          "DEC.18ImprovementAI Scan adds alerts for weak and classical cryptographyApplication Security",
+          "Application Security",
+          "DEC.18ImprovementSeparate policy for Copilot in GitHub Mobile×CopilotPlatform Governance… +1",
+          "×",
+          "Copilot",
+          "Platform Governance",
+          "… +1"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/adding-custom-codeql-queries-to-code-scanning",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T18:16:44.087Z",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries.\nThe post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "categories": [
+        "Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T18:16:44.068Z",
+      "publishedAt": "2026-12-18T13:37:18.000Z",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC).\nThe post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T18:16:44.050Z",
+      "publishedAt": "2026-12-18T13:32:36.000Z",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.\nThe post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Platform Governance"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T18:16:44.068Z",
+      "publishedAt": "2026-12-18T13:32:36.000Z",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available.\nThe post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Platform Governance"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
     {
       "eventId": "copilot-whats-new:9fdf5da589e787568c242985089b28fee9591945f7809e9d7f9bce281fba5841",
       "sourceId": "copilot-whats-new",
