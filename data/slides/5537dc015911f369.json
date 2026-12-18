@@ -1,0 +1,87 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "5537dc015911f369",
+  "title": {
+    "ja": "GitHub MCP サーバーで Code Quality の検出結果を一覧取得",
+    "subtitleJa": "list_code_quality_findings ツールで、エージェントが検出結果の探索と対応に着手できる",
+    "original": "List GitHub Code Quality findings with the GitHub MCP server"
+  },
+  "date": "2026-12-17",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "GitHub MCP サーバーと AI エージェントで Code Quality の検出結果を扱いたい開発者",
+    "change": "検出結果の番号を先に調べなくても、エージェントがリポジトリの検出結果を一覧して対応できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "使うなら、MCP サーバー設定で code_quality ツールセットを有効にする"
+  },
+  "panels": [
+    {
+      "id": "what-agents-can-do",
+      "heading": "エージェントにできること",
+      "priority": "core",
+      "items": [
+        "リポジトリの未解決または却下済みの検出結果を一覧する",
+        "新しい順・古い順に並べ、ページ送りで取得する",
+        "get_code_quality_finding に検出結果を渡して詳細を取得し、修正に進む"
+      ]
+    },
+    {
+      "id": "prerequisites",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "MCP サーバー設定で code_quality ツールセットを有効にする",
+        "対象リポジトリで GitHub Code Quality が有効で、検出結果を表示する権限が必要",
+        "Code Quality は GitHub Team と GitHub Enterprise Cloud で利用でき、GitHub Enterprise Server では利用不可"
+      ]
+    },
+    {
+      "id": "examples",
+      "heading": "依頼の例",
+      "priority": "detail",
+      "items": [
+        "このリポジトリの未解決の Code Quality 検出結果を尋ねる",
+        "直近 10 件の検出結果を表示させ、最初の 1 件の修正まで依頼する"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "GitHub Code Quality", "type": "product", "oneLine": "マージ前に品質の問題を見つけ、Copilot による修正をインラインで提案する機能。" },
+    { "term": "code_quality ツールセット", "type": "feature", "oneLine": "GitHub MCP サーバーで Code Quality 関連のツールをまとめて有効にする設定。" }
+  ],
+  "qa": [
+    {
+      "q": "新しく追加されたツールは何ですか？",
+      "a": "GitHub MCP サーバーの list_code_quality_findings ツールです。リポジトリの Code Quality の検出結果を、未解決または却下済みで一覧でき、新しい順・古い順の並べ替えとページ送りに対応します。"
+    },
+    {
+      "q": "使うには何を有効にしますか？",
+      "a": "GitHub MCP サーバーの設定で code_quality ツールセットを有効にします。加えて、対象リポジトリで GitHub Code Quality が有効で、検出結果を表示できる権限が必要です。"
+    },
+    {
+      "q": "どのプランで使えますか？",
+      "a": "GitHub Code Quality は GitHub Team と GitHub Enterprise Cloud で利用できます。GitHub Enterprise Server では利用できません。"
+    },
+    {
+      "q": "一覧した後、詳細や修正はどう進めますか？",
+      "a": "検出結果を既存の get_code_quality_finding ツールに渡して詳細を取得し、その上で修正に取り組めます。検出結果の番号を先に調べる必要はありません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "List GitHub Code Quality findings with the GitHub MCP server - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/"
+    },
+    "documents": [
+      { "title": "GitHub のコード品質 - GitHubドキュメント", "url": "https://docs.github.com/ja/code-security/concepts/code-quality/code-quality" }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+    "https://docs.github.com/ja/code-security/concepts/code-quality/code-quality"
+  ]
+}
