@@ -1,0 +1,84 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "335585030f1da7f4",
+  "title": {
+    "ja": "Code Scanning に独自の CodeQL クエリを追加する手順",
+    "subtitleJa": "高度なセットアップで codeql-config.yml にクエリ スイートやカスタム クエリを指定する",
+    "original": "Adding custom CodeQL queries to Code Scanning"
+  },
+  "date": "2026-12-18",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "自分のコードベース固有のバグ分類を Code Scanning で検出したい開発者",
+    "change": "高度なセットアップで、クエリ スイート、外部パック、自作クエリを CodeQL の構成に追加できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "既定のセットアップで足りない場合に、高度なセットアップへ切り替えて検討する"
+  },
+  "panels": [
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "高度なセットアップは CodeQL のワークフローをリポジトリに追加し、push、pull request、スケジュールなどで実行できる",
+        "queries: security-extended で拡張スイートを、packs: scope/pack で外部クエリ パックを指定する",
+        "config-file: .github/codeql/codeql-config.yml を指定すると、クエリ設定を別ファイルにまとめ、複数リポジトリで共有できる"
+      ]
+    },
+    {
+      "id": "queries",
+      "heading": "クエリの選択と作成",
+      "priority": "core",
+      "items": [
+        "スイートは既定、security-extended、security-and-quality の 3 種類",
+        "codeql pack init でパックを作り、VS Code の CodeQL Starter Workspace でクエリを書いてテストする",
+        "Copilot にクエリやモデルの提案を依頼でき、生成したパックは高度なセットアップに追加できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "build-mode: manual では paths-ignore の代わりに filter-sarif で結果を絞り込む",
+        "action のバージョンはロックファイルか commit SHA で固定することが推奨される"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "高度なセットアップ", "type": "feature", "oneLine": "CodeQL のワークフローをリポジトリに追加し、Actions として自由に構成できる方式。" },
+    { "term": "CodeQL パック", "type": "feature", "oneLine": "qlpack.yml を持つディレクトリで、クエリのパッケージ化とバージョン管理に使う。" }
+  ],
+  "qa": [
+    {
+      "q": "既定のセットアップと高度なセットアップの違いは?",
+      "a": "既定のセットアップは言語、クエリ スイート、スキャンのトリガーを自動で選びます。高度なセットアップは CodeQL のワークフローをリポジトリに追加し、Actions と同様に構成を変更できます。"
+    },
+    {
+      "q": "拡張クエリ スイートはどう指定する?",
+      "a": "github/codeql-action/init の with に queries: security-extended を書きます。外部のクエリ パックは packs: scope/pack で指定します。"
+    },
+    {
+      "q": "クエリ設定を複数リポジトリで共有できる?",
+      "a": "config-file で別ファイルの codeql-config.yml を指定でき、記事では組織内の複数リポジトリで同じ設定ファイルを使うことも可能と説明しています。"
+    },
+    {
+      "q": "Copilot で CodeQL クエリは作れる?",
+      "a": "脅威モデルなどをプロンプトに与えると、Copilot がクエリやモデルを含む QL パックを提案できます。記事では openapi-backend の例が紹介されています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Adding custom CodeQL queries to Code Scanning - The GitHub Blog",
+      "url": "https://github.blog/security/adding-custom-codeql-queries-to-code-scanning/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/security/adding-custom-codeql-queries-to-code-scanning/"
+  ]
+}
