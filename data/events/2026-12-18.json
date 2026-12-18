@@ -1,19 +1,100 @@
 {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18T00:50:56.971Z",
+  "generatedAt": "2026-12-18T11:29:14.741Z",
   "latestRun": {
-    "generatedAt": "2026-12-18T00:50:56.971Z",
-    "newEventsCount": 4,
+    "generatedAt": "2026-12-18T11:29:14.741Z",
+    "newEventsCount": 5,
     "newEventIds": [
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview",
-      "github-copilot-blog:https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "copilot-whats-new:95833ca390160a3d35f2004d61594df8c479cd3ddd945a655bd999bcfc36f5ed"
+      "github-changelog:https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "github-changelog:https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "copilot-whats-new:9fdf5da589e787568c242985089b28fee9591945f7809e9d7f9bce281fba5841"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:9fdf5da589e787568c242985089b28fee9591945f7809e9d7f9bce281fba5841",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-18T11:29:10.263Z",
+      "publishedAt": "2026-12-18T11:29:10.257Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 7 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 7,
+        "headings": [],
+        "additions": [
+          "DEC.18ImprovementCorrected VS Code agent counts in Copilot usage metrics×CopilotEnterprise Management ToolsAccount Management… +2",
+          "×",
+          "Copilot",
+          "Enterprise Management Tools",
+          "Account Management",
+          "… +2",
+          "DEC.18ImprovementGitHub Copilot app versions now available in the usage metrics API×CopilotEnterprise Management ToolsAccount Management… +2"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T11:29:07.177Z",
+      "publishedAt": "2026-12-18T00:58:37.000Z",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.\nThe post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Enterprise Management Tools",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T11:29:07.194Z",
+      "publishedAt": "2026-12-18T00:58:37.000Z",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has.\nThe post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Enterprise Management Tools",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    },
     {
       "eventId": "copilot-whats-new:95833ca390160a3d35f2004d61594df8c479cd3ddd945a655bd999bcfc36f5ed",
       "sourceId": "copilot-whats-new",
@@ -52,6 +133,44 @@
         "February 2026"
       ],
       "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T11:29:07.178Z",
+      "publishedAt": "2026-12-18T00:46:43.000Z",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.\nThe post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Enterprise Management Tools",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-18T11:29:07.194Z",
+      "publishedAt": "2026-12-18T00:46:43.000Z",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports.\nThe post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Copilot",
+        "Enterprise Management Tools",
+        "Account Management"
+      ],
+      "isFutureDated": false,
+      "score": 1
     },
     {
       "eventId": "github-copilot-blog:https://github.blog/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
