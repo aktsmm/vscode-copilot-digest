@@ -1,0 +1,79 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "871133923398b959",
+  "title": {
+    "ja": "プルリクエスト Overview からのチェック再実行とレビュー管理",
+    "subtitleJa": "失敗したチェックの再実行とレビューの却下を、Overview ページから直接行える",
+    "original": "Rerun checks and manage reviews from pull request Overview"
+  },
+  "date": "2026-12-17",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "The Overview page is available in public preview on GitHub Free, Team, and Enterprise plans.",
+  "audience": {
+    "who": "新しいプルリクエスト Overview ページを使う開発者とレビュー管理者",
+    "change": "詳細ページを開かずに失敗したジョブを再実行でき、レビューカードから直接レビューを却下できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "ヘッダーの「Try the Overview page」ボタンで参加し、試してフィードバックを送る"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Overview ページはパブリックプレビュー。GitHub Free、Team、Enterprise で利用可能",
+        "ヘッダーの ✨ Try the Overview page ボタンで参加。同じメニューで従来の Overview に戻せる"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "チェック再実行: Overview で Checks を展開し、失敗したチェック横のメニューから Re-run job を選ぶ",
+        "再実行はリポジトリへの書き込み権限があり、対象のジョブである場合に使える",
+        "レビュー却下: Comments のレビューカード右上の More actions (…) から Dismiss review を選び、理由を入力する。理由は却下されたレビューに表示される"
+      ]
+    },
+    {
+      "id": "fixes",
+      "heading": "修正・復旧された動作",
+      "priority": "detail",
+      "items": [
+        "説明の Edited から過去の版を確認でき、最終編集時刻も正しくなった",
+        "Copilot のレビュー要約に 👍/👎 でフィードバックを送れる。削除されたブランチは Activity の Restore で復元できる場合がある"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "Overview ページは GitHub Free、Team、Enterprise の各プランでパブリックプレビューとして利用できます。"
+    },
+    {
+      "q": "新しい Overview ページはどうやって有効にしますか？",
+      "a": "ヘッダーの「Try the Overview page」ボタンを選びます。プレビュー中は同じメニューから従来の Overview に戻せます。"
+    },
+    {
+      "q": "失敗したチェックの再実行に必要な権限は？",
+      "a": "リポジトリへの書き込み権限が必要です。Checks を展開し、失敗したチェック横のメニューから Re-run job を選びます。対象は再実行可能なジョブです。"
+    },
+    {
+      "q": "レビューの却下はどこからできますか？",
+      "a": "却下の権限があれば、Comments のレビューカード右上の More actions メニューから Dismiss review を選び、理由を入力します。理由は却下されたレビューに表示されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Rerun checks and manage reviews from pull request Overview - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-17-pull-request-overview-page-improvements-public-preview/"
+  ]
+}
