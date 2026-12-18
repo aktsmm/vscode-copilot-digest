@@ -1,0 +1,98 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "35182766d781e081",
+  "title": {
+    "ja": "AI Scan に弱い暗号と従来型暗号のアラートを追加",
+    "subtitleJa": "弱い暗号の利用箇所と PQC 移行前に見直す従来型暗号を、code scanning アラートで検出",
+    "original": "AI Scan adds alerts for weak and classical cryptography"
+  },
+  "date": "2026-12-18",
+  "topic": "GitHub Platform",
+  "status": "preview",
+  "statusEvidence": "These detections are in public preview on GitHub.com and are enabled by default for repositories that use AI Scan.",
+  "audience": {
+    "who": "AI Scan を使うリポジトリの管理者・セキュリティ担当者",
+    "change": "弱い暗号と PQC 移行前に見直すべき従来型暗号が、理由と推奨対応つきのアラートとして出る",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "code scanning アラートで検出結果を確認し、修正と PQC 移行の優先順位づけに使う"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "GitHub.com でパブリックプレビュー。AI Scan を使うリポジトリで既定で有効",
+        "公開リポジトリ、または GitHub Code Security / Advanced Security のある非公開・内部リポジトリで利用可能",
+        "GitHub Enterprise Server では利用不可。Copilot ライセンスは不要"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "検出内容と使い方",
+      "priority": "core",
+      "items": [
+        "弱い暗号: 置き換えやより安全な設定が必要な可能性がある利用箇所を検出",
+        "従来型暗号: 現時点で弱くなくても、PQC 移行の計画時に見直す対象を検出",
+        "各アラートは該当コードや設定、検出理由、調査・変更の推奨を示す"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "アラートは出発点であり、完全な暗号の棚卸しやコンプライアンス評価ではない",
+        "各スキャンで Code Security AI クレジットと GitHub Actions 分を消費する"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "PQC",
+      "type": "term",
+      "oneLine": "post-quantum cryptography。ポスト量子暗号への移行を指す"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Copilot ライセンスは必要ですか",
+      "a": "必要ありません。AI Scan は公開リポジトリ、または GitHub Code Security / Advanced Security のある非公開・内部の組織リポジトリで使えます。"
+    },
+    {
+      "q": "有効化の操作は必要ですか",
+      "a": "これらの検出は、AI Scan を有効にしているリポジトリで既定でオンです。結果はリポジトリの code scanning アラートで確認します。"
+    },
+    {
+      "q": "費用はかかりますか",
+      "a": "各スキャンで Code Security AI クレジットと GitHub Actions 分を消費します。詳細は AI Scan のドキュメントの課金の項を参照してください。"
+    },
+    {
+      "q": "暗号の棚卸しや監査の代わりになりますか",
+      "a": "なりません。アラートは出発点であり、完全な暗号の棚卸しやコンプライアンス評価ではないと記事に明記されています。"
+    },
+    {
+      "q": "GitHub Enterprise Server で使えますか",
+      "a": "使えません。この検出は GitHub.com のパブリックプレビューで、GitHub Enterprise Server では利用できません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "AI Scan adds alerts for weak and classical cryptography - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/"
+    },
+    "documents": [
+      {
+        "title": "AI Scan for a repository's backlog - GitHub Docs",
+        "url": "https://docs.github.com/code-security/concepts/code-scanning/ai-scan-for-repositories"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+    "https://docs.github.com/code-security/concepts/code-scanning/ai-scan-for-repositories"
+  ]
+}
