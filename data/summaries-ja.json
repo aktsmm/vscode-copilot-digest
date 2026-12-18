@@ -5790,5 +5790,27 @@
       "Free・Team・Enterprise の各プランで利用でき、クラシック表示に戻せる",
       "Reviewers 一覧は提案の読み込み後に表示され、名前がずれなくなった"
     ]
+  },
+  "f7984861a185681c": {
+    "title": "VS Code のエージェント編集の二重計上を修正",
+    "summary": "Copilot usage metrics で、VS Code のエージェント編集が agent_edit と chat_panel_agent_mode に二重集計される不具合が修正された。2026年12月11日分のレポートから、編集は agent_edit のみで1回数えられる。実際の利用量は変わらない。",
+    "why": "VS Code の指標を使う管理者は、修正前後で数値が下がる点を踏まえて推移を読む必要がある。",
+    "points": [
+      "chat_panel_agent_mode の loc_added_sum と loc_deleted_sum が減少する",
+      "編集がプロンプトとして数えられなくなり user_initiated_interaction_count も減る",
+      "対象は enterprise・organization・user の 1日/28日レポート",
+      "12月10日以前は補正されず、28日集計では新旧の数え方が混在する。課金には影響しない"
+    ]
+  },
+  "757af6d81012d1a5": {
+    "title": "利用メトリクスAPIで Copilot app のバージョンを取得可能に",
+    "summary": "ユーザー別の Copilot 利用メトリクスレポートに totals_by_copilot_app.last_known_app_version が追加された。その日にユーザーで確認された最新の Copilot app バージョンが、app_version と UTC の sampled_at 付きで返る。",
+    "why": "管理者は app の展開状況の追跡や旧バージョン利用者の特定、問題調査時のバージョン確認に使える。",
+    "points": [
+      "対象は enterprise と organization のユーザー別1日レポートと28日レポートの日次レコード",
+      "集計レポートには含まれない",
+      "その日にバージョンが見えなければ null か省略され、過去分の補完はない",
+      "View Copilot Metrics 権限と Copilot usage metrics ポリシーの有効化が必要"
+    ]
   }
 }
