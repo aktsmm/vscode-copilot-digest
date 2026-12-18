@@ -1,0 +1,92 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "f7984861a185681c",
+  "title": {
+    "ja": "Copilot 使用状況メトリクスで、VS Code エージェントの二重カウントを修正",
+    "subtitleJa": "2026-12-11 分のレポートから、VS Code のエージェント編集は agent_edit のみで 1 回計上",
+    "original": "Corrected VS Code agent counts in Copilot usage metrics"
+  },
+  "date": "2026-12-17",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot 使用状況メトリクスを参照する Enterprise・Organization の管理者",
+    "change": "chat_panel_agent_mode の行数と対話数、および全体の合計値が減る。実際の利用量は変わらない",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "12 月 10 日以前と 12 月 11 日以降の値が混在する期間は、集計の比較に注意する"
+  },
+  "beforeAfter": {
+    "before": "VS Code のエージェント編集が agent_edit と chat_panel_agent_mode の両方で計上されていた",
+    "after": "2026-12-11 分のレポートから、各編集は agent_edit のみで 1 回計上される"
+  },
+  "panels": [
+    {
+      "id": "what-changes",
+      "heading": "変わる数値",
+      "priority": "core",
+      "items": [
+        "chat_panel_agent_mode: loc_added_sum と loc_deleted_sum が減る（重複行がなくなるため）",
+        "chat_panel_agent_mode: user_initiated_interaction_count も減る（編集をプロンプトに数えない）",
+        "agent_edit の loc_added_sum と loc_deleted_sum はほぼ同じ。全体の合計 3 項目は減る"
+      ]
+    },
+    {
+      "id": "scope",
+      "heading": "対象範囲と前提",
+      "priority": "core",
+      "items": [
+        "Enterprise・Organization・ユーザーの各レポートで、1 日分・28 日分の両方が対象",
+        "閲覧: Enterprise owner・billing manager、Organization owner、Copilot Metrics 閲覧権限のカスタム ロール",
+        "Copilot usage metrics ポリシーの有効化が必要"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "9 月中旬ごろ〜12 月 10 日のレポートは二重カウントのまま。28 日分や週次・月次の合計は混在する",
+        "請求には影響しない。変わったのはメトリクスの数え方のみ"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "agent_edit", "type": "feature", "oneLine": "修正後に VS Code のエージェント編集が計上される機能区分。" },
+    { "term": "chat_panel_agent_mode", "type": "feature", "oneLine": "修正前に agent_edit と重複して編集が計上されていた機能区分。" }
+  ],
+  "qa": [
+    {
+      "q": "利用状況そのものが減ったのですか。",
+      "a": "いいえ。開発者の実際の Copilot 利用は変わっておらず、数え方だけが変わりました。"
+    },
+    {
+      "q": "いつの分から修正されますか。",
+      "a": "2026 年 12 月 11 日分のレポートからです。それ以前の日は修正されず、9 月中旬ごろから 12 月 10 日までは二重カウントが残ります。"
+    },
+    {
+      "q": "なぜ二重カウントが起きたのですか。",
+      "a": "2026 年 9 月中旬に VS Code のエージェント モードが Copilot SDK に移行し、SDK と既存の編集テレメトリの両方で報告されたためです。現在は SDK のみで数えます。"
+    },
+    {
+      "q": "請求への影響はありますか。",
+      "a": "ありません。請求には影響せず、使用状況メトリクスの数え方のみが変わりました。"
+    },
+    {
+      "q": "28 日分のレポートはどう見ればよいですか。",
+      "a": "修正前の日が期間から外れるまで、28 日分や週次・月次の合計には修正前と修正後の値が混在します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Corrected VS Code agent counts in Copilot usage metrics - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/"
+  ]
+}
