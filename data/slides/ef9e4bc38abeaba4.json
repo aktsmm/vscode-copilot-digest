@@ -1,0 +1,89 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "ef9e4bc38abeaba4",
+  "title": {
+    "ja": "Copilot Fusion のモデル選択と、Copilot Day の質問 12 件への回答",
+    "subtitleJa": "Fusion はタスクごとにモデルを選び、追加料金なし。Adaptive レビューは 2027-01-14 から既定",
+    "original": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day"
+  },
+  "date": "2026-12-18",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot Fusion、コード レビュー、自動化、クラウド サンドボックスを使う開発者と管理者",
+    "change": "Fusion は選択した effort でモデルを選び、使った分のモデル料金のみ。Adaptive レビューが GA",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "Adaptive レビューの最大 effort やモデル ポリシー、予算を見直しておく",
+    "deadline": "2027-01-14"
+  },
+  "timeline": [
+    { "when": "2026-12-31 まで", "label": "Fusion の利用と Adaptive の自動レビューが 30% 割引" },
+    { "when": "2027-01-14", "label": "Adaptive が既定のレビュー effort になる" }
+  ],
+  "panels": [
+    {
+      "id": "fusion",
+      "heading": "Copilot Fusion の仕組み",
+      "priority": "core",
+      "items": [
+        "タスクの必要性と effort に応じて、Single・Cascade・Critique のいずれかでモデルを選ぶ",
+        "プランに含まれ、組織が許可したモデルだけが対象。Fusion 自体に追加料金はなく、呼んだモデルの通常料金を支払う",
+        "High と Max は複数モデルを呼ぶため、Standard より AI クレジットを使う場合がある",
+        "どのモデルが応答したかは、応答下の effort にホバーして確認できる"
+      ]
+    },
+    {
+      "id": "review",
+      "heading": "コード レビューと管理",
+      "priority": "core",
+      "items": [
+        "Adaptive は PR ごとに Lite・Balanced・Max を選び、設定した最大 effort を超えない",
+        "AI クレジットの目安は Lite $0.25、Balanced $1.50、Max $10",
+        "シークレット保護 AI スキャン、依存関係の脆弱性、ライセンス確認は GA で、既定はオフ"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Enterprise 管理者が Max に必要なモデルを無効にすると、Max はモデル ピッカーから消える",
+        "自動化は、すべての有料プランのプライベート・内部リポジトリで使える"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Cascade", "type": "term", "oneLine": "効率的なモデルが下書きし、judge が承認するか上位モデルに引き上げる方式。" },
+    { "term": "Critique", "type": "term", "oneLine": "1 つのモデルの下書きを他のモデルが並列にレビューし、元のモデルが修正する方式。" }
+  ],
+  "references": {
+    "source": {
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+    }
+  },
+  "qa": [
+    {
+      "q": "Copilot Fusion に追加料金はかかりますか。",
+      "a": "Fusion 自体に追加料金はありません。呼び出した各モデルの通常料金を支払います。High と Max は 1 タスクで複数モデルを呼ぶことがあり、Standard より AI クレジットを使う場合があります。2026-12-31 まで Fusion の利用は 30% 割引です。"
+    },
+    {
+      "q": "Fusion が使うモデルを制御できますか。",
+      "a": "プランに含まれ組織が許可したモデルだけから選ばれます。Enterprise 管理者は、Fusion だけでモデルを無効にできます。Max に必要なモデルを無効にすると、Max はモデル ピッカーに表示されなくなります。"
+    },
+    {
+      "q": "Adaptive レビューはいつから既定になりますか。",
+      "a": "2027-01-14 から、他の設定で effort が決まらない場所で Adaptive が既定になります。Adaptive は PR ごとに Lite・Balanced・Max を選び、企業・組織・リポジトリで設定した最大 effort を超えません。"
+    },
+    {
+      "q": "レビュー effort ごとの費用の目安は。",
+      "a": "平均的な 1 回のレビューで使う AI クレジットの見込みは Lite が $0.25、Balanced が $1.50、Max が $10 です。新しい 3 つのセキュリティ機能は既定でオフで、有効にするとレビューの AI クレジットが増えます。"
+    }
+  ],
+  "evidence": [
+    "https://github.blog/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+  ]
+}
