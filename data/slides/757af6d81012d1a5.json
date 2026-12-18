@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "757af6d81012d1a5",
+  "title": {
+    "ja": "使用状況メトリクス API に Copilot アプリのバージョンが追加",
+    "subtitleJa": "ユーザー別レポートで、各ユーザーが最後に使った Copilot アプリのバージョンを取得できる",
+    "original": "GitHub Copilot app versions now available in the usage metrics API"
+  },
+  "date": "2026-12-17",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot 使用状況メトリクス API を使う、Enterprise / 組織の管理者",
+    "change": "ユーザー別レポートの totals_by_copilot_app.last_known_app_version でアプリ バージョンを確認できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "ロールアウトの追跡や旧バージョンの特定に使うなら、ユーザー別レポートでこのフィールドを参照する"
+  },
+  "panels": [
+    {
+      "id": "what-is-added",
+      "heading": "追加されたフィールド",
+      "priority": "core",
+      "items": [
+        "totals_by_copilot_app.last_known_app_version が追加された",
+        "その日にユーザーが使った最新の Copilot アプリ バージョンを、app_version と UTC の sampled_at で返す",
+        "用途は、アプリのロールアウト追跡、旧バージョンのユーザーの特定、トラブルシュート時の確認"
+      ]
+    },
+    {
+      "id": "scope-access",
+      "heading": "対象範囲と権限",
+      "priority": "core",
+      "items": [
+        "Enterprise と組織の、ユーザー別 1 日レポートと、28 日ユーザー別レポートの日次レコードが対象。集計レポートには含まれない",
+        "Enterprise owner、Enterprise billing manager、組織 owner、View Copilot Metrics を持つカスタム ロールのユーザーが利用できる",
+        "Copilot 使用状況メトリクス ポリシーを有効にしておく必要がある"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "その日にアプリのバージョンが確認できなかったユーザーは、値が null または省略される",
+        "過去分の補完（バックフィル）はない"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "last_known_app_version", "type": "feature", "oneLine": "その日に確認できた最新の Copilot アプリ バージョン（app_version と sampled_at）を持つフィールド。" }
+  ],
+  "qa": [
+    {
+      "q": "どのレポートで使えますか。",
+      "a": "Enterprise と組織のユーザー別 1 日レポート、および 28 日ユーザー別レポートの日次レコードです。集計レポートには含まれません。"
+    },
+    {
+      "q": "誰がこの情報を取得できますか。",
+      "a": "Enterprise owner、Enterprise billing manager、組織 owner、View Copilot Metrics を付与するカスタム ロールを持つユーザーです。Copilot 使用状況メトリクス ポリシーの有効化も必要です。"
+    },
+    {
+      "q": "バージョンが取得できない日はどうなりますか。",
+      "a": "その日にアプリのバージョンが確認できなかったユーザーでは、フィールドは null または省略されます。過去分のバックフィルはありません。"
+    },
+    {
+      "q": "何に使えますか。",
+      "a": "アプリのロールアウトの追跡、旧バージョンを使っているユーザーの特定、トラブルシュート時のバージョン確認に使えます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Copilot app versions now available in the usage metrics API - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/"
+    },
+    "documents": [
+      { "title": "Copilot使用状況メトリックの REST API エンドポイント - GitHubドキュメント", "url": "https://docs.github.com/ja/rest/copilot/copilot-usage-metrics" }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+    "https://docs.github.com/rest/copilot/copilot-usage-metrics"
+  ]
+}
