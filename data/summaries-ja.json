@@ -5757,5 +5757,38 @@
       "閲覧にはエンタープライズ管理者の権限が必要",
       "組織管理者とセキュリティマネージャーは評価自体は閲覧できるが公開監視データは不可"
     ]
+  },
+  "5537dc015911f369": {
+    "title": "GitHub MCPサーバーで Code Quality の指摘を一覧取得可能に",
+    "summary": "GitHub MCP サーバーに list_code_quality_findings ツールが追加された。リポジトリの未対応または却下済みの Code Quality 指摘を、AI エージェントが番号を調べなくても一覧できる。新しい順・古い順の並べ替えとページ送りに対応する。",
+    "why": "Code Quality の指摘をエージェントに整理・修正させたいチームは、code_quality ツールセットを有効にする。",
+    "points": [
+      "MCP サーバー設定で code_quality ツールセットを有効にする",
+      "個別の詳細は既存の get_code_quality_finding に指摘を渡して取得",
+      "対象リポジトリで GitHub Code Quality が有効で、閲覧権限が必要",
+      "Team と Enterprise Cloud で利用可、Enterprise Server は非対応"
+    ]
+  },
+  "ef9e4bc38abeaba4": {
+    "title": "Copilot Fusion のモデル選択方式と Copilot Day のQ&Aを公開",
+    "summary": "GitHub Copilot Day の質問への回答記事。Copilot Fusion はタスクと選択した effort レベルに応じ、Single・Cascade・Critique の3方式でモデルを選ぶ。Fusion 自体は追加料金なしで、呼び出したモデルの料金がかかる。コードレビューの Adaptive effort なども説明されている。",
+    "why": "Fusion やコードレビューの費用を管理する管理者は、モデルポリシーとレビュー effort の上限を見直したい。",
+    "points": [
+      "Fusion の利用は12月31日まで30%割引、Adaptive の自動レビューも同様",
+      "2027年1月14日から Adaptive がレビュー effort の既定値になる",
+      "High と Max は複数モデルを呼ぶため Standard より AI クレジットを多く使う",
+      "Tailscale 接続は Agents シークレット COPILOT_TAILSCALE_AUTH_KEY で設定"
+    ]
+  },
+  "871133923398b959": {
+    "title": "PR の Overview から失敗チェックの再実行とレビュー却下が可能に",
+    "summary": "新しい pull request Overview ページ（パブリックプレビュー）で、Checks を展開して失敗ジョブを Re-run job で再実行でき、Comments のレビューカードから Dismiss review で理由付きで却下できるようになった。説明の編集履歴表示や Copilot レビューへの評価、ブランチの Restore なども加わった。",
+    "why": "PR を日常的にレビューする人は、ヘッダーの Try the Overview page から試して使い勝手を確認するとよい。",
+    "points": [
+      "Re-run job はリポジトリの書き込み権限があり対象ジョブの場合に使える",
+      "レビュー却下は More actions メニューから理由を入力して実行",
+      "Free・Team・Enterprise の各プランで利用でき、クラシック表示に戻せる",
+      "Reviewers 一覧は提案の読み込み後に表示され、名前がずれなくなった"
+    ]
   }
 }
