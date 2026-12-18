@@ -1,0 +1,107 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "7ff01e4a273d7e4b",
+  "title": {
+    "ja": "GitHub Mobile 向け Copilot の独立したポリシー",
+    "subtitleJa": "Copilot in the cloud の子ポリシーとして、モバイルだけを無効にできる",
+    "original": "Separate policy for Copilot in GitHub Mobile"
+  },
+  "date": "2026-12-18",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "The policy is generally available.",
+  "audience": {
+    "who": "Copilot Business / Copilot Enterprise を管理する Enterprise の管理者",
+    "change": "GitHub.com は使えるまま、GitHub Mobile の Copilot だけを Enterprise の設定で無効にできる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "AI controls でモバイルのポリシーを確認し、必要なら無効にする"
+  },
+  "beforeAfter": {
+    "before": "Copilot in the cloud ポリシーが GitHub.com と GitHub Mobile をまとめて管理していた",
+    "after": "モバイルの設定がその配下に独立し、モバイルだけを無効にできる"
+  },
+  "panels": [
+    {
+      "id": "scope",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "対象は Copilot Business と Copilot Enterprise の管理者",
+        "モバイルの設定は Enterprise の AI controls にある",
+        "親の Copilot in the cloud の値を、オフにするまで引き継ぐ"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "AI controls > Copilot > Configure features & clients を開く",
+        "Copilot in the cloud の下で、GitHub Mobile のポリシーを選ぶ",
+        "選択肢は Let organizations decide / Enabled everywhere / Disabled everywhere"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "親と子の両方のポリシーが許可した場合だけ、モバイルで使える",
+        "Disabled everywhere でも、ほかの Copilot in the cloud の利用は影響を受けない"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "従来のモバイル用ポリシーの選択は復元されず、初期値は有効",
+        "無効にしても、開いているセッションは再接続かアプリの再起動まで続けられる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Copilot in the cloud", "type": "feature", "oneLine": "GitHub の Web、GitHub Mobile、Copilot CLI、Copilot アプリでクラウド セッションを開始・再開できる連携機能。" }
+  ],
+  "qa": [
+    {
+      "q": "モバイルだけを無効にできますか。",
+      "a": "はい。Copilot in GitHub Mobile は Copilot in the cloud の子ポリシーで、無効にしてもほかの Copilot in the cloud の利用は影響を受けません。"
+    },
+    {
+      "q": "設定はどこにありますか。",
+      "a": "Enterprise の AI controls > Copilot > Configure features & clients です。Copilot in the cloud の下で GitHub Mobile のポリシーを選びます。"
+    },
+    {
+      "q": "ポリシーにはどんな選択肢がありますか。",
+      "a": "Let organizations decide、Enabled everywhere、Disabled everywhere の 3 つです。Enabled everywhere と Disabled everywhere では、組織のオーナーは変更できません。"
+    },
+    {
+      "q": "以前のモバイル設定はどうなりますか。",
+      "a": "モバイルのポリシーは有効の状態で始まり、以前のモバイル用ポリシーの選択は復元されません。Enterprise の AI controls で現在の設定を確認してください。"
+    },
+    {
+      "q": "無効にすると、開いているセッションはどうなりますか。",
+      "a": "アプリで既に開いているセッションは、再接続するか、ユーザーがアプリを開き直すまで続けられます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Separate policy for Copilot in GitHub Mobile - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/"
+    },
+    "documents": [
+      {
+        "title": "Managing GitHub Copilot in the cloud for your enterprise or organization - GitHub Docs",
+        "url": "https://docs.github.com/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/manage-copilot-in-the-cloud"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+    "https://docs.github.com/copilot/how-tos/administer-copilot/manage-for-enterprise/manage-agents/manage-copilot-in-the-cloud"
+  ]
+}
