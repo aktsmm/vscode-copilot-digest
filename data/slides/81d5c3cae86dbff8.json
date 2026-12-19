@@ -1,0 +1,90 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "81d5c3cae86dbff8",
+  "title": {
+    "ja": "GitHub Copilotの2モデル、12月18日に廃止",
+    "subtitleJa": "Kimi K3 と MAI-Code-1.1-Flash を全Copilot体験で廃止、後継モデルへ移行",
+    "original": "GitHub Copilot models deprecated on December 18, 2026"
+  },
+  "date": "2026-12-18",
+  "topic": "GitHub Copilot",
+  "status": "retirement",
+  "statusEvidence": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences",
+  "audience": {
+    "who": "対象モデルをワークフローや連携で指定している開発者と、組織のCopilot管理者",
+    "change": "Kimi K3 と MAI-Code-1.1-Flash が2026年12月18日にCopilot全体で廃止された",
+    "changeNature": "breaking"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "ワークフローと連携先のモデル指定を後継モデルへ切り替える",
+    "deadline": "2026-12-18"
+  },
+  "timeline": [
+    {
+      "when": "2026-11-13",
+      "label": "廃止を予告（Kimi K3）"
+    },
+    {
+      "when": "2026-12-18",
+      "label": "対象モデルを廃止"
+    }
+  ],
+  "panels": [
+    {
+      "id": "models",
+      "heading": "対象モデルと後継",
+      "priority": "core",
+      "items": [
+        "Kimi K3 は Kimi K3.1 Pro へ移行",
+        "MAI-Code-1.1-Flash は MAI Code 2 Flash へ移行",
+        "対象は Copilot Chat、インライン編集、ask／agent モード、コード補完を含む全体験"
+      ]
+    },
+    {
+      "id": "admin-action",
+      "heading": "切り替えの準備",
+      "priority": "core",
+      "items": [
+        "Business／Enterprise 管理者はモデルポリシーで後継モデルの有効化が必要な場合がある",
+        "有効化すると VS Code と github.com のモデルセレクターに表示される"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "廃止済みモデルを削除する操作は不要",
+        "Kimi K3 の廃止日は後に12月18日へ変更された"
+      ]
+    }
+  ],
+  "qa": [
+    {
+      "q": "どのモデルが廃止されましたか",
+      "a": "Kimi K3 と MAI-Code-1.1-Flash の2つで、廃止日はどちらも2026年12月18日です。Copilot Chat、インライン編集、askとagentモード、コード補完を含む全体験が対象です。"
+    },
+    {
+      "q": "移行先はどのモデルですか",
+      "a": "Kimi K3 は Kimi K3.1 Pro、MAI-Code-1.1-Flash は MAI Code 2 Flash が推奨の代替モデルとして案内されています。"
+    },
+    {
+      "q": "Business／Enterprise管理者がすることはありますか",
+      "a": "後継モデルを使うには、Copilot設定のモデルポリシーで該当モデルが有効になっているか確認し、必要なら有効化します。有効化後はVS Codeとgithub.comのモデルセレクターに表示されます。"
+    },
+    {
+      "q": "廃止されたモデルを削除する必要はありますか",
+      "a": "ありません。廃止モデルを削除する操作は不要です。ワークフローや連携のモデル指定を、サポートされているモデルへ更新してください。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Copilot models deprecated on December 18, 2026 - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/"
+  ]
+}
