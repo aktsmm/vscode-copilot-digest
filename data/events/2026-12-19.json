@@ -1,16 +1,12 @@
 {
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T00:45:37.664Z",
+  "generatedAt": "2026-12-19T10:54:38.610Z",
   "latestRun": {
-    "generatedAt": "2026-12-19T00:45:37.664Z",
-    "newEventsCount": 6,
+    "generatedAt": "2026-12-19T10:54:38.610Z",
+    "newEventsCount": 2,
     "newEventIds": [
-      "github-changelog:https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "github-changelog:https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
-      "copilot-whats-new:8bc4b890a56bd1cdddaaadaa926237f523953c018d241bbb5b5237608a4e8aef"
+      "vscode-updates:ac69a917660dc642c9dd92314810e5226943eb7ba222a947fd0ed8c213232190",
+      "vscode-docs-agents-nav:cdc6d056be13128ea4b5e775e5787e0d8f244eb9d52860b6213cdb7ba38bac51"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
@@ -146,6 +142,69 @@
       ],
       "isFutureDated": false,
       "score": 5
+    },
+    {
+      "eventId": "vscode-updates:ac69a917660dc642c9dd92314810e5226943eb7ba222a947fd0ed8c213232190",
+      "sourceId": "vscode-updates",
+      "sourceName": "VS Code Updates",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-19T10:54:18.719Z",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "title": "VS Code Updates changed",
+      "url": "https://code.visualstudio.com/updates/",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [
+          "Downloads for 1.151.1"
+        ],
+        "additions": [
+          "Update 1.151.1: The update addresses these security issues.",
+          "H2: Downloads for 1.151.1"
+        ]
+      },
+      "headings": [
+        "Visual Studio Code 1.151",
+        "Downloads for 1.151.1",
+        "Release highlights",
+        "Agent sessions",
+        "GitHub Environments are generally available",
+        "Automations on GitHub environments (Preview)",
+        "Run scheduled automations with no connected clients (Preview)",
+        "Mark all quick chats as done",
+        "Computer use in cloud sessions (Preview)",
+        "Forward ports from cloud sessions (Preview)",
+        "Agents",
+        "Run Dev Containers with Apple container (Experimental)"
+      ],
+      "score": 3
+    },
+    {
+      "eventId": "vscode-docs-agents-nav:cdc6d056be13128ea4b5e775e5787e0d8f244eb9d52860b6213cdb7ba38bac51",
+      "sourceId": "vscode-docs-agents-nav",
+      "sourceName": "VS Code Docs / Agents (new pages)",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-19T10:54:20.711Z",
+      "publishedAt": "2026-12-19T10:54:20.710Z",
+      "title": "VS Code Docs / Agents (new pages) changed",
+      "url": "https://code.visualstudio.com/docs/agents/overview",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "Work with AI in a Large Codebase",
+          "Choose a Model for Your Task"
+        ]
+      },
+      "headings": [],
+      "score": 2
     }
   ],
   "errors": []
