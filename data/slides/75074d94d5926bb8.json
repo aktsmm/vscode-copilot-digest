@@ -1,0 +1,87 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "75074d94d5926bb8",
+  "title": {
+    "ja": "GitHub Copilot で Gemini Helium が一般提供に",
+    "subtitleJa": "Google の Gemini Helium をモデル ピッカーで選択可能。従量課金で、段階的に展開",
+    "original": "Gemini Helium in GitHub Copilot"
+  },
+  "date": "2026-12-18",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "Google's Gemini Helium is now generally available in GitHub Copilot.",
+  "audience": {
+    "who": "Copilot でエージェント的なコーディングにモデルを使い分けたい開発者と管理者",
+    "change": "Gemini Helium が一般提供となり、対応する各環境のモデル ピッカーから選べる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "試すならモデル ピッカーで選ぶ。Business / Enterprise の管理者はポリシー設定で可否を管理する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Copilot Pro、Pro+、Max、Business、Enterprise の従量課金プランで利用できる",
+        "プレミアム リクエストのままの年額サブスクリプションには含まれない",
+        "VS Code、Visual Studio、CLI、クラウド エージェント、Copilot アプリ、github.com、モバイル、JetBrains、Xcode、Eclipse、SDK で選べる"
+      ]
+    },
+    {
+      "id": "usage",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "想定用途はエージェント的なコーディング（一連のツール呼び出しでタスクを進める作業）",
+        "Copilot アプリ、CLI、VS Code でのツール支援の多段階な開発ワークフローで試せる",
+        "課金は従量課金のもとでプロバイダーの list pricing"
+      ]
+    },
+    {
+      "id": "admin",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "展開は段階的で、表示されない場合は後日確認する",
+        "Business / Enterprise はポリシー設定でアクセスを管理。既定のモデル有効化では新モデルは自動で有効になる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "従量課金", "type": "term", "oneLine": "usage-based billing。このモデルはプロバイダーの list pricing で課金される。" }
+  ],
+  "qa": [
+    {
+      "q": "どのプランで使えますか？",
+      "a": "従量課金の Copilot Pro、Pro+、Max、Business、Enterprise で使えます。プレミアム リクエストのままの年額サブスクリプションには含まれません。"
+    },
+    {
+      "q": "どこで選べますか？",
+      "a": "VS Code、Visual Studio、Copilot CLI、クラウド エージェント、Copilot アプリ、github.com、GitHub Mobile、JetBrains、Xcode、Eclipse、Copilot SDK のモデル ピッカーです。"
+    },
+    {
+      "q": "料金はどうなりますか？",
+      "a": "従量課金のもとで、プロバイダーの list pricing で課金されます。詳細は Models and pricing for GitHub Copilot に記載されています。"
+    },
+    {
+      "q": "管理者は利用を制御できますか？",
+      "a": "Business と Enterprise の管理者は Copilot のポリシー設定で管理できます。既定のモデル有効化では、管理者が無効にしない限り新モデルは自動で有効になります。"
+    },
+    {
+      "q": "表示されないときは？",
+      "a": "展開は段階的に行われるため、表示されない場合は後日あらためて確認してください。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Gemini Helium in GitHub Copilot - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+  ]
+}
