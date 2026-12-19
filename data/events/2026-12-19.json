@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T00:45:37.664Z",
+  "latestRun": {
+    "generatedAt": "2026-12-19T00:45:37.664Z",
+    "newEventsCount": 6,
+    "newEventIds": [
+      "github-changelog:https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "github-changelog:https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "copilot-whats-new:8bc4b890a56bd1cdddaaadaa926237f523953c018d241bbb5b5237608a4e8aef"
+    ],
+    "errorCount": 0,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:8bc4b890a56bd1cdddaaadaa926237f523953c018d241bbb5b5237608a4e8aef",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-19T00:45:33.734Z",
+      "publishedAt": "2026-12-19T00:45:33.731Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 9 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 9,
+        "headings": [],
+        "additions": [
+          "DEC.18RetiredGitHub Copilot models deprecated on December 18, 2026Copilot",
+          "Copilot",
+          "DEC.18ReleaseGitHub Apps now trust Actions workflows as credentials×ActionsEcosystem and AccessibilityApplication Security… +2",
+          "×",
+          "Actions",
+          "Ecosystem and Accessibility",
+          "Application Security",
+          "… +2",
+          "DEC.18ReleaseGemini Helium in GitHub CopilotCopilot"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-19T00:45:24.154Z",
+      "publishedAt": "2026-12-18T19:18:01.000Z",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nThe post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-19T00:45:24.246Z",
+      "publishedAt": "2026-12-18T19:18:01.000Z",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).\nThe post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog.",
+      "categories": [
+        "Retired",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-19T00:45:24.246Z",
+      "publishedAt": "2026-12-18T19:13:01.000Z",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can…\nThe post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Actions",
+        "Ecosystem and Accessibility",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-19T00:45:24.154Z",
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nThe post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-19T00:45:24.246Z",
+      "publishedAt": "2026-12-18T18:58:43.000Z",
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist…\nThe post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 5
+    }
+  ],
+  "errors": []
+}
