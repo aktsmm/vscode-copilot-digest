@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "8e8fbe7ca882a307",
+  "title": {
+    "ja": "GitHub Apps が Actions ワークフローを資格情報として信頼",
+    "subtitleJa": "OIDC トークンで App として認証でき、秘密鍵の保管とローテーションが不要に",
+    "original": "GitHub Apps now trust Actions workflows as credentials"
+  },
+  "date": "2026-12-18",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview.",
+  "audience": {
+    "who": "GitHub App の秘密鍵を Actions secrets に保存してワークフローから使っている組織",
+    "change": "信頼したワークフローの OIDC トークンを連携資格情報として、App として認証できる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "移行する場合は、workload federation policy を作成し、ワークフローを更新する"
+  },
+  "beforeAfter": {
+    "before": "App の秘密鍵を保存してローテーションする必要があった",
+    "after": "実行時に OIDC トークンをインストール アクセス トークンへ交換する"
+  },
+  "panels": [
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "組織のオーナーか App マネージャーが、App に workload federation policy を作成する",
+        "policy にはリポジトリ、ワークフロー ファイル、ブランチ、イベント タイプを指定する",
+        "actions/create-github-app-token v3.5.0 以降で client-id を指定し、private-key は省略、id-token: write を付与する"
+      ]
+    },
+    {
+      "id": "limits",
+      "heading": "前提と制限",
+      "priority": "core",
+      "items": [
+        "対象は、所有組織にのみインストールできるプライベート App と、同じ組織のワークフロー",
+        "App ごとに policy は最大 10 件。1 件で信頼できるのは 1 リポジトリの 1 ワークフロー ファイル、1 ブランチ",
+        "トークンの権限は、App のインストールに付与された権限とリポジトリの範囲に限られる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "鍵を使うワークフローをすべて移行した後に、Actions secrets の静的な秘密鍵を削除する",
+        "対応する発行元は現時点で GitHub Actions のみ"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "OpenID Connect (OIDC)", "type": "term", "oneLine": "ワークフローの OIDC トークンを連携資格情報として App の認証に使う。" },
+    { "term": "workload federation policy", "type": "feature", "oneLine": "App が信頼するリポジトリ、ワークフロー、ブランチ、イベントを定める設定。" }
+  ],
+  "qa": [
+    {
+      "q": "どの GitHub App で使えますか。",
+      "a": "パブリック プレビューでは、所有する組織にのみインストールできるプライベート App と、同じ組織内のワークフローが対象です。"
+    },
+    {
+      "q": "ワークフローはどう変えますか。",
+      "a": "actions/create-github-app-token を v3.5.0 以降にし、App の client-id を指定して private-key を省略し、id-token: write を付与します。token 出力を後続ステップで使います。"
+    },
+    {
+      "q": "policy はいくつ作れますか。",
+      "a": "App ごとに最大 10 件です。1 件で信頼できるのは 1 つのリポジトリの 1 つのワークフロー ファイル、1 つのブランチなので、増やす場合は個別に作成します。"
+    },
+    {
+      "q": "既存の秘密鍵はどうしますか。",
+      "a": "鍵を使うすべてのワークフローを移行した後に、Actions secrets から静的なシークレットを削除します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GitHub Apps now trust Actions workflows as credentials - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/"
+  ]
+}
