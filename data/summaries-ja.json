@@ -5845,5 +5845,38 @@
       "公開リポジトリ、または Code Security か Advanced Security の private/internal リポジトリが対象",
       "GHES では利用不可。Copilot ライセンスは不要だが、Code Security AI クレジットと Actions 分を消費"
     ]
+  },
+  "81d5c3cae86dbff8": {
+    "title": "Kimi K3 と MAI-Code-1.1-Flash が Copilot で廃止に",
+    "summary": "GitHub Copilot で Kimi K3 と MAI-Code-1.1-Flash の 2 モデルが 2026年12月18日付で廃止された。Copilot Chat、インライン編集、ask・agent モード、コード補完のすべてが対象。",
+    "why": "これらのモデルを使うワークフローや連携は、代替モデルへ切り替える必要がある。",
+    "points": [
+      "Kimi K3 の代替は Kimi K3.1 Pro",
+      "MAI-Code-1.1-Flash の代替は MAI Code 2 Flash",
+      "Business/Enterprise 管理者は、モデルポリシーで代替モデルを有効化する必要がある場合がある",
+      "廃止モデルを削除する作業は不要"
+    ]
+  },
+  "75074d94d5926bb8": {
+    "title": "Gemini Helium が Copilot で一般提供に",
+    "summary": "Google の Gemini Helium が GitHub Copilot で一般提供になった。ツール呼び出しを重ねて進めるエージェント型のコーディングを想定したモデルで、Copilot app、CLI、Visual Studio Code などで使える。",
+    "why": "利用料はプロバイダー定価の従量課金なので、対象プランと管理者ポリシーを確認して試す。",
+    "points": [
+      "対象は従量課金の Pro、Pro+、Max、Business、Enterprise プラン",
+      "プレミアムリクエスト方式の年額プランには含まれない",
+      "VS Code、Visual Studio、JetBrains、Xcode、github.com などのモデルピッカーで選択",
+      "ロールアウトは段階的。管理者はポリシーで有効化を制御できる"
+    ]
+  },
+  "8e8fbe7ca882a307": {
+    "title": "GitHub App が Actions の OIDC トークンで認証可能に",
+    "summary": "GitHub App が GitHub Actions ワークフローの OIDC トークンをフェデレーション資格情報として信頼できるようになった（パブリックプレビュー）。App の秘密鍵を Actions シークレットに保存せず、実行時にインストールアクセストークンを得られる。",
+    "why": "App の秘密鍵を管理・ローテーションしているチームは、シークレットを減らす移行を検討できる。",
+    "points": [
+      "組織オーナーか App マネージャーが App にフェデレーションポリシーを作成する",
+      "create-github-app-token v3.5.0 以降で client-id を指定し、private-key を省き id-token: write を付与",
+      "ポリシーは App あたり最大 10 件。1 件で 1 リポジトリの 1 ワークフロー・1 ブランチ",
+      "対象は同一組織内のプライベート App のみ"
+    ]
   }
 }
