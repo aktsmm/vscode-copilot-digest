@@ -1,0 +1,86 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "73c4a70be09a06eb",
+  "title": {
+    "ja": "GitHub Copilot に GPT-Ada のプライベートプレビュー",
+    "subtitleJa": "長時間の複雑なコーディング向け GPT-Ada を、限定顧客がモデルピッカーから選べる",
+    "original": "GPT-Ada is now in private preview for GitHub Copilot"
+  },
+  "date": "2026-12-21",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.",
+  "audience": {
+    "who": "GPT-Ada のプライベートプレビューに参加する Copilot Business・Enterprise の組織の管理者と利用者",
+    "change": "アクセスを得た後、対応する Copilot の各環境のモデルピッカーから GPT-Ada を選べる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "利用を希望する組織は GitHub のアカウントチームに連絡する。参加組織の管理者はモデルポリシーでアクセスを管理する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "Copilot Business・Enterprise の選ばれた顧客から開始する限定提供",
+        "アクセス取得後、モデルピッカーから GPT-Ada を選択",
+        "VS Code、Visual Studio、Copilot CLI、Copilot cloud agent、GitHub Copilot アプリ、github.com",
+        "GitHub Mobile（iOS・Android）、JetBrains IDE、Xcode、Eclipse"
+      ]
+    },
+    {
+      "id": "access",
+      "heading": "アクセスの管理",
+      "priority": "core",
+      "items": [
+        "参加組織の管理者は Copilot 設定のモデルポリシーでユーザーのアクセスを管理",
+        "希望する組織は GitHub のアカウントチームに連絡。用途を見て、容量と安全対策が整う範囲で拡大"
+      ]
+    },
+    {
+      "id": "about",
+      "heading": "GPT-Ada の特徴",
+      "priority": "detail",
+      "items": [
+        "複雑で長時間のコーディング作業向け。複数エージェントを調整して不具合の原因や修正案を比較する"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "GPT-Ada",
+      "type": "product",
+      "oneLine": "OpenAI のモデル。複雑で長時間のコーディング作業向け"
+    }
+  ],
+  "qa": [
+    {
+      "q": "誰が GPT-Ada を使えますか。",
+      "a": "限定された Copilot Business・Enterprise の顧客から始まるプライベートプレビューです。アクセスを得た組織のユーザーがモデルピッカーから選べます。"
+    },
+    {
+      "q": "どの環境で選べますか。",
+      "a": "VS Code、Visual Studio、Copilot CLI、Copilot cloud agent、GitHub Copilot アプリ、github.com、GitHub Mobile、JetBrains IDE、Xcode、Eclipse です。"
+    },
+    {
+      "q": "管理者は何を設定しますか。",
+      "a": "参加組織の管理者は、Copilot 設定のモデルポリシーでユーザーのアクセスを管理できます。"
+    },
+    {
+      "q": "利用したい場合はどうしますか。",
+      "a": "GitHub のアカウントチームに関心を伝えます。用途を確認し、容量と安全対策が整う範囲でアクセスを広げるとのことです。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "GPT-Ada is now in private preview for GitHub Copilot - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/"
+  ]
+}
