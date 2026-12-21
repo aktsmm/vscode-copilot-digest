@@ -1,13 +1,71 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T00:32:51.125Z",
+  "generatedAt": "2026-12-21T13:20:24.820Z",
   "latestRun": {
-    "generatedAt": "2026-12-21T00:32:51.125Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-21T13:20:24.820Z",
+    "newEventsCount": 2,
+    "newEventIds": [
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "copilot-whats-new:1be907812672f0cd7a58bad032841e074a7612d10c1eda56f1f6860fd8879a44"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
-  "events": [],
+  "events": [
+    {
+      "eventId": "copilot-whats-new:1be907812672f0cd7a58bad032841e074a7612d10c1eda56f1f6860fd8879a44",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-21T13:20:21.635Z",
+      "publishedAt": "2026-12-21T13:20:21.631Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.21ReleaseCode scanning webhook for completed SARIF uploadsApplication Security",
+          "Application Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-21T13:20:20.254Z",
+      "publishedAt": "2026-12-21T08:46:08.000Z",
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it…\nThe post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 3
+    }
+  ],
   "errors": []
 }
