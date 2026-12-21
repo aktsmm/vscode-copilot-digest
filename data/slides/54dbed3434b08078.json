@@ -1,0 +1,78 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "54dbed3434b08078",
+  "title": {
+    "ja": "Code scanning の SARIF アップロード完了を知らせる webhook",
+    "subtitleJa": "completed イベントで、SARIF 処理の成功・失敗をポーリングなしで検知できる",
+    "original": "Code scanning webhook for completed SARIF uploads"
+  },
+  "date": "2026-12-21",
+  "topic": "GitHub Platform",
+  "status": "preview",
+  "statusEvidence": "The webhook is in public preview on GitHub.com.",
+  "audience": {
+    "who": "SARIF のアップロード結果を連携システムで扱う code scanning の利用者",
+    "change": "処理完了を webhook で受け取れ、アラート単位の通知を待たずに済む",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "連携で使うなら、webhook を設定して code_scanning_analysis を購読する"
+  },
+  "panels": [
+    {
+      "id": "how-it-works",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "webhook を設定し、code_scanning_analysis を購読する",
+        "SARIF の処理が終わると、成功・失敗を問わず completed イベントが送られる",
+        "対象は GitHub.com のパブリック プレビュー"
+      ]
+    },
+    {
+      "id": "payload",
+      "heading": "ペイロードの内容",
+      "priority": "core",
+      "items": [
+        "成功時: そのアップロードの分析を取得できる API URL を含む。生成されたアラートも API で取得できる",
+        "失敗時: サニタイズ済みのエラー メッセージを含む",
+        "GitHub Actions からの場合: ワークフロー実行の詳細を含み、実行との突き合わせができる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "SARIF", "type": "term", "oneLine": "code scanning にアップロードされる解析結果ファイル。" }
+  ],
+  "qa": [
+    {
+      "q": "どんなときにイベントが送られますか。",
+      "a": "SARIF アップロードの処理が終わったときに completed イベントが送られます。処理が成功した場合も失敗した場合も対象です。"
+    },
+    {
+      "q": "どうすれば使い始められますか。",
+      "a": "webhook を設定し、code_scanning_analysis を購読します。設定手順は GitHub ドキュメントの webhook 作成のページにあります。"
+    },
+    {
+      "q": "処理が失敗したときは何が分かりますか。",
+      "a": "ペイロードにサニタイズされたエラー メッセージが含まれます。"
+    },
+    {
+      "q": "GitHub Actions のどの実行か分かりますか。",
+      "a": "アップロードが GitHub Actions からの場合、ペイロードにワークフロー実行の詳細が含まれるため、生成元の実行と突き合わせられます。"
+    },
+    {
+      "q": "提供状況はどうなっていますか。",
+      "a": "GitHub.com でパブリック プレビューです。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Code scanning webhook for completed SARIF uploads - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/"
+  ]
+}
