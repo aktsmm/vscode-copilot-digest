@@ -1,17 +1,145 @@
 {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T13:20:24.820Z",
+  "generatedAt": "2026-12-21T21:47:21.803Z",
   "latestRun": {
-    "generatedAt": "2026-12-21T13:20:24.820Z",
-    "newEventsCount": 2,
+    "generatedAt": "2026-12-21T21:47:21.803Z",
+    "newEventsCount": 6,
     "newEventIds": [
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
-      "copilot-whats-new:1be907812672f0cd7a58bad032841e074a7612d10c1eda56f1f6860fd8879a44"
+      "github-changelog:https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "github-copilot-blog:https://github.blog/highlights-from-git-2-98",
+      "github-copilot-blog:https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
+      "copilot-whats-new:816b6e9f2e8450048f026e05e0e6377f88771dd67c243548f8ab9a0b8269c630"
     ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:816b6e9f2e8450048f026e05e0e6377f88771dd67c243548f8ab9a0b8269c630",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-21T21:47:15.944Z",
+      "publishedAt": "2026-12-21T21:47:15.932Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 4 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 4,
+        "headings": [],
+        "additions": [
+          "DEC.21ImprovementIssue timeline preview on by default and draft issue statusProjects and Issues",
+          "Projects and Issues",
+          "DEC.21ReleaseGPT-Ada is now in private preview for GitHub CopilotCopilot",
+          "Copilot"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-21T21:47:12.042Z",
+      "publishedAt": "2026-12-21T18:07:50.000Z",
+      "title": "Issue timeline preview on by default and draft issue status",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "summary": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda…\nThe post Issue timeline preview on by default and draft issue status appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Projects and Issues"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/highlights-from-git-2-98",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-21T21:47:12.135Z",
+      "publishedAt": "2026-12-21T17:30:16.000Z",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.\nThe post Highlights from Git 2.98 appeared first on The GitHub Blog.",
+      "categories": [
+        "Open Source",
+        "Git"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/these-are-the-copilot-skills-github-employees-use-every-day",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-21T21:47:12.135Z",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.\nThe post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
+    {
+      "eventId": "github-changelog:https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "sourceId": "github-changelog",
+      "sourceName": "GitHub Changelog",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-21T21:47:11.954Z",
+      "publishedAt": "2026-12-21T14:43:59.000Z",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nThe post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-21T21:47:12.042Z",
+      "publishedAt": "2026-12-21T14:43:59.000Z",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers.\nThe post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog.",
+      "categories": [
+        "Release",
+        "Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 4
+    },
     {
       "eventId": "copilot-whats-new:1be907812672f0cd7a58bad032841e074a7612d10c1eda56f1f6860fd8879a44",
       "sourceId": "copilot-whats-new",
