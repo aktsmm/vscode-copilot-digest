@@ -1,0 +1,85 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "48857fa8de9b8c02",
+  "title": {
+    "ja": "Git 2.98 のハイライト: 大規模リポジトリへの push 高速化と Git 3.0 への準備",
+    "subtitleJa": "transfer.connectivityCheck で push の接続性チェックを高速化。次の 2.99 の後に 3.0 へ",
+    "original": "Highlights from Git 2.98"
+  },
+  "date": "2026-12-21",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "大規模リポジトリや alternates を使う CI、Git ベースのツールを保守する開発者",
+    "change": "transfer.connectivityCheck の incremental / auto で、push と fetch のチェックコストが変更範囲に比例する",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "SHA-1 や refs の直接読み取りを前提とするツールは、SHA-256 と reftable で今のうちにテストする"
+  },
+  "panels": [
+    {
+      "id": "connectivity",
+      "heading": "push / fetch の高速化",
+      "priority": "core",
+      "items": [
+        "新設定 transfer.connectivityCheck で、変更のあったツリー エントリだけを比べる incremental チェックを選べる",
+        "auto は受信コミット 1,000 件までは incremental、超えると full。既定は引き続き full",
+        "有効化は git config transfer.connectivityCheck auto",
+        "GitHub では 11 の大規模モノレポで接続性チェックの CPU が 68% から 98% 減"
+      ]
+    },
+    {
+      "id": "alternates",
+      "heading": "共有オブジェクト ストレージ",
+      "priority": "core",
+      "items": [
+        "alternates を使うリポジトリで、オブジェクト読み取りを packs 優先の順序に戻した",
+        "git fetch --depth 1 が alternate の全履歴を辿る問題を修正（227 秒が即時に）",
+        "push 時にリポジトリ自身の refs を alternate refs として二重に扱わなくなった"
+      ]
+    },
+    {
+      "id": "git3",
+      "heading": "Git 3.0 に向けて",
+      "priority": "detail",
+      "items": [
+        "v2.99.0 の次に v3.0.0（既定を変更）と v2.99.1（既定は同じ）が出る予定",
+        "3.0 では SHA-256 と reftable が新規リポジトリの既定になり、ソースからのビルドに Rust が必要になる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "reftable", "type": "feature", "oneLine": "ブランチやタグなどの参照を保存する形式。" },
+    { "term": "alternates", "type": "feature", "oneLine": "objects/info/alternates に列挙した別リポジトリのオブジェクトを自分のものとして扱う仕組み。" }
+  ],
+  "qa": [
+    {
+      "q": "transfer.connectivityCheck はどう有効にする？",
+      "a": "git config transfer.connectivityCheck auto を、サーバーまたはクライアントで実行します。既定は full のままです。auto は受信コミットが 1,000 件までなら incremental を使います。"
+    },
+    {
+      "q": "incremental チェックに欠点はある？",
+      "a": "受信コミットを 1 つずつ調べるため、大量のコミットでは既存のチェックより遅くなることがあります。そのため auto で full と切り替えられます。"
+    },
+    {
+      "q": "なぜ 2.56 の次が 2.98 なのか？",
+      "a": "Git 3.0 が近いことを示すため、意図的にバージョン番号を飛ばしています。次は 2.99.0 の予定です。"
+    },
+    {
+      "q": "Git 3.0 で何が変わる？",
+      "a": "新規リポジトリで SHA-256 と reftable が既定になり、ソースからのビルドに Rust が必要になります。Git ベースのツールには破壊的変更になりえます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Highlights from Git 2.98 - The GitHub Blog",
+      "url": "https://github.blog/open-source/git/highlights-from-git-2-98/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/open-source/git/highlights-from-git-2-98/"
+  ]
+}
