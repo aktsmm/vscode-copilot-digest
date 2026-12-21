@@ -1,0 +1,93 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "12be8caadfda849e",
+  "title": {
+    "ja": "Issue タイムラインのプレビューが既定で有効に、下書き Issue ステータスも追加",
+    "subtitleJa": "焦点を絞った Issue タイムラインが全プランで既定オンになり、Draft ステータスと Merge status が加わった",
+    "original": "Issue timeline preview on by default and draft issue status"
+  },
+  "date": "2026-12-21",
+  "topic": "GitHub Copilot",
+  "status": "preview",
+  "statusEvidence": "The focused issue timeline public preview will be enabled by default on github.com across all plans",
+  "audience": {
+    "who": "github.com で Issue やリポジトリボードを使う開発者とチーム",
+    "change": "新しい Issue タイムラインが既定で有効になり、Issue を Draft にでき、ボードで PR のマージ状態を確認できる",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "既定でオンになる。無効にするには Issue 会話上部のメニューまたは Feature preview で切り替える"
+  },
+  "panels": [
+    {
+      "id": "timeline",
+      "heading": "Issue タイムライン",
+      "priority": "core",
+      "items": [
+        "github.com の全プランで既定オン。1 週間ほどかけて全ユーザーに展開",
+        "コメントと主要な更新を表示し、Load more の表示は従来より 45% 減る",
+        "「Mentioned in」で参照している Issue と PR を一覧できる",
+        "プロジェクト、親子 Issue、マイルストーン、Issue type・フィールド、ピン留めの変更は「Activity」パネルのみに表示"
+      ]
+    },
+    {
+      "id": "board",
+      "heading": "ステータスとボード",
+      "priority": "core",
+      "items": [
+        "Issue を Draft にして、まだ着手できない状態を示せる。エージェントも Draft Issue を作成できる",
+        "ボードの「Draft」列は既定で折りたたまれ、展開できる",
+        "「Merge status」で Merge conflicts、Awaiting approval、Ready to merge などを表示。Fields メニューで表示を切り替え"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "無効化は「Turn off Issue timeline preview」または Feature preview の「New issue timeline」",
+        "Issue ステータスとリポジトリボードも公開プレビュー"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Activity パネル",
+      "type": "feature",
+      "oneLine": "誰がいつ変更したかを含む Issue の全履歴を確認できるパネル"
+    },
+    {
+      "term": "Merge status",
+      "type": "feature",
+      "oneLine": "PR のマージ状態をボード上で一目で示すフィールド"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Issue timeline preview on by default and draft issue status - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/"
+  ],
+  "qa": [
+    {
+      "q": "新しいタイムラインはどのプランで有効になりますか？",
+      "a": "github.com のすべてのプランで既定で有効になります。全ユーザーへの展開には今後 1 週間ほどかかります。"
+    },
+    {
+      "q": "新しいタイムラインを無効にするには？",
+      "a": "Issue の会話上部のメニューから「Turn off Issue timeline preview」を選ぶか、Feature preview で「New issue timeline」をオフにします。"
+    },
+    {
+      "q": "タイムラインから消えた変更履歴はどこで見られますか？",
+      "a": "プロジェクト、親・子 Issue、マイルストーン、Issue type・フィールド、ピン留めの変更は「Activity」パネルに表示され、誰がいつ変更したかを確認できます。"
+    },
+    {
+      "q": "Draft Issue とは何ですか？",
+      "a": "整理中の Issue を Draft にして、まだ着手できない状態を示す機能です。エージェントも Draft Issue を作成し、レビュー用に引き継げます。"
+    }
+  ]
+}
