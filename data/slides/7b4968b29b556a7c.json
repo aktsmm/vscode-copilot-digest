@@ -1,0 +1,84 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "7b4968b29b556a7c",
+  "title": {
+    "ja": "GitHub 社員が日常で使う Copilot スキルの事例と作り方",
+    "subtitleJa": "スキルは SKILL.md を置いたフォルダー。5 人の活用例と、Copilot アプリで試す最初の手順を紹介",
+    "original": "These are the Copilot skills GitHub employees use every day"
+  },
+  "date": "2026-12-21",
+  "topic": "GitHub Copilot",
+  "status": "unknown",
+  "audience": {
+    "who": "繰り返す作業を Copilot のスキルとして共有したい開発者やチーム",
+    "change": "SKILL.md を含むフォルダーで手順を共有し、PR でレビューしながら改善できる",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "繰り返す作業を 1 つ選び、小さなスキルを作って試す"
+  },
+  "panels": [
+    {
+      "id": "how-it-works",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "Copilot アプリで信頼できるリポジトリのローカル セッションを開始する",
+        ".github/skills/sort-docs/SKILL.md を作成させ、Changes で内容を確認する",
+        "/skills reload の後、「sort-docs スキルで分類して」と依頼して結果を確認する"
+      ]
+    },
+    {
+      "id": "examples",
+      "heading": "社内の活用例",
+      "priority": "core",
+      "items": [
+        "ドキュメント: 共有スニペットの変更から、確認すべきページを開く",
+        "法務: 契約要約の根拠となる条文を、ハイライト付きで Word に並べる",
+        "SNS・SRE: 字幕を UI に被らない位置に焼き込む。稼働率目標をガイドラインと比較する"
+      ]
+    },
+    {
+      "id": "share",
+      "heading": "チームへの共有",
+      "priority": "detail",
+      "items": [
+        "入力 1 つ、期待する結果、推測せず確認してほしい場合を書き出す",
+        ".github/skills/<name>/SKILL.md の PR で共有し、README からリンクする"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "エージェント スキル", "type": "feature", "oneLine": "Copilot にいつ、どう作業するかを伝える SKILL.md を含むフォルダー。" },
+    { "term": "SLO", "type": "term", "oneLine": "サービス レベル目標。サービスの稼働率などの目標値。" }
+  ],
+  "references": {
+    "source": {
+      "title": "These are the Copilot skills GitHub employees use every day - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+  ],
+  "qa": [
+    {
+      "q": "エージェント スキルとは何ですか？",
+      "a": "Copilot にいつ、どのように作業するかを伝える SKILL.md を置いたフォルダーです。チームメイトと共有でき、変更は PR でレビューして一緒に改善できます。"
+    },
+    {
+      "q": "最初のスキルはどこに置きますか？",
+      "a": "記事の例では .github/skills/sort-docs/SKILL.md です。作成後に /skills reload を実行し、スキルを使うよう依頼します。表示されない場合は Changes のパスと Customize > Skills を確認します。"
+    },
+    {
+      "q": "スキルをチームで共有するには？",
+      "a": ".github/skills/<name>/SKILL.md を PR として提出し、README からリンクします。コマンド、サンプル入力、期待する出力を含めると、チームメイトが試しやすくなります。"
+    },
+    {
+      "q": "どんな作業から始めるとよいですか？",
+      "a": "繰り返している作業を 1 つ選び、入力 1 つと期待する結果、推測せず Copilot に確認してほしい場合を書き出します。最初は手で確認できる小ささにします。"
+    }
+  ]
+}
