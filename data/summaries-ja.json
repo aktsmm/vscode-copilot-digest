@@ -5889,5 +5889,49 @@
       "GitHub Actions 経由のアップロードではワークフロー実行の詳細も含まれる",
       "利用するには Webhook を設定し code_scanning_analysis をサブスクライブする"
     ]
+  },
+  "73c4a70be09a06eb": {
+    "title": "OpenAIのGPT-AdaがCopilotでプライベートプレビューに",
+    "summary": "OpenAIのGPT-Adaが、一部の顧客向けにGitHub Copilotでプライベートプレビューとして利用可能になった。長時間の複雑なコーディング作業向けで、複数エージェントを調整しながら大規模コードベースの不具合調査や修正案の比較を進める。",
+    "why": "利用を希望するBusiness/Enterprise組織は、GitHubのアカウントチームへ連絡して申請する必要がある。",
+    "points": [
+      "対象はCopilot BusinessとEnterpriseの一部顧客",
+      "アクセス後はモデルピッカーからGPT-Adaを選択できる",
+      "VS Code、Visual Studio、Copilot CLI、JetBrains、Xcodeなどに対応",
+      "管理者はCopilot設定のモデルポリシーでユーザーのアクセスを管理"
+    ]
+  },
+  "12be8caadfda849e": {
+    "title": "Issueタイムラインが既定で有効に、下書きIssue状態も追加",
+    "summary": "github.comで集中表示のIssueタイムライン(パブリックプレビュー)が全プランで既定有効になり、今週中に順次展開される。コメントと主要イベントをより多く先に読み込み、「Load more」の表示は従来より45%減る。あわせてDraftのIssue状態と、ボード向けの「Merge status」フィールドが追加された。",
+    "why": "Issueを運用するチームは、表示変更とオプトアウト方法を把握し、ボードの下書き・マージ状態の活用を検討したい。",
+    "points": [
+      "プロジェクト追加やマイルストーン変更などは「Activity」パネルのみに表示",
+      "オプトアウトはIssue上部メニューの「Turn off Issue timeline preview」から",
+      "Merge statusは「Merge conflicts」「Awaiting approval」「Ready to merge」などを表示",
+      "ボードはPriorityなどのIssueフィールドで並べ替え可能"
+    ]
+  },
+  "7b4968b29b556a7c": {
+    "title": "GitHub社員が日常で使うCopilotスキルの実例と作り方",
+    "summary": "GitHubの社員5人が、ドキュメント確認、契約要約の根拠照合、動画キャプション配置、返信待ちの確認、SLO比較などに使うCopilotスキルを紹介している。スキルはSKILL.mdを置いたフォルダで、GitHub Copilotアプリで試作する手順も示される。",
+    "why": "繰り返し作業を持つ開発者やチームは、小さなスキルから作り、PRで共有して改善する進め方の参考になる。",
+    "points": [
+      "スキルは.github/skills/<name>/SKILL.mdに配置し、PRでレビューできる",
+      "変更後は/skills reloadで読み込み直す",
+      "個人用は~/.copilot/skills/<name>/SKILL.mdに置く",
+      "スキルは権限を付与せず、制限は各ツールの権限設定で行う"
+    ]
+  },
+  "48857fa8de9b8c02": {
+    "title": "Git 2.98公開、大規模リポジトリへのpushが高速化",
+    "summary": "Git 2.98は707コミット、161人の貢献者によるリリース。transfer.connectivityCheckで、変更部分だけを調べる増分チェックを選べるようになり、大規模リポジトリへのpushが速くなる。alternatesを使うリポジトリの性能も改善され、Git 3.0に向けた準備も進む。",
+    "why": "SHA-1やrefsの直接読み取りを前提とするツール、Rustなしでソースビルドする環境は、Git 3.0に備えた確認が必要。",
+    "points": [
+      "有効化はgit config transfer.connectivityCheck autoで、既定は従来のfull",
+      "autoは受信コミット1,000件以下で増分チェックを使う",
+      "GitHubの大規模モノレポ11件で接続性チェックのCPU消費が68〜98%減",
+      "Git 3.0ではSHA-256とreftableが新規リポジトリの既定になる予定"
+    ]
   }
 }
