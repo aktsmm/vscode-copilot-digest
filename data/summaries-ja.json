@@ -5878,5 +5878,16 @@
       "ポリシーは App あたり最大 10 件。1 件で 1 リポジトリの 1 ワークフロー・1 ブランチ",
       "対象は同一組織内のプライベート App のみ"
     ]
+  },
+  "54dbed3434b08078": {
+    "title": "code_scanning_analysis Webhookで SARIF 処理完了を通知",
+    "summary": "GitHub の code scanning が SARIF アップロードの処理を終えると、code_scanning_analysis Webhook が completed イベントを送るようになった。成功・失敗のどちらでも送られ、API をポーリングせずに完了を待てる。GitHub.com でパブリックプレビュー。",
+    "why": "SARIF を外部から取り込む連携を運用している場合、ポーリングをこのイベント待ちに置き換えられる。",
+    "points": [
+      "成功時のペイロードにアップロード分の analyses を指す API URL が含まれる",
+      "失敗時のペイロードには無害化されたエラーメッセージが含まれる",
+      "GitHub Actions 経由のアップロードではワークフロー実行の詳細も含まれる",
+      "利用するには Webhook を設定し code_scanning_analysis をサブスクライブする"
+    ]
   }
 }
