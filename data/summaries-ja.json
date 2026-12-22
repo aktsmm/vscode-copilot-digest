@@ -5933,5 +5933,27 @@
       "GitHubの大規模モノレポ11件で接続性チェックのCPU消費が68〜98%減",
       "Git 3.0ではSHA-256とreftableが新規リポジトリの既定になる予定"
     ]
+  },
+  "f210ac39a3d175f1": {
+    "title": "Claude Opus 5.6とSonnet 5.6がCopilotで一般提供に",
+    "summary": "Anthropicの最新モデルClaude Opus 5.6とClaude Sonnet 5.6がGitHub Copilotで一般提供になりました。Opus 5.6はエージェント型コーディングや長時間タスク向け、Sonnet 5.6は日常的なコーディング向けで、モデルピッカーから選べます。展開は段階的です。",
+    "why": "Business/Enterprise管理者はOpus 5.6のデータ保持通知を確認し、利用するならポリシーを有効化する必要があります。",
+    "points": [
+      "Opus 5.6はPro+、Max、Business、Enterprise、Sonnet 5.6はPro以上で利用可",
+      "Opus 5.6は安全分類器のためデータ保持が前提で、組織ではデフォルトオフ",
+      "ZDRは対象のEnterpriseのみで、GitHubアカウントチームへ依頼",
+      "VS Code、Copilot CLI、JetBrains、Xcodeなど各環境で選択可能"
+    ]
+  },
+  "650244d1ea43abf1": {
+    "title": "github.comのメール通知の不具合を複数修正",
+    "summary": "github.comの通知メールの問題が修正されました。Cc:やX-GitHub-Recipient-Addressヘッダーが復活し、「Pull Request pushes」設定も反映されます。絵文字などを含むラベル名でのバウンスや、手動購読時のラベル変更メールも減ります。",
+    "why": "メールフィルタを使っている人は、.githubなどのリポジトリ宛アドレスの表記変更に合わせて条件を見直してください。",
+    "points": [
+      "スレッド参加時、自分のアドレスがCc:に再び入る",
+      "ラベル・マイルストーン・issue typeの非ASCII文字をヘッダーでエンコード",
+      "手動購読したissueのラベル増減ごとのメールは送られなくなった",
+      "octo-org/.githubは\"octo-org/.github\" <\".github\"@noreply.github.com>と表記"
+    ]
   }
 }
