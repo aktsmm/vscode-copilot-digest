@@ -1,0 +1,81 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "650244d1ea43abf1",
+  "title": {
+    "ja": "github.com の通知メールの不具合を複数修正",
+    "subtitleJa": "メールヘッダーの復元、PR プッシュ設定の反映、バウンスとラベル変更メールの削減",
+    "original": "Email notification fixes on github.com"
+  },
+  "date": "2026-12-22",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "github.com の通知メールを受け取る、またはメール フィルターで振り分けている利用者",
+    "change": "通知メールのヘッダーと送信条件が修正され、.github などのリポジトリのアドレス表記が変わる",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "optional",
+    "summary": ".github のようなリポジトリのアドレスを完全一致で振り分けているなら、フィルターを更新する"
+  },
+  "panels": [
+    {
+      "id": "fixes",
+      "heading": "修正された内容",
+      "priority": "core",
+      "items": [
+        "スレッドに参加すると、Cc: に自分のアドレスが再び入り、X-GitHub-Recipient-Address ヘッダーも付く",
+        "「Pull Request pushes」のメール設定が、PR へのプッシュ時に反映される",
+        "ラベルなどに絵文字やアクセント付き文字があっても、ヘッダーをエンコードして受信を拒否されにくくした"
+      ]
+    },
+    {
+      "id": "behavior",
+      "heading": "メールの減少",
+      "priority": "core",
+      "items": [
+        "Issue を手動でサブスクライブしても、ラベルの追加・削除ごとにはメールが届かない"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "名前が . で始まる・終わる、または .. を含むリポジトリは To: のアドレスを引用符で囲む",
+        "例: octo-org/.github は \"octo-org/.github\" <\".github\"@noreply.github.com> と表示される",
+        "旧アドレスに完全一致するメール フィルターは更新が必要な場合がある"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "X-GitHub-Recipient-Address", "type": "term", "oneLine": "通知メールに付くヘッダー。今回の修正で再び含まれるようになった。" }
+  ],
+  "qa": [
+    {
+      "q": "メール フィルターは直す必要がありますか？",
+      "a": "リポジトリ名が . で始まる・終わる、または .. を含む場合、To: のアドレスが引用符付きに変わります。旧アドレスに完全一致で振り分けているフィルターは更新が必要な場合があります。"
+    },
+    {
+      "q": "Pull Request pushes の設定はどうなりましたか？",
+      "a": "誰かが PR にコミットをプッシュしたとき、「Pull Request pushes」のメール設定が反映されるよう修正されました。"
+    },
+    {
+      "q": "メールがバウンスする問題は直りましたか？",
+      "a": "ラベル、マイルストーン、Issue タイプに絵文字やアクセント付き文字があると一部のメール サーバーが拒否していました。これらの値をヘッダーでエンコードするようにしたため、受け入れられやすくなります。"
+    },
+    {
+      "q": "ラベル変更のメールは減りますか？",
+      "a": "はい。Issue を手動でサブスクライブしても、ラベルの追加・削除のたびにメールは送られなくなりました。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Email notification fixes on github.com - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-21-email-notification-fixes-on-github-com/"
+  ]
+}
