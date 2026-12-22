@@ -1,0 +1,84 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c0c57f6011b7b19b",
+  "title": {
+    "ja": "GitHub 社内の分析エージェント Qubot が、リクエストの合間に学習する仕組み",
+    "subtitleJa": "夜間はクエリ履歴、週次はセッション ログから学び、難問の正答率が約 20 ポイント向上",
+    "original": "What if your data analytics agent can learn in between requests?"
+  },
+  "date": "2026-12-22",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot でデータ分析エージェントや、自己改善する仕組みを作りたい開発者",
+    "change": "Qubot に、夜間のクエリ ライブラリ構築と週次のセッション ログ分析という 2 つの学習ループが加わった",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "自社のエージェント設計の参考として、2 つの学習ループの構成を確認する"
+  },
+  "panels": [
+    {
+      "id": "nightly-loop",
+      "heading": "夜間の自動化",
+      "priority": "core",
+      "items": [
+        "Hubber が書いた実際のクエリ履歴から、検索できるクエリ ライブラリを作る",
+        "形状フィルタ、フィンガープリント、品質スコアリングで、再利用できるクエリだけに絞る",
+        "各クエリの意図をエージェントが説明文にし、日次パーティション テーブルに保存する"
+      ]
+    },
+    {
+      "id": "weekly-loop",
+      "heading": "週次の自動化",
+      "priority": "core",
+      "items": [
+        "Qubot のセッション ログを分析し、繰り返す失敗パターンを探す",
+        "スキル、エージェント指示、データ カタログの改善を 1 件のプル リクエストで提案する",
+        "例: 古いカタログのテーブル パスの修正、KQL ガイダンスの更新"
+      ]
+    },
+    {
+      "id": "results",
+      "heading": "成果と原則",
+      "priority": "detail",
+      "items": [
+        "クエリ ライブラリ有効時、難問の正答率が約 20 ポイント上昇し、応答時間は大きく増えない",
+        "成果物は「実行可能」「汎用的」「非自明」の 3 原則を満たすものだけにする"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Qubot", "type": "product", "oneLine": "GitHub が社内で使う、Copilot ベースのデータ分析エージェント。" },
+    { "term": "フィンガープリント", "type": "term", "oneLine": "日付やリテラルなどが違うだけの同じクエリを 1 つにまとめる正規化。" }
+  ],
+  "references": {
+    "source": {
+      "title": "What if your data analytics agent can learn in between requests? - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+  ],
+  "qa": [
+    {
+      "q": "学習ループはいつ実行されますか？",
+      "a": "クエリ履歴からの学習は毎晩、セッション ログの分析は毎週実行されます。どちらも Qubot がユーザーの依頼に応答する処理とは別に動きます。"
+    },
+    {
+      "q": "どれくらい精度が上がりましたか？",
+      "a": "オフライン評価で、クエリ ライブラリを有効にすると難しい質問の正答率が約 20 ポイント上がり、応答時間に大きな増加はありませんでした。"
+    },
+    {
+      "q": "どんなクエリを学習対象にしますか？",
+      "a": "成功した人手の ad hoc クエリで、結合や集計などの構造を持つものです。Airflow 等が生成するものは除き、同じパターンは 1 つにまとめ、複数ユーザー・複数日の利用などでスコア付けします。"
+    },
+    {
+      "q": "週次の自動化は何を出力しますか？",
+      "a": "繰り返す失敗を見つけ、リポジトリの現状と照合したうえで、スキル、エージェント指示、データ カタログの改善を 1 件のプル リクエストとして提案します。"
+    }
+  ]
+}
