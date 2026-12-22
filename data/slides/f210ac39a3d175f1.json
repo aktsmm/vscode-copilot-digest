@@ -1,0 +1,91 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "f210ac39a3d175f1",
+  "title": {
+    "ja": "Claude Opus 5.6 と Claude Sonnet 5.6、GitHub Copilotで一般提供開始",
+    "subtitleJa": "Opus 5.6はPro+以上、Sonnet 5.6はPro以上で選択可能。Opus 5.6は既定でデータ保持が必要",
+    "original": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot"
+  },
+  "date": "2026-12-21",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "are now generally available in GitHub Copilot.",
+  "audience": {
+    "who": "Copilot Pro / Pro+ / Max / Business / Enterpriseの利用者と、BusinessおよびEnterpriseの管理者",
+    "change": "AnthropicのOpus 5.6とSonnet 5.6がモデルピッカーから選べる。Opus 5.6は組織では既定でオフ",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "管理者はOpus 5.6のデータ保持の通知を確認し、必要ならCopilot設定でポリシーを有効化する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使えるプランと場所",
+      "priority": "core",
+      "items": [
+        "Opus 5.6は Copilot Pro+、Max、Business、Enterprise",
+        "Sonnet 5.6は Copilot Pro、Pro+、Max、Business、Enterprise",
+        "モデルピッカーで選択: VS Code、Visual Studio、CLI、cloud agent、github.com、JetBrains、Xcode ほか"
+      ]
+    },
+    {
+      "id": "admin",
+      "heading": "管理者の有効化",
+      "priority": "core",
+      "items": [
+        "Opus 5.6はZDR対象外の組織では既定オフ。通知を確認しCopilot設定のポリシーを有効化",
+        "ZDR対象のEnterpriseは通常の既定モデル有効化ポリシーに従う。申請はGitHubアカウントチームへ",
+        "Sonnet 5.6は通常の既定モデル有効化に従い、管理者が無効にしない限り自動で有効"
+      ]
+    },
+    {
+      "id": "notes",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Opus 5.6はAnthropicの安全分類器のため、プロンプトと出力が保持される(学習には使われない)",
+        "使用量ベース課金で、プロバイダーの定価で請求。展開は段階的"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "ZDR",
+      "type": "term",
+      "oneLine": "Zero data retention。対象のEnterprise顧客はデータ保持なしで利用できる"
+    }
+  ],
+  "qa": [
+    {
+      "q": "Opus 5.6とSonnet 5.6はどのプランで使えますか?",
+      "a": "Opus 5.6はCopilot Pro+、Max、Business、Enterprise、Sonnet 5.6はPro、Pro+、Max、Business、Enterpriseで利用できます。展開は段階的なので、表示されない場合は後で確認してください。"
+    },
+    {
+      "q": "組織でOpus 5.6を使うにはどうしますか?",
+      "a": "ZDR対象外の組織では既定でオフです。管理者がデータ保持の通知を確認し、Copilot設定でClaude Opus 5.6のポリシーを有効化します。"
+    },
+    {
+      "q": "ZDRはどう申請しますか?",
+      "a": "GitHubアカウントチームに連絡します。GitHub Supportでは対象可否の判断や有効化はできません。承認後も、BusinessまたはEnterpriseの管理者がポリシーを有効化する必要があります。"
+    },
+    {
+      "q": "Opus 5.6のデータは学習に使われますか?",
+      "a": "ZDRなしで使うと、Anthropicは有害な利用を検出する安全分類器のためプロンプトと出力を保持しますが、Anthropicのモデルの学習には使われないとされています。"
+    },
+    {
+      "q": "料金はどうなりますか?",
+      "a": "使用量ベース課金のもと、プロバイダーの定価で請求されます。詳細はModels and pricing for GitHub Copilotを参照してください。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+  ]
+}
