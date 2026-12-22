@@ -1,0 +1,83 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "95a94cb2704f25f1",
+  "title": {
+    "ja": "Secret scanning に Confluent 用の検出器が追加",
+    "subtitleJa": "Confluent Cloud API シークレットを検出し、push protection で既定でブロックする",
+    "original": "Secret scanning adds a detector for Confluent"
+  },
+  "date": "2026-12-22",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Confluent Cloud を使い、secret scanning を有効にしているリポジトリの管理者・開発者",
+    "change": "confluent_cloud_api_secret を含むコミットが、既定の push protection でブロックされる",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "no",
+    "summary": "設定変更は不要。secret scanning が有効なら自動で対象になる"
+  },
+  "panels": [
+    {
+      "id": "where-and-plans",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "公開リポジトリでは無料で利用できる",
+        "組織所有の private / internal リポジトリは GitHub Secret Protection が必要",
+        "secret scanning が有効なリポジトリは、無料の公開リポジトリも含めて対象"
+      ]
+    },
+    {
+      "id": "detector",
+      "heading": "追加された検出器",
+      "priority": "core",
+      "items": [
+        "プロバイダー: Confluent、シークレットの種類: confluent_cloud_api_secret",
+        "リポジトリで検出すると、ユーザー アラートで通知される",
+        "push protection の既定対象に含まれ、該当シークレットを含むコミットは自動でブロックされる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "公開リポジトリで見つかった場合、パートナー アラートで発行元に通知される"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Push protection", "type": "feature", "oneLine": "シークレットを含むコミットを、push の時点でブロックする機能。" },
+    { "term": "パートナー アラート", "type": "term", "oneLine": "公開リポジトリでシークレットが見つかったとき、発行元に通知するアラート。" },
+    { "term": "ユーザー アラート", "type": "term", "oneLine": "自分のリポジトリでシークレットが見つかったとき、利用者に通知するアラート。" }
+  ],
+  "qa": [
+    {
+      "q": "どのシークレットが新しく検出されますか。",
+      "a": "プロバイダーは Confluent、シークレットの種類は confluent_cloud_api_secret（Confluent Cloud API シークレット）です。"
+    },
+    {
+      "q": "追加の設定は必要ですか。",
+      "a": "記事では、secret scanning が有効なリポジトリで該当シークレットを含むコミットが既定で自動ブロックされると説明しています。"
+    },
+    {
+      "q": "どのリポジトリで使えますか。",
+      "a": "公開リポジトリでは無料です。組織所有の private / internal リポジトリでは GitHub Secret Protection が必要です。"
+    },
+    {
+      "q": "パートナー アラートとユーザー アラートの違いは。",
+      "a": "パートナー アラートは、公開リポジトリで見つかった場合にシークレットの発行元へ通知します。ユーザー アラートは、自分のリポジトリで見つかったときに利用者へ通知します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Secret scanning adds a detector for Confluent - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/"
+  ]
+}
