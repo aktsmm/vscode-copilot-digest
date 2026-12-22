@@ -1,14 +1,108 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T12:51:34.929Z",
+  "generatedAt": "2026-12-22T19:59:01.653Z",
   "latestRun": {
-    "generatedAt": "2026-12-22T12:51:34.929Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-22T19:59:01.653Z",
+    "newEventsCount": 4,
+    "newEventIds": [
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "github-copilot-blog:https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "copilot-whats-new:57e583eaefe7d6a174a997ee4b8acea0cdfa2a32428eb12171acdf3a34e39dad"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
+    {
+      "eventId": "copilot-whats-new:57e583eaefe7d6a174a997ee4b8acea0cdfa2a32428eb12171acdf3a34e39dad",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-22T19:58:58.722Z",
+      "publishedAt": "2026-12-22T19:58:58.718Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 3 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 3,
+        "headings": [],
+        "additions": [
+          "DEC.22ImprovementSecret scanning adds a detector for ConfluentApplication Security",
+          "Application Security",
+          "DEC.22ImprovementPublic monitoring adds alerts for generic patternsApplication Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-22T19:58:56.277Z",
+      "publishedAt": "2026-12-22T17:07:53.000Z",
+      "title": "Secret scanning adds a detector for Confluent",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds a detector for Confluent appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-22T19:58:56.277Z",
+      "publishedAt": "2026-12-22T17:03:34.000Z",
+      "title": "Public monitoring adds alerts for generic patterns",
+      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+      "summary": "In your enterprise’s \"Public monitoring\" view, you can now see alerts for secrets that aren’t tied to a specific provider, such as private keys and database connection strings.\nThe post Public monitoring adds alerts for generic patterns appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    },
+    {
+      "eventId": "github-copilot-blog:https://github.blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-22T19:58:56.308Z",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "summary": "This is a first step toward a self-improving analytics agent.\nThe post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "GitHub Copilot"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    },
     {
       "eventId": "copilot-whats-new:ea8ee7563ff60959c6915cdcd30684baafe652b24472ac602b124877217019f6",
       "sourceId": "copilot-whats-new",
