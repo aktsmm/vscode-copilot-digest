@@ -1,0 +1,88 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "996f6827bf6d5864",
+  "title": {
+    "ja": "Public monitoring で、プロバイダー固有でない汎用パターンのアラートも表示",
+    "subtitleJa": "秘密鍵やデータベース接続文字列など、特定のプロバイダーに紐づかないシークレットも一覧に出る",
+    "original": "Public monitoring adds alerts for generic patterns"
+  },
+  "date": "2026-12-22",
+  "topic": "GitHub Platform",
+  "status": "update",
+  "audience": {
+    "who": "Public monitoring を使う GitHub Enterprise Cloud のエンタープライズ管理者",
+    "change": "秘密鍵やデータベース接続文字列など、汎用パターンのアラートも表示される",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "新たな漏えいがなくてもアラートが増えることがあるため、一覧で内容を確認する"
+  },
+  "panels": [
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "エンタープライズの「Public monitoring」ビューで表示される",
+        "GitHub Enterprise Cloud で、GitHub Secret Protection または GitHub Advanced Security を使う場合に追加費用なしで利用できる",
+        "ドキュメントでは、エンタープライズ オーナーとエンタープライズ セキュリティ マネージャーがアクセスできるとされている"
+      ]
+    },
+    {
+      "id": "how-to",
+      "heading": "使い方",
+      "priority": "core",
+      "items": [
+        "エンタープライズの [Security and quality] > [Public monitoring] でアラート一覧を開く",
+        "シークレットの種類、リポジトリ、コミッター、状態などで絞り込める"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "既に使っている場合、新たな漏えいがなくてもアラートが増えることがある",
+        "Public monitoring を有効にした時点まで遡って検出されたシークレットも含まれうる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Public monitoring", "type": "feature", "oneLine": "エンタープライズのメンバーが公開リポジトリで露出させた認証情報のアラートを確認できるビュー。" }
+  ],
+  "qa": [
+    {
+      "q": "どんなシークレットが新しく表示されますか？",
+      "a": "特定のプロバイダーに紐づかないシークレットで、記事では秘密鍵やデータベース接続文字列が例に挙がっています。"
+    },
+    {
+      "q": "追加費用はかかりますか？",
+      "a": "GitHub Enterprise Cloud のお客様で、GitHub Secret Protection または GitHub Advanced Security を使っていれば、追加費用なしで利用できます。"
+    },
+    {
+      "q": "新たな漏えいがないのにアラートが増えたのはなぜですか？",
+      "a": "新しい汎用パターンのアラートが表示対象になったためです。Public monitoring を有効にした時点まで遡って検出されたシークレットも含まれることがあります。"
+    },
+    {
+      "q": "誰がアラートを見られますか？",
+      "a": "ドキュメントでは、エンタープライズ オーナーとエンタープライズ セキュリティ マネージャーが、エンタープライズ レベルのセキュリティ概要で Public monitoring ページにアクセスできるとされています。組織レベルでは使えません。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Public monitoring adds alerts for generic patterns - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/"
+    },
+    "documents": [
+      {
+        "title": "Viewing and managing public monitoring alerts - GitHub Enterprise Cloud Docs",
+        "url": "https://docs.github.com/enterprise-cloud@latest/code-security/how-tos/view-and-interpret-data/analyze-organization-data/viewing-public-monitoring-alerts"
+      }
+    ]
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
+    "https://docs.github.com/enterprise-cloud@latest/code-security/how-tos/view-and-interpret-data/analyze-organization-data/viewing-public-monitoring-alerts"
+  ]
+}
