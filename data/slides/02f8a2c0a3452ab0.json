@@ -1,0 +1,97 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "02f8a2c0a3452ab0",
+  "title": {
+    "ja": "Copilot code review、Max・Adaptive・セキュリティスキャンが一般提供に",
+    "subtitleJa": "5機能がGA。Adaptive自動レビューは12月31日まで30%割引、1月14日に既定がAdaptiveへ変更",
+    "original": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount"
+  },
+  "date": "2026-12-15",
+  "topic": "GitHub Copilot",
+  "status": "ga",
+  "statusEvidence": "Adaptive, previously in public preview, is now generally available.",
+  "audience": {
+    "who": "Copilot code reviewを利用する開発者と、組織・リポジトリの管理者",
+    "change": "Adaptive・Max・3種のスキャンがGAとなり、プレビュー中の設定は機能を無効にした組織でも適用される",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "yes",
+    "summary": "既定がAdaptiveに変わる2027年1月14日までに、Balancedを維持するか決めて設定する"
+  },
+  "panels": [
+    {
+      "id": "effort",
+      "heading": "Adaptive / Maxの強度",
+      "priority": "core",
+      "items": [
+        "Adaptiveは複雑さとリスクからLite・Balanced・Maxを自動選択し、各レビューに選択結果が表示される",
+        "Maxは複数プロバイダーのモデルで独立にレビューし統合する最も徹底した強度。Reviewersバーから選択",
+        "Maxの上限は企業・組織・リポジトリの最大レビュー強度設定で制御される"
+      ]
+    },
+    {
+      "id": "scans",
+      "heading": "セキュリティ・依存関係スキャン",
+      "priority": "core",
+      "items": [
+        "Secret Protection AI Scan、Dependency vulnerabilities、License complianceがGA。いずれも既定でオフ",
+        "組織またはリポジトリ設定のCopilot > Code reviewでオンにする",
+        "Secret Protection AI ScanはSecret Protection AI creditsを消費し、依存関係の2種はレビューのAI creditsに加算される"
+      ]
+    },
+    {
+      "id": "discount",
+      "heading": "割引と既定値の変更",
+      "priority": "core",
+      "items": [
+        "Adaptiveの自動レビューは12月15日〜31日（太平洋時間）の送信分が30%割引。手動や他の強度は対象外",
+        "2027年1月14日、既定のレビュー強度がBalancedからAdaptiveに変わる。Balanced維持は設定で選択"
+      ]
+    },
+    {
+      "id": "cost",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "1レビューの平均AI creditsはLite約0.25ドル、Balanced約1.50ドル、Max約10ドル",
+        "プレビュー中のMax・Adaptive・スキャン設定は、プレビュー機能を無効にした組織でも適用され、消費が増える場合がある"
+      ]
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Adaptive",
+      "type": "feature",
+      "oneLine": "PRの複雑さとリスクに応じてLite・Balanced・Maxを選ぶレビュー強度"
+    }
+  ],
+  "qa": [
+    {
+      "q": "30%割引の対象は何ですか",
+      "a": "Adaptive強度の自動レビューで、2026年12月15日から31日23:59（太平洋時間）までに送信されたものです。手動レビューと、Lite・Balanced・Maxの自動レビューは対象外です。"
+    },
+    {
+      "q": "1月14日に何が変わりますか",
+      "a": "他の設定がない場合に使われる組み込みの既定レビュー強度が、BalancedからAdaptiveに変わります。Balancedを維持するには、設定でレビュー強度にBalancedを選びます。"
+    },
+    {
+      "q": "セキュリティスキャンはどう有効にしますか",
+      "a": "組織またはリポジトリ設定でCopilot、Code reviewの順に開き、各スキャンをオンにします。3種とも既定ではオフです。"
+    },
+    {
+      "q": "Maxを使うとコストはどうなりますか",
+      "a": "1レビューあたり平均で、Liteが約0.25ドル、Balancedが約1.50ドル、Maxが約10ドルのAI creditsです。追加のレビューごとに再度消費されます。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/"
+  ]
+}
