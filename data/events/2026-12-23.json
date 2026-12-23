@@ -1,13 +1,71 @@
 {
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T12:31:08.933Z",
+  "generatedAt": "2026-12-23T19:40:16.694Z",
   "latestRun": {
-    "generatedAt": "2026-12-23T12:31:08.933Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-23T19:40:16.694Z",
+    "newEventsCount": 2,
+    "newEventIds": [
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "copilot-whats-new:e3223d2d99b1d4a6e6590ccd09c7992171ef5013d18ad7bd48b468c35b0f2ef3"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
-  "events": [],
+  "events": [
+    {
+      "eventId": "copilot-whats-new:e3223d2d99b1d4a6e6590ccd09c7992171ef5013d18ad7bd48b468c35b0f2ef3",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-23T19:40:12.308Z",
+      "publishedAt": "2026-12-23T19:40:12.304Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.23ImprovementSecret scanning adds CrowdStrike and GoDaddy detectorsApplication Security",
+          "Application Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-23T19:40:07.783Z",
+      "publishedAt": "2026-12-23T18:35:45.000Z",
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    }
+  ],
   "errors": []
 }
