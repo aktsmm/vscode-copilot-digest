@@ -5987,5 +5987,15 @@
       "有効化した時点まで遡った検出分も表示されうる",
       "GitHub Enterprise CloudでSecret ProtectionまたはAdvanced Security利用時に追加費用なし"
     ]
+  },
+  "c20a5f0060728330": {
+    "title": "Secret scanningにCrowdStrikeとGoDaddyの検出を追加",
+    "summary": "Secret scanningが、CrowdStrikeのCIDとFalconトークン、GoDaddyのパーソナルアクセストークンを検出してアラートを出すようになった。また、プッシュ保護を有効にしていれば、Buildkite、Cloudflare、Docker、Firebase、Flickr、GitLab、Siemensのシークレットが既定でブロックされる。",
+    "why": "これらのサービスを使うリポジトリの管理者は、プッシュ保護が有効か確認し、新たに出るアラートへの対応を用意しておきたい。",
+    "points": [
+      "新規の検出対象はcrowdstrike_cid、crowdstrike_falcon、godaddy_personal_access_token",
+      "プッシュ保護の既定対象にgitlab_pipeline_trigger_tokenなど7社分が加わった",
+      "公開リポジトリは無料、組織の非公開・内部リポジトリはGitHub Secret Protectionが必要"
+    ]
   }
 }
