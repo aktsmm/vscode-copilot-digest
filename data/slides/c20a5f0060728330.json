@@ -1,0 +1,92 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "c20a5f0060728330",
+  "title": {
+    "ja": "シークレット スキャンに CrowdStrike と GoDaddy の検出器を追加",
+    "subtitleJa": "新たに3種を検出し、7プロバイダーの秘密情報を push protection の既定でブロック",
+    "original": "Secret scanning adds CrowdStrike and GoDaddy detectors"
+  },
+  "date": "2026-12-23",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "シークレット スキャンと push protection を使うリポジトリの管理者・開発者",
+    "change": "CrowdStrike と GoDaddy のトークンを検出し、7社の秘密情報が push protection の既定対象になった",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "no",
+    "summary": "push protection を有効にしていれば、追加の設定なしで新しい対象がブロックされる"
+  },
+  "panels": [
+    {
+      "id": "new-detectors",
+      "heading": "追加された検出器",
+      "priority": "core",
+      "items": [
+        "CrowdStrike は crowdstrike_cid と crowdstrike_falcon を検出",
+        "GoDaddy は godaddy_personal_access_token を検出",
+        "リポジトリで検出するとユーザー アラートで通知される"
+      ]
+    },
+    {
+      "id": "push-protection",
+      "heading": "既定でブロックされる対象",
+      "priority": "core",
+      "items": [
+        "push protection が有効なら、次のシークレットを含むコミットはブロックされる",
+        "対象は Buildkite、Cloudflare、Docker、Firebase、Flickr、GitLab、Siemens",
+        "例として buildkite_user_access_token などが対象"
+      ]
+    },
+    {
+      "id": "availability",
+      "heading": "使える場所とプラン",
+      "priority": "core",
+      "items": [
+        "パブリック リポジトリでは無料",
+        "組織所有のプライベート／内部リポジトリでは GitHub Secret Protection で利用できる"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "パートナー アラートは、パブリック リポジトリで見つかった際に発行元へ通知される"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "push protection", "type": "feature", "oneLine": "有効時に、シークレットを含むコミットをブロックする機能。" },
+    { "term": "パートナー アラート", "type": "term", "oneLine": "パートナー プログラムを通じ、パブリック リポジトリで見つかったシークレットを発行元に知らせる通知。" },
+    { "term": "ユーザー アラート", "type": "term", "oneLine": "自分のリポジトリでシークレットが見つかったときに届く通知。" }
+  ],
+  "qa": [
+    {
+      "q": "新しく検出されるシークレットは何ですか？",
+      "a": "CrowdStrike の crowdstrike_cid と crowdstrike_falcon、GoDaddy の godaddy_personal_access_token です。リポジトリで検出されるとユーザー アラートで通知されます。"
+    },
+    {
+      "q": "push protection で新たにブロックされるものは？",
+      "a": "有効時に、Buildkite、Cloudflare、Docker、Firebase、Flickr、GitLab、Siemens のシークレットを含むコミットが既定でブロックされます。"
+    },
+    {
+      "q": "どのプランで使えますか？",
+      "a": "パブリック リポジトリでは無料です。組織所有のプライベートおよび内部リポジトリでは GitHub Secret Protection で利用できます。"
+    },
+    {
+      "q": "パートナー アラートとユーザー アラートの違いは？",
+      "a": "パートナー アラートは、パートナー プログラムを通じてパブリック リポジトリで見つかった際に発行元へ通知します。ユーザー アラートは、自分のリポジトリで見つかった際に自分へ通知します。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/"
+    }
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/"
+  ]
+}
