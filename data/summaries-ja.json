@@ -5997,5 +5997,16 @@
       "プッシュ保護の既定対象にgitlab_pipeline_trigger_tokenなど7社分が加わった",
       "公開リポジトリは無料、組織の非公開・内部リポジトリはGitHub Secret Protectionが必要"
     ]
+  },
+  "9e2b77cc67b95ab3": {
+    "title": "JetBrains版Copilotでautomationsのcron実行に対応",
+    "summary": "GitHub Copilot for JetBrainsに、automationsをcronトリガーで指定時刻に実行する機能(プレビュー)と、実行中の処理を詳細画面から停止する機能が加わった。インライン チャットからCopilot Chatへの引き継ぎ、MCP elicitation対応、プロキシ除外ホスト設定も追加された。",
+    "why": "JetBrainsでCopilotを使う開発者は、定期タスクの自動化や社内MCPサーバー接続の設定を見直す価値がある。",
+    "points": [
+      "automationsはcronトリガーで時刻指定でき、実行詳細から停止も可能(プレビュー)",
+      "Continue in Chatで未承認の変更ごとインラインチャットをCopilot Chatへ移せる",
+      "設定 > GitHub Copilot > Networkの「No proxy for」に社内ホストを追加すると直接接続",
+      "Assisted approvalsがCopilot agentセッションで一般提供に"
+    ]
   }
 }
