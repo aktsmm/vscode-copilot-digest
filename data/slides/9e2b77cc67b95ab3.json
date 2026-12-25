@@ -1,0 +1,83 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "9e2b77cc67b95ab3",
+  "title": {
+    "ja": "Copilot for JetBrains、Automations の cron トリガーとインライン チャット引き継ぎなど",
+    "subtitleJa": "cron で Automations を定期実行でき、インライン チャットを Copilot Chat に引き継げる",
+    "original": "Automations cron trigger and more in Copilot for JetBrains"
+  },
+  "date": "2026-12-24",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "JetBrains IDE で GitHub Copilot を使う開発者",
+    "change": "Automations の cron 実行、インライン チャットの引き継ぎ、リモート セッション開始、MCP elicitation に対応",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "optional",
+    "summary": "最新の GitHub Copilot プラグインに更新して、必要な機能を試す"
+  },
+  "panels": [
+    {
+      "id": "features",
+      "heading": "主な追加機能",
+      "priority": "core",
+      "items": [
+        "インライン チャットで「Continue in Chat」を選ぶと Copilot Chat に移り、未承認の変更も一緒に移る",
+        "Automations（プレビュー）は cron トリガーで指定時刻に実行でき、実行中の run は詳細から停止できる",
+        "MCP サーバーが入力を求めると、チャットのフォームか、ブラウザーのリンクで応答できる"
+      ]
+    },
+    {
+      "id": "remote-and-network",
+      "heading": "リモートとネットワーク",
+      "priority": "core",
+      "items": [
+        "リモート ホストが許可すれば、接続先のリモート環境でチャット セッションを開始できる",
+        "「Allow creating new sessions」は既定でオン。最初のメッセージ後に共有セッションとして表示される",
+        "Settings > GitHub Copilot > Network の「No proxy for」に内部ホストを追加すると直接接続できる"
+      ]
+    },
+    {
+      "id": "changed",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "Copilot agent セッションの Assisted approvals が一般提供になった",
+        "エンタープライズの管理設定でサンドボックスを有効にすると、ローカル ハーネスは無効になる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "MCP elicitation", "type": "feature", "oneLine": "MCP サーバーがツール呼び出し中にユーザーへ入力を求める仕組み。" },
+    { "term": "cron trigger", "type": "feature", "oneLine": "Automations のタスクを指定した時刻に実行させるトリガー。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Automations cron trigger and more in Copilot for JetBrains - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+    }
+  },
+  "qa": [
+    {
+      "q": "Automations の cron トリガーは正式版ですか？",
+      "a": "記事では「Schedule and stop automations in preview」とあり、プレビューです。cron で特定の時刻にタスクを実行でき、実行中の run は run の詳細から停止できます。"
+    },
+    {
+      "q": "インライン チャットを Copilot Chat に引き継ぐには？",
+      "a": "「Continue in Chat」を選びます。未承認の変更も会話と一緒に移り、インライン チャットのセッションは履歴に残るので後から見返せます。"
+    },
+    {
+      "q": "内部ホストの MCP サーバーにプロキシなしで接続するには？",
+      "a": "Settings > GitHub Copilot > Network の「No proxy for」にホストを追加します。そのホストへは直接接続し、他のホストにはカスタム HTTP プロキシが使われます。"
+    },
+    {
+      "q": "リモート環境でセッションを始める条件は？",
+      "a": "リモート ホストが許可している場合に、接続先で直接チャット セッションを開始できます。「Allow creating new sessions」は既定でオンで、最初のメッセージ後に共有として表示されます。"
+    }
+  ],
+  "evidence": [
+    "https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/"
+  ]
+}
