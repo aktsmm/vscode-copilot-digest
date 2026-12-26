@@ -1,18 +1,13 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T11:49:13.160Z",
+  "generatedAt": "2026-12-26T18:16:20.903Z",
   "latestRun": {
-    "generatedAt": "2026-12-26T11:49:13.160Z",
+    "generatedAt": "2026-12-26T18:16:20.903Z",
     "newEventsCount": 0,
     "newEventIds": [],
-    "errorCount": 1,
+    "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [],
-  "errors": [
-    {
-      "sourceId": "vscode-docs-agents-remote-sessions",
-      "message": "Failed to fetch https://code.visualstudio.com/docs/agents/run/remote-agent-sessions: 500 Internal Server Error"
-    }
-  ]
+  "errors": []
 }
