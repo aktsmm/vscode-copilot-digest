@@ -6008,5 +6008,16 @@
       "設定 > GitHub Copilot > Networkの「No proxy for」に社内ホストを追加すると直接接続",
       "Assisted approvalsがCopilot agentセッションで一般提供に"
     ]
+  },
+  "f7c9cba024ccd72d": {
+    "title": "Secret scanningにAnthropicとBasetenの検出を追加",
+    "summary": "Secret scanningがAnthropicのOAuthトークンとクライアントシークレット、Baseten APIキー、LogicMonitor SCIMトークン、Stone Pagamentos Transactional PRD APIキーを検出するようになった。AnthropicのOAuth関連シークレットはpush protectionでも既定でブロックされる。",
+    "why": "対象サービスのキーを使うリポジトリ管理者は、push protectionを有効にして漏えい検知を確実にしたい。",
+    "points": [
+      "Anthropicはaccess token・refresh token・client secretの3種を追加",
+      "Baseten APIキーは公開リポジトリで見つかるとBasetenへ通知され失効や更新に使われる",
+      "push protectionの既定ブロックはAnthropicの3種が対象",
+      "公開リポジトリは無料、非公開・社内はGitHub Secret Protectionが必要"
+    ]
   }
 }
