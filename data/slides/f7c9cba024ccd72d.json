@@ -1,0 +1,83 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "f7c9cba024ccd72d",
+  "title": {
+    "ja": "シークレット スキャンに Anthropic と Baseten などの検出機能を追加",
+    "subtitleJa": "Anthropic OAuth トークンなど 4 事業者のシークレットを検出。Anthropic は プッシュ保護で既定ブロック",
+    "original": "Secret scanning adds Anthropic and Baseten detectors"
+  },
+  "date": "2026-12-26",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "シークレット スキャンとプッシュ保護を使うリポジトリの管理者と開発者",
+    "change": "4 事業者のシークレットを新たに検出。Anthropic の OAuth トークンはプッシュ保護が既定でブロックする",
+    "changeNature": "benefit"
+  },
+  "action": {
+    "required": "no",
+    "summary": "プッシュ保護を有効にしていれば追加対応は不要"
+  },
+  "panels": [
+    {
+      "id": "detectors",
+      "heading": "追加された検出機能",
+      "priority": "core",
+      "items": [
+        "Anthropic の OAuth: anthropic_oauth_access_token など 3 種",
+        "Baseten は baseten_api_key、LogicMonitor は logicmonitor_scim_token",
+        "STONE PAGAMENTOS S.A. は transactional_prd_api_key"
+      ]
+    },
+    {
+      "id": "availability",
+      "heading": "使えるプラン",
+      "priority": "core",
+      "items": [
+        "パブリック リポジトリは無料",
+        "組織所有のプライベート／内部リポジトリは GitHub Secret Protection で利用可能"
+      ]
+    },
+    {
+      "id": "push-protection",
+      "heading": "プッシュ保護と通知",
+      "priority": "detail",
+      "items": [
+        "プッシュ保護が有効なとき、Anthropic の 3 種のトークンを含むコミットを既定でブロック",
+        "Baseten の API キーがパブリック リポジトリで見つかると、パートナー プログラムを通じて Baseten に通知される"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "プッシュ保護", "type": "feature", "oneLine": "有効時に、シークレットを含むコミットをブロックする機能。" },
+    { "term": "パートナー アラート", "type": "feature", "oneLine": "パブリック リポジトリでシークレットが見つかったとき、発行元に知らせる仕組み。" }
+  ],
+  "qa": [
+    {
+      "q": "どのシークレットが新たに検出されますか",
+      "a": "Anthropic の OAuth アクセス トークン・クライアント シークレット・リフレッシュ トークン、Baseten の API キー、LogicMonitor の SCIM トークン、Stone Pagamentos の Transactional PRD API キーです。"
+    },
+    {
+      "q": "プッシュ保護で既定ブロックされるのはどれですか",
+      "a": "プッシュ保護が有効な場合、Anthropic の OAuth アクセス トークン、クライアント シークレット、リフレッシュ トークンを含むコミットが既定でブロックされます。"
+    },
+    {
+      "q": "どのリポジトリで使えますか",
+      "a": "パブリック リポジトリでは無料です。組織所有のプライベート リポジトリと内部リポジトリでは GitHub Secret Protection で利用できます。"
+    },
+    {
+      "q": "パートナー アラートとは何ですか",
+      "a": "パブリック リポジトリでシークレットが見つかると、パートナー プログラムを通じて発行元に通知され、キーの失効やローテーションにつながります。Baseten の API キーが対象です。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Secret scanning adds Anthropic and Baseten detectors - GitHub Changelog",
+      "url": "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+  ]
+}
