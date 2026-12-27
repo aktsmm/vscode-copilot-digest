@@ -1,14 +1,11 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T00:58:23.127Z",
+  "generatedAt": "2026-12-27T11:56:33.310Z",
   "latestRun": {
-    "generatedAt": "2026-12-27T00:58:23.127Z",
-    "newEventsCount": 2,
-    "newEventIds": [
-      "github-changelog-copilot:https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
-      "copilot-whats-new:cd4b274037b36e2469f440a79a7498b64eb961c9c72b16cbca52182af4d920c3"
-    ],
-    "errorCount": 1,
+    "generatedAt": "2026-12-27T11:56:33.310Z",
+    "newEventsCount": 0,
+    "newEventIds": [],
+    "errorCount": 0,
     "skippedLowInformationEvents": []
   },
   "events": [
@@ -67,10 +64,5 @@
       "score": 0
     }
   ],
-  "errors": [
-    {
-      "sourceId": "vscode-docs-agents-nav",
-      "message": "Failed to fetch https://code.visualstudio.com/docs/agents/overview: 500 Internal Server Error"
-    }
-  ]
+  "errors": []
 }
