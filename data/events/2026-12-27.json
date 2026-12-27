@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T00:58:23.127Z",
+  "latestRun": {
+    "generatedAt": "2026-12-27T00:58:23.127Z",
+    "newEventsCount": 2,
+    "newEventIds": [
+      "github-changelog-copilot:https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "copilot-whats-new:cd4b274037b36e2469f440a79a7498b64eb961c9c72b16cbca52182af4d920c3"
+    ],
+    "errorCount": 1,
+    "skippedLowInformationEvents": []
+  },
+  "events": [
+    {
+      "eventId": "copilot-whats-new:cd4b274037b36e2469f440a79a7498b64eb961c9c72b16cbca52182af4d920c3",
+      "sourceId": "copilot-whats-new",
+      "sourceName": "GitHub Copilot What's New",
+      "kind": "html_snapshot_change",
+      "detectedAt": "2026-12-27T00:58:17.687Z",
+      "publishedAt": "2026-12-27T00:58:17.684Z",
+      "title": "GitHub Copilot What's New changed",
+      "url": "https://github.com/features/copilot/whats-new",
+      "summary": "Detected 2 added lines on the monitored page.",
+      "categories": [
+        "snapshot"
+      ],
+      "diffSummary": {
+        "addedLineCount": 2,
+        "headings": [],
+        "additions": [
+          "DEC.26ImprovementSecret scanning adds Anthropic and Baseten detectorsApplication Security",
+          "Application Security"
+        ]
+      },
+      "headings": [
+        "Changelog",
+        "December 2026",
+        "November 2026",
+        "October 2026",
+        "September 2026",
+        "August 2026",
+        "July 2026",
+        "June 2026",
+        "May 2026",
+        "April 2026",
+        "March 2026",
+        "February 2026"
+      ],
+      "score": 2
+    },
+    {
+      "eventId": "github-changelog-copilot:https://github.blog/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors",
+      "sourceId": "github-changelog-copilot",
+      "sourceName": "GitHub Changelog / Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-27T00:57:58.352Z",
+      "publishedAt": "2026-12-26T20:43:11.000Z",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "summary": "This update expands secret scanning's detection coverage:\nThe post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+      "categories": [
+        "Improvement",
+        "Application Security"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    }
+  ],
+  "errors": [
+    {
+      "sourceId": "vscode-docs-agents-nav",
+      "message": "Failed to fetch https://code.visualstudio.com/docs/agents/overview: 500 Internal Server Error"
+    }
+  ]
+}
