@@ -6019,5 +6019,16 @@
       "push protectionの既定ブロックはAnthropicの3種が対象",
       "公開リポジトリは無料、非公開・社内はGitHub Secret Protectionが必要"
     ]
+  },
+  "4ce32e5154aa2fd7": {
+    "title": "GitHub内部DNSをPowerDNSに統一した新基盤Excelsior",
+    "summary": "GitHubのEdge Foundationチームは、Unbound・NSD・PowerDNSを組み合わせていた内部DNSを、PowerDNSのRecursorとAuthoritative Serverに統一した新基盤「Excelsior」に再構築した。ゾーン転送は使わず、Lightning Streamで状態を複製する。",
+    "why": "大規模なDNS基盤を設計・運用する人が、障害の切り分けと移行検証の進め方を参考にできる。",
+    "points": [
+      "旧構成は1回の参照が3つのDNSシステムに依存し、障害の原因特定が難しかった",
+      "dnstapのシャドーイングで本番クエリを複製し、新旧の応答と性能を比較して検証",
+      "Lightning StreamでLMDBをAzure Blob Storage経由で同期。SimpleblobにAzure対応を上流へ提供",
+      "Zone Updaterがrecursorのforward-zones設定を自動更新する"
+    ]
   }
 }
