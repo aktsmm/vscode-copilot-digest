@@ -1,0 +1,74 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "4ce32e5154aa2fd7",
+  "title": {
+    "ja": "GitHub の社内 DNS を PowerDNS に一本化した新構成「Excelsior」",
+    "subtitleJa": "Unbound・NSD・PowerDNS の 3 層を PowerDNS に統合し、ゾーン転送なしで状態を同期する",
+    "original": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack"
+  },
+  "date": "2026-12-28",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "DNS 基盤の設計や運用に関心のある開発者・インフラ担当者",
+    "change": "1 回の名前解決が 3 つの DNS システムに依存する構成から、PowerDNS 一本の構成へ移行した",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "自社の DNS 設計の参考として、構成と検証手法を把握する"
+  },
+  "panels": [
+    {
+      "id": "architecture",
+      "heading": "新構成の概要",
+      "priority": "core",
+      "items": [
+        "PowerDNS Recursor が Unbound を、PowerDNS Authoritative Server が NSD と従来の権威層を置き換えた",
+        "3 つの別運用システムを 1 つのプラットフォームにまとめ、デプロイあたり 1 台の構成にした",
+        "各ホストがローカルのレコードからクエリに応答する"
+      ]
+    },
+    {
+      "id": "sync",
+      "heading": "状態の同期方式",
+      "priority": "core",
+      "items": [
+        "AXFR/IXFR のゾーン転送は使わず、Lightning Stream で LMDB データベースを共有オブジェクト ストレージ経由で同期する",
+        "Azure Blob Storage を使うため、Simpleblob に Azure バックエンドを寄贈した",
+        "Zone Updater が権威サーバーの REST API を定期確認し、リカーサーの forward-zones 設定を書き換える"
+      ]
+    },
+    {
+      "id": "validation",
+      "heading": "切り替え前の検証",
+      "priority": "detail",
+      "items": [
+        "dnstap のシャドーイングで本番クエリを複製し、新スタックには応答を返させずに差分・遅延・リソース使用を比較した",
+        "Blob Storage はクエリ経路に含まれず、一時的な障害中も各ホストは応答を続けられる"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Excelsior", "type": "product", "oneLine": "GitHub の新しい社内 DNS アーキテクチャのコードネーム。" },
+    { "term": "dnstap", "type": "feature", "oneLine": "DNS クエリを複製して新旧の挙動を比較する検証に使った仕組み。" },
+    { "term": "Lightning Stream", "type": "product", "oneLine": "PowerDNS Authoritative の LMDB データベースを共有オブジェクト ストレージで同期する OSS ツール。" },
+    { "term": "AXFR/IXFR", "type": "term", "oneLine": "プライマリからセカンダリへゾーンを全体または差分でコピーする従来の転送方式。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack - The GitHub Blog",
+      "url": "https://github.blog/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/"
+  ],
+  "qa": [
+    { "q": "なぜ従来の DNS 構成は問題だったのですか?", "a": "1 回の参照が Unbound、NSD、PowerDNS の 3 システムに依存し、失敗の原因がキャッシュ、中間層、権威データ、同期経路のどこにあるか切り分けにくかったためです。" },
+    { "q": "ゾーン転送を使わない理由は?", "a": "プライマリとセカンダリの階層が残り、転送権限や通知、シリアル調整が必要になるためです。どのゾーンが最新か把握しにくい点も挙げられています。" },
+    { "q": "Blob Storage が止まると名前解決も止まりますか?", "a": "止まりません。Blob Storage は同期の調整点でクエリ経路ではなく、各ホストはローカルのデータベースから応答し、一時的な中断中も提供を続けられます。" },
+    { "q": "本番切り替え前にどう検証しましたか?", "a": "dnstap で実クエリを新スタックに複製し、応答は返さずに旧経路と比較しました。応答の差分、遅延、リソース使用を実負荷下で確認しています。" }
+  ]
+}
