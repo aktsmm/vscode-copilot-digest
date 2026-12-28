@@ -1,13 +1,33 @@
 {
   "date": "2026-12-28",
-  "generatedAt": "2026-12-28T14:39:28.658Z",
+  "generatedAt": "2026-12-28T23:28:49.610Z",
   "latestRun": {
-    "generatedAt": "2026-12-28T14:39:28.658Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-28T23:28:49.610Z",
+    "newEventsCount": 1,
+    "newEventIds": [
+      "github-copilot-blog:https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
-  "events": [],
+  "events": [
+    {
+      "eventId": "github-copilot-blog:https://github.blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-28T23:28:41.723Z",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…\nThe post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog.",
+      "categories": [
+        "Engineering",
+        "Architecture & optimization"
+      ],
+      "isFutureDated": false,
+      "score": 0
+    }
+  ],
   "errors": []
 }
