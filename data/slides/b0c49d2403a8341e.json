@@ -1,0 +1,80 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "b0c49d2403a8341e",
+  "title": {
+    "ja": "bcrypt 共同開発者 Niels Provos 氏へのインタビュー：AI エージェントのセキュリティ",
+    "subtitleJa": "AI エージェント向けハニーポットと、ポリシーで制限する Iron Curtain を語る",
+    "original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong"
+  },
+  "date": "2026-12-29",
+  "topic": "GitHub Copilot",
+  "status": "unknown",
+  "audience": {
+    "who": "AI エージェントを使う開発者と、OSS のメンテナー",
+    "change": "プロンプト インジェクションを仕込んだ罠サイトで、エージェントの挙動を観察する取り組み",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "エージェントに全権限を与えない運用を考える際の参考にする"
+  },
+  "panels": [
+    {
+      "id": "agents",
+      "heading": "AI エージェントの守り方",
+      "priority": "core",
+      "items": [
+        "ハニーポットは、本物のユーザーがいない囮のサーバーやサイトで、近づく者の動きを観察する",
+        "エージェント向けの罠サイトは、プロンプト インジェクションで「続きは次のリンク」「メールアドレスが必要」と誘導する",
+        "Iron Curtain は、平易な英語で書いた方針を LLM が決定的なポリシーに変換し、人が確認する"
+      ]
+    },
+    {
+      "id": "bugs",
+      "heading": "脆弱性発見と OSS メンテナー",
+      "priority": "core",
+      "items": [
+        "適切なハーネスと市販モデルで、Mythos の発見の多くを再現できるとの見方",
+        "Iron Curtain の脆弱性発見ワークフローは、16 年前の FFmpeg の脆弱性を再発見し、新たなゼロデイも発見した。オープンソースで公開",
+        "メンテナーには、PoC エクスプロイトで本物の脆弱性だと証明することが重要"
+      ]
+    },
+    {
+      "id": "caution",
+      "heading": "注意点",
+      "priority": "detail",
+      "items": [
+        "全権限を持つエージェントを無造作に動かすのは危険だという指摘",
+        "検知は完璧にできないため、攻撃の種類ごと成立させない不変条件を設ける"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "ハニーポット", "type": "term", "oneLine": "囮のサーバー、ファイル、Web サイトで、攻撃者の動きを観察する仕組み。" },
+    { "term": "bcrypt", "type": "term", "oneLine": "コンピューターの高速化に合わせて処理を遅くできるパスワード ハッシュ アルゴリズム。" }
+  ],
+  "references": {
+    "source": {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong - The GitHub Blog",
+      "url": "https://github.blog/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
+  ],
+  "qa": [
+    {
+      "q": "Iron Curtain とは何ですか？",
+      "a": "Niels Provos 氏が作ったセキュリティ重視のエージェントです。平易な英語で書いた方針を LLM が決定的なポリシーに変換し、人が確認します。LLM をガードレールにしないのが狙いです。"
+    },
+    {
+      "q": "エージェント向けハニーポットとは？",
+      "a": "プロンプト インジェクションを多数仕込んだ Web サイトです。「続きはリンク先」「メールアドレスが必要」と誘導し、エージェントが従うかを観察します。"
+    },
+    {
+      "q": "OSS メンテナーにとって何が重要ですか？",
+      "a": "AI が見つけた脆弱性の報告が大量に届くため、本物かどうかを見分ける必要があります。記事では、モデルに PoC エクスプロイトを書かせて証明することが重要だとしています。"
+    }
+  ]
+}
