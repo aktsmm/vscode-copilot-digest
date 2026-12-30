@@ -1,13 +1,36 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T12:59:17.735Z",
+  "generatedAt": "2026-12-30T20:23:16.982Z",
   "latestRun": {
-    "generatedAt": "2026-12-30T12:59:17.735Z",
-    "newEventsCount": 0,
-    "newEventIds": [],
+    "generatedAt": "2026-12-30T20:23:16.982Z",
+    "newEventsCount": 1,
+    "newEventIds": [
+      "github-copilot-blog:https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026"
+    ],
     "errorCount": 0,
     "skippedLowInformationEvents": []
   },
-  "events": [],
+  "events": [
+    {
+      "eventId": "github-copilot-blog:https://github.blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "sourceId": "github-copilot-blog",
+      "sourceName": "GitHub Blog / GitHub Copilot",
+      "kind": "feed_entry",
+      "detectedAt": "2026-12-30T20:22:49.291Z",
+      "publishedAt": "2026-12-30T16:00:00.000Z",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "categories": [
+        "AI & ML",
+        "Generative AI",
+        "agentic AI",
+        "GitHub Copilot",
+        "Git"
+      ],
+      "isFutureDated": false,
+      "score": 1
+    }
+  ],
   "errors": []
 }
