@@ -1,0 +1,92 @@
+{
+  "schema": "vscode-copilot-digest/slide/v2",
+  "id": "15d0de84236a8e3f",
+  "title": {
+    "ja": "2026 年に読まれた GitHub Blog:コーディング エージェント、自動化、Git の内側",
+    "subtitleJa": "エージェント活用、Copilot の仕組み、Git 解説の人気記事を GitHub Blog が年末にまとめた",
+    "original": "Coding agents, automation, and Git under the hood: Top blog posts of 2026"
+  },
+  "date": "2026-12-30",
+  "topic": "GitHub Copilot",
+  "status": "update",
+  "audience": {
+    "who": "Copilot やコーディング エージェント、Git の使い方を学び直したい開発者",
+    "change": "2026 年の人気記事が、組み込み・仕組み・実践・Git の内部の分類で整理された",
+    "changeNature": "neutral"
+  },
+  "action": {
+    "required": "info",
+    "summary": "関心のある分類の記事を読む。設定変更などの対応は不要"
+  },
+  "panels": [
+    {
+      "id": "build-agents",
+      "heading": "エージェントを組み込む",
+      "priority": "core",
+      "items": [
+        "GitHub Copilot SDK: 計画、ツール呼び出し、ファイル編集ができるエージェントを自作ツールに組み込める",
+        "GitHub Agentic Workflows: GitHub Actions でエージェントを動かし、Issue の仕分けやドキュメント更新などの定型作業を任せる"
+      ]
+    },
+    {
+      "id": "behind-the-scenes",
+      "heading": "エージェントの仕組み",
+      "priority": "core",
+      "items": [
+        "エージェント メモリ: コーディング エージェント、CLI、コード レビューが学んだ内容を共有する",
+        "Copilot Fusion: モデル、ワークフロー、推論の労力をタスクの進行に合わせて選ぶ。Artificial Analysis Coding Agent Index で 1 位",
+        "Copilot CLI の Rubber Duck: 別系統のモデルが最初のモデルの作業をレビューする"
+      ]
+    },
+    {
+      "id": "practical-git",
+      "heading": "実践と Git の読み物",
+      "priority": "core",
+      "items": [
+        "git worktree: ブランチごとに別ディレクトリで作業し、stash せずに切り替えられる",
+        "Git 2.54: コミットの reword や分割を行う実験的な方法、hooks ディレクトリに置かずに設定する方法"
+      ]
+    },
+    {
+      "id": "deeper",
+      "heading": "さらに深く",
+      "priority": "detail",
+      "items": [
+        "新しい Git ストレージ アーキテクチャ: オブジェクト保存は調整不要だが、ブランチやタグの更新には調整が要る",
+        "Octoverse 2026: 2026 年 9 月 30 日までの 12 か月で 179 億回の push、343 億件のコミット"
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Copilot Fusion", "type": "product", "oneLine": "Project HydraFusion から生まれた、モデルやワークフローを動的に選ぶ仕組み。" },
+    { "term": "git worktree", "type": "feature", "oneLine": "ブランチを別ディレクトリにチェックアウトして並行作業できる Git の機能。" }
+  ],
+  "qa": [
+    {
+      "q": "この記事は新機能の発表ですか?",
+      "a": "いいえ。2026 年に GitHub Blog で多く読まれた記事を、エージェントの組み込み、仕組み、実践、Git の内部の分類で振り返る年末のまとめです。"
+    },
+    {
+      "q": "GitHub Agentic Workflows では何ができますか?",
+      "a": "GitHub Actions でコーディング エージェントを動かし、Issue の仕分けやドキュメントを最新に保つといった繰り返し作業を任せられると紹介されています。"
+    },
+    {
+      "q": "Rubber Duck とは何ですか?",
+      "a": "Copilot CLI で、別のモデル ファミリーのモデルが最初のモデルの作業をレビューする仕組みです。詳細は個別の記事で解説されています。"
+    },
+    {
+      "q": "Git 2.54 の注目点は?",
+      "a": "コミットの reword や分割を行う実験的な方法と、各リポジトリの hooks ディレクトリにスクリプトを置かずに Git フックを設定する方法が挙げられています。"
+    }
+  ],
+  "references": {
+    "source": {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026 - The GitHub Blog",
+      "url": "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+    },
+    "documents": []
+  },
+  "evidence": [
+    "https://github.blog/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+  ]
+}
