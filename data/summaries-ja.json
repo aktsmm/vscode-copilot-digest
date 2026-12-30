@@ -6041,5 +6041,16 @@
       "脆弱性の報告では、概念実証のエクスプロイトで実在を証明することが重要と指摘",
       "検知に頼らず、攻撃の種類自体を成立させない不変条件を置く方針を推奨"
     ]
+  },
+  "15d0de84236a8e3f": {
+    "title": "GitHub Blog 2026年の人気記事：エージェントとGit特集",
+    "summary": "GitHub Blogが2026年に多く読まれた記事を紹介。Copilot SDKやGitHub Agentic Workflows、Copilotのエージェント記憶、Copilot Fusion、CLIのRubber Duck、Git 2.54、新しいGitストレージ構成などを取り上げている。",
+    "why": "エージェント活用やGitの最新動向を振り返りたい開発者が、読むべき記事を選ぶ際の目安になる。",
+    "points": [
+      "Copilot SDKでアプリにエージェントを組み込める",
+      "Agentic WorkflowsはGitHub Actions上で定期作業を自動化",
+      "Rubber Duckは別系統のモデルで作業をレビューする",
+      "Git 2.54は実験的なコミット分割・reword機能を紹介"
+    ]
   }
 }
